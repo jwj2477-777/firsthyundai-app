@@ -1,18 +1,126 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-17T04:25:34+09:00",
-  "state": "ok",
-  "errors": [],
+  "checked_at": "2026-12-17T10:46:07+09:00",
+  "state": "partial",
+  "errors": [
+    "분양·입주/인천 연수구 아파트 청약: HTTPError"
+  ],
   "source": "Google 뉴스 RSS (보도 제목·출처 메타데이터)",
   "brief_method": "기사 본문 확인 Gemini 요약 + Groq 보완(짧은 3~4문장)",
   "warning": "언론 기사 제목은 공식 확정 발표가 아닙니다. 사업 일정, 세금, 대출, 시행일은 기관 원문 확인 필요.",
   "briefs": [
     {
+      "id": "d28791ec5588de",
+      "category": "송도 종합",
+      "title": "연수구, 송도·동춘동 공동주택에 국공립어린이집·다함께돌봄센터 확충",
+      "summary": "연수구는 송도와 동춘동 공동주택 사업 주체들과 국공립어린이집 및 다함께돌봄센터 설치 협약을 체결했다.\n각 단지의 어린이집은 15년간 무상 사용하며 각각 정원 51명과 37명 규모로 조성할 계획이다.\n보육 및 돌봄 시설은 단지 준공 이후 2027년 8월과 9월 개원을 목표로 추진된다.",
+      "verification": "Gemini 기사 본문 요약 · 사실 미검증",
+      "article_count": 1,
+      "publisher_count": 1,
+      "last_published_at": "2026-12-17T10:21:34+09:00",
+      "sources": [
+        {
+          "title": "연수구, 송도·동춘동 공동주택에 국공립어린이집·다함께돌봄센터 확충",
+          "publisher": "미디어생활",
+          "published_at": "2026-12-17T10:21:34+09:00",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0tLXNvdkNqSUxHYkdiMGJEVGVmb3JyZDVMZGVPT1NIOHlrN2RUUy05eFBYVEdlaE5hTzJiUHVObXlja0gtN1BiZEhBcWU1aUkxZnRDTVpWcnh2ZGRfSEVUMEQ4bk03S1dkbTBDdl9SNA?oc=5"
+        }
+      ],
+      "summary_method": "gemini_article",
+      "summary_model": "gemini-3.5-flash-lite",
+      "summary_source_url": "https://www.imedialife.co.kr/news/articleView.html?idxno=71986",
+      "summary_version": 3
+    },
+    {
+      "id": "85510654538f81",
+      "category": "정책·규제",
+      "title": "한국주택학회, 미래 주택정책 방향 모색…18일 하반기 학술대회 개최",
+      "summary": "한국주택학회는 미래 주택정책 방향을 모색하는 학술대회를 개최한다고 밝혔다.\n이번 행사는 논문 발표와 공동기획세션을 포함해 총 15개 세션이 운영된다.\n학술대회는 오는 18일 한양대학교 ERICA 융합교육관에서 열릴 예정이다.",
+      "verification": "Gemini 기사 본문 요약 · 사실 미검증",
+      "article_count": 2,
+      "publisher_count": 2,
+      "last_published_at": "2026-12-17T09:53:39+09:00",
+      "sources": [
+        {
+          "title": "한국주택학회, 미래 주택정책 방향 모색…18일 하반기 학술대회 개최",
+          "publisher": "BBS불교방송",
+          "published_at": "2026-12-17T09:53:39+09:00",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE85LWN3STc1aVN0NVNTQlVxbDNUd2JSZW9lejBVbWZQX2Z0MUw0VmdmUGMtdUNWX2dHZmdOODZXWGUwSWpSTTBkZ25VM2lNcXFpeUIzdHZ2VEVHOVVZMElMaVBJUjNaczVnVEZV?oc=5"
+        },
+        {
+          "title": "한국주택학회, 고령화·기후위기·AI 시대 주택정책 방향 모색",
+          "publisher": "뉴스핌",
+          "published_at": "2026-12-17T09:10:00+09:00",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9sdlM1dnRWM01CQXhJRjNtc3h1TVlQQ2NRNFctZDhONjMwOXhpWjBQVlVqQ2g3RDhNVmFmTDlodmtCZl84NmtfUGo4UU9TZUJNRlBuakdLNDRiclA2?oc=5"
+        }
+      ],
+      "summary_method": "gemini_article",
+      "summary_model": "gemini-3.5-flash-lite",
+      "summary_source_url": "https://www.newspim.com/news/view/20261217000134",
+      "summary_version": 3
+    },
+    {
+      "id": "0a17bb524dbe9e",
+      "category": "송도 종합",
+      "title": "인천 송도서 만취 운전하다 교통섬 돌진…40대 입건",
+      "summary": "인천 연수경찰서는 만취 운전 혐의로 40대 남성 A씨를 불구속 입건했다.\nA씨는 전날 오후 10시 10분쯤 술을 마시고 운전하다 교통섬을 들이받았다.\n사고 당시 A씨의 혈중알코올농도는 면허취소 수준인 0.08% 이상이었다.",
+      "verification": "Gemini 기사 본문 요약 · 사실 미검증",
+      "article_count": 3,
+      "publisher_count": 3,
+      "last_published_at": "2026-12-17T09:00:52+09:00",
+      "sources": [
+        {
+          "title": "인천 송도서 만취 운전하다 교통섬 돌진…40대 입건",
+          "publisher": "경인방송 뉴스",
+          "published_at": "2026-12-17T09:00:52+09:00",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5xRXNmTkp2b3gtc2ZrNE5Lam9jVmRxcHMyX0NVUFFMWEpMVW1UbkhSdHVzNFJHTEVuby11T0lPMU42clZIVWo0c2xCRkxYZFBlVG4xMlZXMDFKLUZ1Vi1hRTIydUHSAWhBVV95cUxPbW0xRlNKTHpkRkkwMVRjSnoxdDJ3aWRuM0x5X1BYV3dVMFVCWkJqQ00yd3J0SmVQRTlxZkRHTWdPcTkxdGt6WUoyUG9OZ3gtMC1aSWFWckw2cEE2VEFZbFVWUmxFTVFPRg?oc=5"
+        },
+        {
+          "title": "인천 송도서 만취 운전하다 교통섬 울타리 쾅…40대 조사",
+          "publisher": "뉴시스",
+          "published_at": "2026-12-17T08:18:11+09:00",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1SSGJaOVJlV2daT1ItN2dXekxHN3JKY2V3QWJxRTU2a1M4RmtJQWF0TWpnVWoyYkxKTWljWXJ3S2xmd21vRzc5NE1JRzVZbkpVc0NQbVdtNGozZU5CRU1obw?oc=5"
+        },
+        {
+          "title": "송도서 음주운전하다 교통섬 울타리 들이받은 40대 입건",
+          "publisher": "연합뉴스",
+          "published_at": "2026-12-17T07:38:13+09:00",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBDT2s5bTJpNVIxcEh5R3NXZ3Nqa0g0Yk1FMEkzTnVKajUwOUxJc0RkQmk3RU16ZXU5TGpENHcwcHkyZFNfUXVraVVwVjBTcF9vR0VfNTh5a3BLdWM?oc=5"
+        }
+      ],
+      "summary_method": "gemini_article",
+      "summary_model": "gemini-3.5-flash-lite",
+      "summary_source_url": "https://news.ifm.kr/news/articleView.html?idxno=487536",
+      "summary_version": 3
+    },
+    {
+      "id": "eb3241fc21d3c6",
+      "category": "정책·규제",
+      "title": "[2026 더파워 연말결산⑤] 서울 아파트값 8.9% 상승·지방 미분양 5만호…엇갈린 주택시장",
+      "summary": "1~10월 서울 아파트값은 8.90% 상승하여 전국 평균 상승률을 웃돌았다.\n전국 임대차 거래 중 월세 비중은 68.6%였고 서울은 70%까지 확대되었다.\n주택 착공은 4.9% 증가했으나 준공은 26.9% 감소하여 공급 불균형을 보였다.",
+      "verification": "Gemini 기사 본문 요약 · 사실 미검증",
+      "article_count": 1,
+      "publisher_count": 1,
+      "last_published_at": "2026-12-17T08:50:00+09:00",
+      "sources": [
+        {
+          "title": "[2026 더파워 연말결산⑤] 서울 아파트값 8.9% 상승·지방 미분양 5만호…엇갈린 주택시장",
+          "publisher": "더파워",
+          "published_at": "2026-12-17T08:50:00+09:00",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBBVG9kZEQ3TWxNMGhNcmlrVUtSQ28yWHUybXhvaEdVTXg0ajdBSk82TmVEOWk4cm9sbERMZGpRXzBLVTNRbmZnLThYUTlmZzRRdGgwaUVqT254TGZaMGdVU2lyS2VvU0tpb1BNenM5aXNxTi1EMjJPNk5COUk0QQ?oc=5"
+        }
+      ],
+      "summary_method": "gemini_article",
+      "summary_model": "gemini-3.5-flash-lite",
+      "summary_source_url": "https://www.thepowernews.co.kr/view.php?ud=202612141516335630de3f0aa1be_7",
+      "summary_version": 3
+    },
+    {
       "id": "add6c7b83c4561",
       "category": "정책·규제",
       "title": "진주시, 주거복지대상 국토교통부 장관 기관표창 수상",
       "summary": "진주시는 2026년 6월 16일에 국토교통부 장관 기관표창을 수상했다.\n진주시는 한국토지주택공사와 공동으로 건립한 평거동 고령자 주택 ‘햇살마을’을 중심으로 우수 지자체로 선정되었다.\n진주시는 내년에도 저소득층 주거급여 지원과 청년 월세 지원 등 다양한 주거 안정 지원사업을 지속 추진할 계획이다.",
-      "verification": "2개 AI 검토 · 사실 확인은 원문 기준",
+      "verification": "기사 본문 기반 AI 요약 · 최종 확인은 원문",
       "article_count": 1,
       "publisher_count": 1,
       "last_published_at": "2026-12-16T23:54:24+09:00",
@@ -36,8 +144,8 @@
       "title": "국토부, 대한민국 주거복지페스타 개최… 맞춤형 정책 안내",
       "summary": "국토부가 16일 서울 양재 aT센터에서 주거복지 페스타를 개최한다.\n행사는 주거복지 정책 안내와 전세사기 예방·금융 상담 등 맞춤형 서비스를 제공한다.\n개막식에서 우수기관 시상과 주거안정플랜 논의 등 프로그램이 진행될 예정이다.",
       "verification": "기사 본문 기반 AI 요약 · 최종 확인은 원문",
-      "article_count": 3,
-      "publisher_count": 3,
+      "article_count": 2,
+      "publisher_count": 2,
       "last_published_at": "2026-12-16T22:04:20+09:00",
       "sources": [
         {
@@ -45,12 +153,6 @@
           "publisher": "머니투데이",
           "published_at": "2026-12-16T22:04:20+09:00",
           "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE14NVhXd3dpVEtta01sZ1NpdmVlRThwR3pUbWJSTjlPUHlYclJKTzB0UFBIZXBUTG81ZFVHTGJTRU14MEZwNVk1TFNMelpqamNEd1VlOFdfSmxXNWFCcTZVY21wM2g5SG52WVHSAW9BVV95cUxQQkRkM2hyZjFwWDVLU1NCYmdHTjJ3em1VcFpxVEtyMWlCOWdQb0VjRVc2YUpDdW04SVJTcnJrU1BqMktyZFBpdnp3a2VSLWM5R05uNmZjVzlwS2pwWTctVFNXUE94UGtTTTNVNEZiaWM?oc=5"
-        },
-        {
-          "title": "\"맞춤형 주거복지정책 한자리에\"…국토부 주거복지 페스타 개최",
-          "publisher": "연합뉴스",
-          "published_at": "2026-12-15T11:00:06+09:00",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0xaDc4R2FIT3JmRThVdmc4MmhoWkV4Wnd1QUo2b3p3S1FmT2RmUFZuMmN1RzZSWVJ0ZUpBbjMyOThzaHBDSHlOM2FlT1pRV0I4bEdaY0hMU0RQeVFFd1owdtIBYEFVX3lxTE0xaDc4R2FIT3JmRThVdmc4MmhoWkV4Wnd1QUo2b3p3S1FmT2RmUFZuMmN1RzZSWVJ0ZUpBbjMyOThzaHBDSHlOM2FlT1pRV0I4bEdaY0hMU0RQeVFFd1owdg?oc=5"
         },
         {
           "title": "국토부, 16일 양재서 '2026 대한민국 주거복지 페스타' 개최",
@@ -65,33 +167,11 @@
       "summary_version": 3
     },
     {
-      "id": "4c850958d3aaf8",
-      "category": "송도 종합",
-      "title": "한국자산신탁, 송도 생활숙박시설 수분양자 447명과 1787억원대 소송",
-      "summary": "한국자산신탁은 인천 송도 생활숙박시설 개발사업과 관련해 수분양자들과 1787억원 규모의 소송을 진행하고 있다.\n해당 소송은 분양계약 취소 및 반환 청구로, 한국자산신탁 자기자본의 16.50%에 해당하는 규모다.\n초기 94억원 규모로 시작된 소송은 청구금액 변경을 거쳐 현재 서울중앙지방법원에서 계류 중이다.",
-      "verification": "Gemini 기사 본문 요약 · 사실 미검증",
-      "article_count": 1,
-      "publisher_count": 1,
-      "last_published_at": "2026-12-16T20:13:06+09:00",
-      "sources": [
-        {
-          "title": "한국자산신탁, 송도 생활숙박시설 수분양자 447명과 1787억원대 소송",
-          "publisher": "뉴스필드",
-          "published_at": "2026-12-16T20:13:06+09:00",
-          "link": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxORHRZelQtQTF4NHF5cGVjWTljTTU3Q0tmc2M1Z01nempLLWZmbjg5WXFrTEhLOHBGamNnamZwajMwYzQwX05weHBUQldTSzB5dExOY0NxMXN1SmMwVUtrTVNLU0FSQ2h5NjVYaldSVjR3VG44eDlpN0RlV0ZVSEZlZDlWY0QzZ2tlSUc5ZlNaQlNzanN0SFFKMUVqTTllLXpIS3BERmN3Z2FmYUhxQ2RSX1NHb0t4VmZqcjJ0bXFCclVySWhpWnBCZGYtWHhhR0UzMndlT1A4MzV5OERVR2NHeng4eVk0RWZqZkp0cEhpbWJxWmQxZGJIRkh5ek0yT1Z2ckhlSzEtbkh5dEtQd2FYUHNKTk9OcFAxbTkyMHBzLXk5aURMeWs3SGFicEVvMU5BaGlKemUzUTIzUGM?oc=5"
-        }
-      ],
-      "summary_method": "gemini_article",
-      "summary_model": "gemini-3.5-flash-lite",
-      "summary_source_url": "https://newsfield.net/%ED%95%9C%EA%B5%AD%EC%9E%90%EC%82%B0%EC%8B%A0%ED%83%81-%EC%86%A1%EB%8F%84-%EC%83%9D%ED%99%9C%EC%88%99%EB%B0%95%EC%8B%9C%EC%84%A4-%EC%88%98%EB%B6%84%EC%96%91%EC%9E%90-447%EB%AA%85%EA%B3%BC-1787/",
-      "summary_version": 3
-    },
-    {
       "id": "58b1aa46bcc8c6",
       "category": "송도 종합",
       "title": "16년 기다린 송도세브란스병원…2028년 말 개원 약속 이행 촉구안 연수구의회서 부결",
       "summary": "송도세브란스병원의 2028년 말 개원 약속 이행을 촉구하는 결의안이 연수구의회 본회의에서 부결됐다.\n연수구의회는 제285회 정례회 제3차 본회의에서 기명전자투표를 거쳐 해당 안건을 반대 8명으로 처리했다.\n연세의료원과 금호건설은 3720억원 규모의 지상부 공사 계약을 체결하고 공사를 진행 중이다.",
-      "verification": "Gemini 기사 본문 요약 · 사실 미검증",
+      "verification": "기사 본문 기반 AI 요약 · 최종 확인은 원문",
       "article_count": 1,
       "publisher_count": 1,
       "last_published_at": "2026-12-16T18:55:37+09:00",
@@ -113,7 +193,7 @@
       "category": "송도 종합",
       "title": "15년 넘게 제자리인 송도 국제학교 추가 유치…2029년 개교 목표에 연수구의회 실행계획 촉구",
       "summary": "인천 연수구의회는 15년 넘게 제자리인 송도 국제학교 추가 유치의 구체적 실행계획을 촉구했다.\n인천경제자유구역청은 송도에 약 9만6000㎡ 규모의 부지를 확보하고 학교 선정 절차를 진행 중이다.\n기존에 제시된 2029년 3분기 개교 목표의 실현 가능성을 점검하기 위한 결의안이 원안가결됐다.",
-      "verification": "Gemini 기사 본문 요약 · 사실 미검증",
+      "verification": "기사 본문 기반 AI 요약 · 최종 확인은 원문",
       "article_count": 1,
       "publisher_count": 1,
       "last_published_at": "2026-12-16T18:55:28+09:00",
@@ -131,33 +211,11 @@
       "summary_version": 3
     },
     {
-      "id": "46cbaf27a23c08",
-      "category": "송도 종합",
-      "title": "연수구의회, 2027년 예산 9584억 원 확정…송도세브란스병원·건보공단 연수지사 촉구안 부결",
-      "summary": "연수구의회는 16일 제285회 정례회 제3차 본회의에서 2027년도 본예산을 확정했다.\n이번에 확정된 연수구의 2027년도 본예산 규모는 총 9584억2493만5000원이다.\n송도세브란스병원 건립 약속 이행 촉구안 등 상정된 결의안 중 4건은 표결에서 부결됐다.",
-      "verification": "Gemini 기사 본문 요약 · 사실 미검증",
-      "article_count": 1,
-      "publisher_count": 1,
-      "last_published_at": "2026-12-16T18:54:22+09:00",
-      "sources": [
-        {
-          "title": "연수구의회, 2027년 예산 9584억 원 확정…송도세브란스병원·건보공단 연수지사 촉구안 부결",
-          "publisher": "자치의정브리핑",
-          "published_at": "2026-12-16T18:54:22+09:00",
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE00U0gwdnJDaFpsUzluODVrTnBWdVNIS25vQ2c5bWhnczFqLWhTTTdTdzd4anRQOUZob1daV0hrYzZhREFTWVB0RkFGQ3pWZW5IeU0yQmFTakozWTBVX0pn?oc=5"
-        }
-      ],
-      "summary_method": "gemini_article",
-      "summary_model": "gemini-3.5-flash-lite",
-      "summary_source_url": "https://www.jachiuijeong.co.kr/ko-kr/articles/8695",
-      "summary_version": 3
-    },
-    {
       "id": "752661f23fe1ba",
       "category": "송도 종합",
       "title": "[현장] 송도문화마루 개관...'돌비 음향' 갖춘 음악감상실 눈길",
       "summary": "생활폐기물 집하장이었던 공간이 음악과 문화를 즐길 수 있는 송도문화마루 복합문화시설로 탈바꿈해 개관했다.\n시설 내에는 32개의 스피커와 돌비 애트모스 시스템을 도입한 음악감상실과 함께 다양한 체험 공간이 마련됐다.\n개관을 기념한 미디어아트 상설 전시가 열리고 있으며 향후 다양한 참여형 프로그램으로 발전할 것으로 기대된다.",
-      "verification": "Gemini 기사 본문 요약 · 사실 미검증",
+      "verification": "기사 본문 기반 AI 요약 · 최종 확인은 원문",
       "article_count": 1,
       "publisher_count": 1,
       "last_published_at": "2026-12-16T17:47:00+09:00",
@@ -179,7 +237,7 @@
       "category": "정책·규제",
       "title": "서울시당 민주당 주택공급정책특별委 월 임대료 20-30만 청년주택 공급에 속도",
       "summary": "더불어민주당과 정부가 청년 및 신혼부부 주거 안정을 위해 공공부지를 활용한 주택 공급 확대에 나선다.\n정부는 2030년까지 공적주택 119만 호를 공급하고 그중 57만 호를 청년과 신혼부부에게 배정할 계획이다.\n홍지선 국토교통부 장관은 2027년 3월 법 시행에 차질이 없도록 관련 법령을 정비하겠다고 밝혔다.",
-      "verification": "Gemini 기사 본문 요약 · 사실 미검증",
+      "verification": "기사 본문 기반 AI 요약 · 최종 확인은 원문",
       "article_count": 1,
       "publisher_count": 1,
       "last_published_at": "2026-12-16T17:30:49+09:00",
@@ -245,7 +303,7 @@
       "category": "송도 종합",
       "title": "송도소방서, 한국가스공사 인천기지본부 화재안전 현장점검",
       "summary": "송도소방서는 12월 16일 한국가스공사 인천기지본부를 현장점검하고 관계자 간담회를 열었다.\n점검은 겨울철 화재취약대상 안전관리 강화와 대형 화재 예방을 목표로 진행되었다.\n소방안전 실태 확인·화재취약요인 점검·초기 대응체계 확인 등을 통해 지속적인 현장점검과 소통을 약속했다.",
-      "verification": "Groq 기사 본문 요약 · 사실 미검증",
+      "verification": "기사 본문 기반 AI 요약 · 최종 확인은 원문",
       "article_count": 1,
       "publisher_count": 1,
       "last_published_at": "2026-12-16T17:03:00+09:00",
@@ -369,13 +427,35 @@
       "summary_version": 3
     },
     {
+      "id": "3899e4743ba4c5",
+      "category": "정책·규제",
+      "title": "공시가격 상승…내년 보유세는 어떻게 달라지나",
+      "summary": "정부는 내년도 부동산 공시가격 시세반영률을 올해와 동일하게 유지한다고 발표했다.\n국토부 발표에 따르면 전국 표준지와 표준단독주택 공시가격은 각각 3.64%와 2.83% 상승했다.\n내년부터 실거주 여부에 따라 종합부동산세 기본공제를 차등 적용하는 세제 개편이 시행될 예정이다.",
+      "verification": "Groq 기사 본문 요약 · 사실 미검증",
+      "article_count": 1,
+      "publisher_count": 1,
+      "last_published_at": "2026-12-16T15:35:48+09:00",
+      "sources": [
+        {
+          "title": "공시가격 상승…내년 보유세는 어떻게 달라지나",
+          "publisher": "시사통신",
+          "published_at": "2026-12-16T15:35:48+09:00",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5iVlBCdU9hektYQVRoYnFkdlBBYlZqcTliaElsVVFudEdZczRhQ0p6YnJNcHhuQkFyeXBMY2xBMVhVV1VoZzJtYlp2WGlqeVBNR0RUVnhzbDByWDg4dXVLaElHZVlDQUU20gFrQVVfeXFMT2l6TE9KQlIyWXVpMmtFeXFzRlk5OHlXMm9VaUUxZ3pEQzAzM0xPeTNVM3ZGRUR5ZC1GLUdmX0hfTF9Rckh0MmtfcmlIZ2RVOE51NUl0WmFVN2FVUzJzVHFZYndMQjRXMDdlOE0?oc=5"
+        }
+      ],
+      "summary_method": "groq_article",
+      "summary_model": "openai/gpt-oss-120b",
+      "summary_source_url": "https://www.sisats.com/news/articleView.html?idxno=319515",
+      "summary_version": 3
+    },
+    {
       "id": "758b9c47242aac",
       "category": "개발·교통",
       "title": "GTX-B 평내호평역 인근 평내4지구 5000여 가구 개발 본격화",
       "summary": "남양주시 GTX-B 평내호평역 인근의 평내4지구 공동주택사업 개발이 본격화된다.\n대지 44만 6000㎡에 아파트 5000여 가구와 부대시설을 조성하는 미니 신도시급 사업이다.\n내년 7월께 주택건설사업 계획 승인을 목표로 인허가 절차를 밟고 있다.",
       "verification": "기사 본문 기반 AI 요약 · 최종 확인은 원문",
-      "article_count": 3,
-      "publisher_count": 3,
+      "article_count": 5,
+      "publisher_count": 5,
       "last_published_at": "2026-12-16T15:29:58+09:00",
       "sources": [
         {
@@ -386,9 +466,21 @@
         },
         {
           "title": "GTX-B 평내호평역 평내4지구 5천가구 개발",
-          "publisher": "충남일보",
-          "published_at": "2026-12-14T17:00:00+09:00",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5PWW5TaWlzMjlWLUNDRFVhVTNEN1ROZF9YLWNtbDJQbDBTNHpYVzRoVjF5QTJ3ZEMxOUVKeHR1aTB6dDNtWHdHS2dsMjlweHNFSjJDTnZNRjBmQUtZQ19adXcyNjJTem1raHZrS2xuc0RaYzA?oc=5"
+          "publisher": "동방일보",
+          "published_at": "2026-12-16T13:54:16+09:00",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1SOVN6bkloaEZ1VWZKUmc0NVRNV255WE1tTElwZnNqRVJXRGEzSnN6YnZ0MHpoU19pMHFTd1l0TFQwNFFxQ2dLOEV0Nmc5Qmp3cjdtZFJOY2ZNdzVyT01Ka3BiSmp4dU9GMTFQaW9EVlJJTmM?oc=5"
+        },
+        {
+          "title": "GTX-B 평내호평역 인근 남양주 평내4지구, 5천가구 미니 신도시 개발 협력체계 구축",
+          "publisher": "데이터투자",
+          "published_at": "2026-12-16T13:20:37+09:00",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE54TEU2T0tVMm1SVGhObVpiWmE3OW1xOERScHJ1N0VDZFE2eFF6Z1EzaVd4cWdOSVhQQlBaR0VJN24tSnhKRXhLMDNDX3IxWHBwUWdQSFRuSTA5RHA5cnNCZm5Rc0ZXaVNQd0I0b2NpTVJLblk?oc=5"
+        },
+        {
+          "title": "GTX-B 평내호평역에 5천가구 주거단지…평내4지구 개발 본격화",
+          "publisher": "www.ebn.co.kr",
+          "published_at": "2026-12-16T12:15:52+09:00",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5VeXI4dDZRMGJLaHIzMGpOQmhTeXc4bGhnb3VTdk1zN2VscklnZXV6U3FYaFFzTDVRazZKMEYxTXVzNXR2UENhQnd6Q2hUSFhBMUhER2tmSmVoSVgxTVdwRDZuYVEzbklC?oc=5"
         },
         {
           "title": "남양주 GTX-B 평내호평역세권 ‘평내4지구’ 개발사업 본격화",
@@ -419,10 +511,10 @@
           "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1VUUdUR1Y4dDF0UkExZFRVODNDcXBOMGt1czh0SHoxcjF4UU80OE4wdjdIUWhhcnQ5SjZsTXV5ckF2dUluSTF6cGlhMlMzRG45X0FiVEFHY3pva1gzRk1CZE9vUE1rRUp3WXhoTFln?oc=5"
         },
         {
-          "title": "롯데바이오로직스, 송도에 ‘나눔’도 풀가동",
+          "title": "롯데바이오로직스, 송도에 ‘나눔’도 풀가동 |",
           "publisher": "한스경제",
-          "published_at": "2026-12-14T15:33:57+09:00",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBoYXUxNDlYeWJsR3JxSjMwcmlhWDZBZHA0dlk0TXZxUUlLd3ZHLWxMWWpFUE56SV9ZLVBnMkEyNVk5SGxRZE5lTnpDUFI1YmZlcVFvd1NTaW1Ub2VoSVR2NXR5X2xRM2s2cU91NQ?oc=5"
+          "published_at": "2026-12-14T15:42:12+09:00",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1rNTIxVmxsbEdOQmxkenFFUXh0LTBSWFhWaU4zcVA3eXBpMXhnWG5FLXJEYjVVRGRaVFBacjJ1Q1A5N1VSQThQenF4T2xVZXZYc3RpZWxub3JIeEFidVpObEIwV2JXUGxLSkJHQW85SQ?oc=5"
         }
       ],
       "summary_method": "gemini_article",
@@ -547,7 +639,7 @@
       "category": "세금·대출",
       "title": "새해 주담대 문 다시 여는 은행권…대출 문턱 낮아질까",
       "summary": "시중은행들이 연말 가계대출 총량 관리를 위해 조였던 영업 창구를 열고 주택담보대출 취급 정상화에 나선다.\n5대 시중은행의 가계대출 잔액은 지난 10일 기준 786조5671억원으로 지난해 말보다 18조8890억원 증가했다.\n5대 시중은행은 2027년 첫 영업일부터 연말 한시적으로 시행했던 가계대출 제한 조치를 해제하는 방안을 검토하고 있다.",
-      "verification": "Gemini 기사 본문 요약 · 사실 미검증",
+      "verification": "기사 본문 기반 AI 요약 · 최종 확인은 원문",
       "article_count": 1,
       "publisher_count": 1,
       "last_published_at": "2026-12-16T13:11:41+09:00",
@@ -569,7 +661,7 @@
       "category": "개발·교통",
       "title": "연수구의회 최정희 의원, 정보취약계층·교육복지 예산 감액 지적…송도 11공구 입주 대비 선제 대응 요구",
       "summary": "연수구의회 최정희 의원이 긴축재정에 따른 교육·문화·복지사업 축소와 신규 도시개발지역의 생활 인프라 부족 문제를 점검했다.\n정보취약계층 지원사업 예산이 약 70% 감액돼 264만 원만 편성된 상황에서 기존 사업 목적을 달성할 수 있는지 질의했다.\n송도스마트도시국은 아직 기반시설 공사가 진행 중이며 2026년 11월부터 경제청과 합동 사전점검을 실시하고 있다고 설명했다.",
-      "verification": "Gemini 기사 본문 요약 · 사실 미검증",
+      "verification": "기사 본문 기반 AI 요약 · 최종 확인은 원문",
       "article_count": 1,
       "publisher_count": 1,
       "last_published_at": "2026-12-16T12:34:15+09:00",
@@ -591,7 +683,7 @@
       "category": "송도 종합",
       "title": "연수구의회 정민균 의원, 송도 6·8공구 시설 이관 검증…하자보수 90% 진행·관리비 부담 점검",
       "summary": "연수구의회 정민균 의원은 송도 6·8공구 기반시설 이관을 앞두고 예산안을 심사하며 하자보수와 관리비 부담을 점검했다.\n송도도시관리과는 합동점검에서 약 250건의 하자가 확인되었으며 최근 하자보수 진행률이 약 90%까지 상승했다고 밝혔다.\n우수중계펌프 등 주요 시설에 대한 추가 점검이 진행되고 있어 내년 1월 1일 이관 예정인 최종 이관 여부는 확정되지 않았다.",
-      "verification": "Gemini 기사 본문 요약 · 사실 미검증",
+      "verification": "기사 본문 기반 AI 요약 · 최종 확인은 원문",
       "article_count": 1,
       "publisher_count": 1,
       "last_published_at": "2026-12-16T12:34:06+09:00",
@@ -613,7 +705,7 @@
       "category": "개발·교통",
       "title": "연수구의회 예결특위, 2027년 예산안 수정가결…누리집 개편비 4억9491만 원 삭감·선학동 도로개설비 1억 원 증액",
       "summary": "연수구의회 예산결산특별위원회는 15일 제285회 정례회 제3차 회의를 열고 2027년도 예산안을 수정가결했다.\n이번 심사로 일반회계 5개 사업에서 5억8608만4천 원이 삭감되고 선학동 도로개설공사 구비가 1억 원 증액됐다.\n이번 의결은 예산결산특별위원회 심사 결과이며 본회의 최종 의결과는 구분된다.",
-      "verification": "Gemini 기사 본문 요약 · 사실 미검증",
+      "verification": "기사 본문 기반 AI 요약 · 최종 확인은 원문",
       "article_count": 1,
       "publisher_count": 1,
       "last_published_at": "2026-12-16T12:33:19+09:00",
@@ -706,65 +798,13 @@
       "summary_version": 3
     },
     {
-      "id": "52010716606054",
-      "category": "정책·규제",
-      "title": "국토교통부, 소형주택 3분의 2 이상 공급 땐 공원·녹지 기준 3㎡→2㎡로 완화:경인투데이뉴스",
-      "summary": "국토교통부는 정비사업의 주택공급 지원과 세입자 주거안정을 위한 제도개선에 나섰다.\n전용면적 60제곱미터 이하 소형주택 공급 시 공원 및 녹지 확보 기준이 완화된다.\n이번 시행령 개정안의 입법예고 기간은 2026년 12월 16일부터 2027년 1월 25일까지다.",
-      "verification": "Gemini 기사 본문 요약 · 사실 미검증",
-      "article_count": 6,
-      "publisher_count": 6,
-      "last_published_at": "2026-12-16T10:04:00+09:00",
-      "sources": [
-        {
-          "title": "국토교통부, 소형주택 3분의 2 이상 공급 땐 공원·녹지 기준 3㎡→2㎡로 완화:경인투데이뉴스",
-          "publisher": "경인투데이뉴스",
-          "published_at": "2026-12-16T10:04:00+09:00",
-          "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9JeWJXRklWR05Lb0hiZVFuVUI3MWU3UkZnamNpSGVNd2plcFlkZlNmX2hZaUdkcnpjdE5kYUdIdnZiX1HSAV9BVV95cUxQWXFUOENRR3pMdWxfU255Z0VPUWdKMExKSHBKal9IM2NNX2JrbDkzd0xXM1J2QkE1UEhDYzExU3BMMnR4Q0RZVEhrTm1XZGxCOV9lRnM5eUdSOVBjQ19wOA?oc=5"
-        },
-        {
-          "title": "[칼럼] `도시정비법 시행령` 소형주택 3분의 2 이상 공급 땐 공원·녹지 기준 완화",
-          "publisher": "케이에스피뉴스",
-          "published_at": "2026-12-16T06:25:00+09:00",
-          "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBUZlU4bVhfUFY1TEFwZV9ET3AwSEc0RHZTRTl4T0U5RXJOdHdZeGJtTDRDMlNSRHRRVVVNMUVuclRrV1Ux?oc=5"
-        },
-        {
-          "title": "소형주택 3분의 2 이상 공급 땐 공원·녹지 기준 3㎡→2㎡로 완화",
-          "publisher": "대한민국 정책브리핑",
-          "published_at": "2026-12-15T15:53:27+09:00",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9Vel9lMzk3OHdmV0JlMDVYSTl4RGtxMGJNSkw4U0E5NXFEU09DNmNsMXJQODdOMGJBWGpiSlluTDVhWW1pMHhDdmw1MjA3aF9aV21HZHd2NHZkWEVYakFvdnNtTURCYXd5NkRUdg?oc=5"
-        },
-        {
-          "title": "소형주택 많이 지으면 공원·녹지 기준 완화",
-          "publisher": "국토경제",
-          "published_at": "2026-12-15T15:35:48+09:00",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9rM291OTVWa2VlaExpR2JJZFA3TnFab2FzNm03Qy1PSlpzNjdPcG9xS3phY1MyMUhoQl96N0cyOHJ5NmNyRTBGdjFiOTYyNVM3WGVOZXpqQm9rQzF0T3QwYUhUcm43MHVPLWfSAW5BVV95cUxPQW5Bak9EVUwxTFE2YzVLYVJBUzl4VllmMFdBVTZCZFh2d0JLTkRYVWczc3h0ZXJBbG5nYVI5ZTlhODMxYzE1VC0tcUhlSzY1aEFOTEFqbURreUtlMTk3YnlJM3l1WnhVd1Z4Q0JZUQ?oc=5"
-        },
-        {
-          "title": "재건축·재개발 규제 완화 추진…국토부, 소형주택 공원·녹지 기준 완화·세입자 주거지원 확대",
-          "publisher": "월드장애인사랑뉴스",
-          "published_at": "2026-12-15T14:30:17+09:00",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA0MmIzcnh0YlNjcUhVX09FNlpYeWFDODY1Qmd4WkZfM1h5TzBROGdQRmNuemVFRVY1LXVEWnJQeUlKZ3hDWHp1WDNlT3pqLUxsOEU3TXNlTTNEZkFhWE5NbXRFcEpMYjdBUmN2SkVhUQ?oc=5"
-        },
-        {
-          "title": "재개발·재건축 소형주택 공급 늘리면 공원·녹지 확보 기준 완화",
-          "publisher": "이투데이",
-          "published_at": "2026-12-15T11:00:00+09:00",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5oTjd6cXRRVUZmbFBFU21UbWl0bG5hUjhNNEZhdnN0ZnVSVUZTSXZSbVJWZzdxSmRta1JQYzQyY1h6N0R5M1lEcEx5WU9qMmhjWTRpWQ?oc=5"
-        }
-      ],
-      "summary_method": "gemini_article",
-      "summary_model": "gemini-3.5-flash-lite",
-      "summary_source_url": "https://www.youcandonews.com/news/articleView.html?idxno=23052",
-      "summary_version": 3
-    },
-    {
       "id": "4c2358b00ebb3c",
       "category": "세금·대출",
       "title": "한국 재산관련 세수비중 OECD 1위…거래세·상속세 부담 높고 보유세는 12위",
       "summary": "OECD 조사에 따르면 2024년 한국 재산세 비중이 11.7%로 1위이다.\n거래세 5.9%와 상속·증여세 2.4%가 평균을 크게 웃돌아 전체 세수의 큰 부분을 차지한다.\n정부는 보유세 비중을 높이고 거래세 부담을 낮추는 세제 개편을 추진 중이다.",
       "verification": "기사 본문 기반 AI 요약 · 최종 확인은 원문",
-      "article_count": 4,
-      "publisher_count": 4,
+      "article_count": 1,
+      "publisher_count": 1,
       "last_published_at": "2026-12-16T09:57:50+09:00",
       "sources": [
         {
@@ -772,24 +812,6 @@
           "publisher": "복지TV부울경방송",
           "published_at": "2026-12-16T09:57:50+09:00",
           "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1CQ2ZFWnczTVhfWWw0bDZ5SFVGSnVqdndDTGtXUTU4VUhJc2xha21OOHVWUTRhUDY5OXo1Y0JZbGxXV3FORHZpdE11SmdCVFZBckhGVVBhUi1rbW9UMkZLUTB0cTFkazJH?oc=5"
-        },
-        {
-          "title": "양도세, 한국 재산 관련 세수 비중 OECD 1위",
-          "publisher": "용인신문",
-          "published_at": "2026-12-15T09:52:43+09:00",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1xZFBGUHZWX3pySGlTcHpTVjFORUF5WVRiYUtWVDVjVGZNSllKS05tdE1lclE0R0xCYVRwb25RZjlRMFlBWm96aTlyUzBvWGpoYktXYk1kck5tWjJ0bEhqVkFxYVE?oc=5"
-        },
-        {
-          "title": "한국 재산 관련 세수 비중 OECD 1위…부동산 보유세는 12위",
-          "publisher": "아시아투데이",
-          "published_at": "2026-12-13T10:09:13+09:00",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5NbG5keHV6bkZJbmZ2bWl3dUZwVE5HV3dNandGNi1rdFRocDdnT0FyVmtrMm5jRjhrdl9zcmhQRktIZmpYakNlT1VHdVlRZXJHTlFmWFpZd0JpU3NZRDFEcU5ILUIzU3hwRW9rN3pB?oc=5"
-        },
-        {
-          "title": "한국 부동산 보유세 비중 OECD 12위⋯취득세 부담은 여전",
-          "publisher": "이투데이",
-          "published_at": "2026-12-13T08:36:00+09:00",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8zM3RpcktqMG12NVNlNGlnVFpXbTY3VlZXWXpmX3FkN0hsY29ZZ05XUVgwZ0pUUHZsOUdvMW1mZWd5YWlvSmNkX3o2N1FBdEtNS0pkNGhkUHh2ci1tWTNIekNQeUxLUDhKZmljelFB?oc=5"
         }
       ],
       "summary_method": "groq_article",
@@ -824,7 +846,7 @@
       "category": "정책·규제",
       "title": "대통령이 '주택 닥공' 외치면 뭐하나…청와대 국토비서관은 5개월째 공석",
       "summary": "청와대 국토교통비서관 자리가 5개월째 공석으로 이어지고 있다.\n지난 7월 이성훈 전 비서관이 임명된 이후 후임 인선이 이뤄지지 않았다.\n정책 조율 창구가 장기간 비어 있어 실무진의 운신 폭이 좁아졌다.",
-      "verification": "Gemini 기사 본문 요약 · 사실 미검증",
+      "verification": "기사 본문 기반 AI 요약 · 최종 확인은 원문",
       "article_count": 1,
       "publisher_count": 1,
       "last_published_at": "2026-12-16T09:24:44+09:00",
@@ -881,6 +903,52 @@
         }
       ],
       "summary_method": "headline_only"
+    },
+    {
+      "id": "87d8f3e5534b38",
+      "category": "정책·규제",
+      "title": "[칼럼] `도시정비법 시행령` 소형주택 3분의 2 이상 공급 땐 공원·녹지 기준 완화",
+      "summary": "국토교통부는 재개발 및 재건축 정비사업의 주택공급 지원과 세입자 주거 안정을 위한 제도개선에 나선다.\n이번 개정안에는 소형주택 공급 시 공원 및 녹지 확보 기준을 세대당 3㎡에서 2㎡로 완화하는 내용이 포함됐다.\n시행령 개정안에 대한 입법예고 기간은 2026년 12월 16일부터 2027년 1월 25일까지다.",
+      "verification": "Gemini 기사 본문 요약 · 사실 미검증",
+      "article_count": 5,
+      "publisher_count": 5,
+      "last_published_at": "2026-12-16T06:25:00+09:00",
+      "sources": [
+        {
+          "title": "[칼럼] `도시정비법 시행령` 소형주택 3분의 2 이상 공급 땐 공원·녹지 기준 완화",
+          "publisher": "케이에스피뉴스",
+          "published_at": "2026-12-16T06:25:00+09:00",
+          "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBUZlU4bVhfUFY1TEFwZV9ET3AwSEc0RHZTRTl4T0U5RXJOdHdZeGJtTDRDMlNSRHRRVVVNMUVuclRrV1Ux?oc=5"
+        },
+        {
+          "title": "소형주택 3분의 2 이상 공급 땐 공원·녹지 기준 3㎡→2㎡로 완화",
+          "publisher": "대한민국 정책브리핑",
+          "published_at": "2026-12-15T15:53:27+09:00",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9Vel9lMzk3OHdmV0JlMDVYSTl4RGtxMGJNSkw4U0E5NXFEU09DNmNsMXJQODdOMGJBWGpiSlluTDVhWW1pMHhDdmw1MjA3aF9aV21HZHd2NHZkWEVYakFvdnNtTURCYXd5NkRUdg?oc=5"
+        },
+        {
+          "title": "소형주택 많이 지으면 공원·녹지 기준 완화",
+          "publisher": "국토경제",
+          "published_at": "2026-12-15T15:35:48+09:00",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9rM291OTVWa2VlaExpR2JJZFA3TnFab2FzNm03Qy1PSlpzNjdPcG9xS3phY1MyMUhoQl96N0cyOHJ5NmNyRTBGdjFiOTYyNVM3WGVOZXpqQm9rQzF0T3QwYUhUcm43MHVPLWfSAW5BVV95cUxPQW5Bak9EVUwxTFE2YzVLYVJBUzl4VllmMFdBVTZCZFh2d0JLTkRYVWczc3h0ZXJBbG5nYVI5ZTlhODMxYzE1VC0tcUhlSzY1aEFOTEFqbURreUtlMTk3YnlJM3l1WnhVd1Z4Q0JZUQ?oc=5"
+        },
+        {
+          "title": "재건축·재개발 규제 완화 추진…국토부, 소형주택 공원·녹지 기준 완화·세입자 주거지원 확대",
+          "publisher": "월드장애인사랑뉴스",
+          "published_at": "2026-12-15T14:30:17+09:00",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA0MmIzcnh0YlNjcUhVX09FNlpYeWFDODY1Qmd4WkZfM1h5TzBROGdQRmNuemVFRVY1LXVEWnJQeUlKZ3hDWHp1WDNlT3pqLUxsOEU3TXNlTTNEZkFhWE5NbXRFcEpMYjdBUmN2SkVhUQ?oc=5"
+        },
+        {
+          "title": "재개발·재건축 소형주택 공급 늘리면 공원·녹지 확보 기준 완화",
+          "publisher": "이투데이",
+          "published_at": "2026-12-15T11:00:00+09:00",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5oTjd6cXRRVUZmbFBFU21UbWl0bG5hUjhNNEZhdnN0ZnVSVUZTSXZSbVJWZzdxSmRta1JQYzQyY1h6N0R5M1lEcEx5WU9qMmhjWTRpWQ?oc=5"
+        }
+      ],
+      "summary_method": "gemini_article",
+      "summary_model": "gemini-3.5-flash-lite",
+      "summary_source_url": "https://www.youcandonews.com/news/articleView.html?idxno=23052",
+      "summary_version": 3
     },
     {
       "id": "567ddfd1a8a3e9",
@@ -1112,29 +1180,6 @@
       "summary_version": 3
     },
     {
-      "id": "e953c4d39df8b5",
-      "category": "정책·규제",
-      "title": "국토부, 재개발·재건축 문턱 낮춘다…조합설립 간소화·기반시설 규제 완화",
-      "summary": "조합설립 동의 철회 통지기한을 현행 60일 전에서 30일 전으로 단축한다는 내용이 기사와 요약 모두에 일치한다.\n개정안은 6월 16일부터 내년 1월 25일까지 입법예고 기간을 가진다는 점이 양쪽에 동일하게 제시된다.\n국토교통부가 도시 및 주거환경정비법 시행령 개정을 추진한다는 사실이 기사와 요약에서 모두 확인된다.",
-      "verification": "기사 본문 기반 AI 요약 · 최종 확인은 원문",
-      "article_count": 1,
-      "publisher_count": 1,
-      "last_published_at": "2026-12-15T17:42:08+09:00",
-      "sources": [
-        {
-          "title": "국토부, 재개발·재건축 문턱 낮춘다…조합설립 간소화·기반시설 규제 완화",
-          "publisher": "디벨로퍼뉴스",
-          "published_at": "2026-12-15T17:42:08+09:00",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBtY0NsUThGUTFOQVJzbC1TLXRFbGlqaFpIM0xtYVhhVHNhY0lXM1NIMXNzZlNEVXJWTDdiYmI2MTExbEM0M3E2NjlSSDRLQlRSNUhxdU1tUGNyeEFUZUlPTEpzdWJnMG5Z?oc=5"
-        }
-      ],
-      "summary_method": "gemini_article",
-      "summary_model": "gemini-3.5-flash-lite",
-      "summary_source_url": "https://www.dpnews.co.kr/news/articleView.html?idxno=2964",
-      "summary_version": 3,
-      "groq_reviewed": true
-    },
-    {
       "id": "07315ee0bd3f1e",
       "category": "송도 종합",
       "title": "인천, 첨단의료복합단지 재도전…송도 바이오 140곳 묶는다",
@@ -1154,6 +1199,28 @@
       "summary_method": "groq_article",
       "summary_model": "openai/gpt-oss-120b",
       "summary_source_url": "https://www.kyeonggi.com/article/20261215580418",
+      "summary_version": 3
+    },
+    {
+      "id": "146495e269aee0",
+      "category": "세금·대출",
+      "title": "집은 팔지 않고 세금만 피했다…국세청, 부동산 탈세 731억원 적발",
+      "summary": "국세청은 초고가주택 등 부동산 탈세 혐의자 104명을 조사해 총 731억원의 탈루 규모를 확인했다.\n이번 조사로 318억원의 세금을 추징했으며, 가장매매 40여건과 자금출처 조사 60여건 등을 적발했다.\n국세청은 7일 브리핑을 열고 검찰 고발 6명과 통고처분 4명 등의 엄정 조치 결과를 발표했다.",
+      "verification": "Gemini 기사 본문 요약 · 사실 미검증",
+      "article_count": 1,
+      "publisher_count": 1,
+      "last_published_at": "2026-12-15T17:00:00+09:00",
+      "sources": [
+        {
+          "title": "집은 팔지 않고 세금만 피했다…국세청, 부동산 탈세 731억원 적발",
+          "publisher": ":: 위즈경제 ::",
+          "published_at": "2026-12-15T17:00:00+09:00",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE53ZmxVYy1LWmtyUHBXRkFhQTRlR2ktOFd3am5MRUdYU2dTbVhPal9vTjRQUHZqdHhORGFkbmw3aDQyMnJadkJ6NTNTb2RhTFZUT0xTRA?oc=5"
+        }
+      ],
+      "summary_method": "gemini_article",
+      "summary_model": "gemini-3.5-flash-lite",
+      "summary_source_url": "https://wikyung.com/news/article?news=6057",
       "summary_version": 3
     },
     {
@@ -1201,6 +1268,25 @@
       "summary_version": 3
     },
     {
+      "id": "96ae9fbdae503a",
+      "category": "송도 종합",
+      "title": "[포토] 인천자유연대 “대한민국 자유민주주의를 지키자”…송도서 집회·행진 개최",
+      "summary": "",
+      "verification": "기사 본문 요약 대기",
+      "article_count": 1,
+      "publisher_count": 1,
+      "last_published_at": "2026-12-15T15:46:12+09:00",
+      "sources": [
+        {
+          "title": "[포토] 인천자유연대 “대한민국 자유민주주의를 지키자”…송도서 집회·행진 개최",
+          "publisher": "프리진뉴스",
+          "published_at": "2026-12-15T15:46:12+09:00",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5YdUtVTzJwSnBjcTJyWF9ESlI4UWRPNnp1ZF8tczVibFZDamNDbUNELVNGOGJmckoxeGYzdEJ2Qi1BeXR3TlJiOGc1dFBDeTUyMENza2NSQl9BaVNoOVRIazkwSVlITTRXdHBCUjc4RQ?oc=5"
+        }
+      ],
+      "summary_method": "headline_only"
+    },
+    {
       "id": "08620c67e92c1d",
       "category": "정책·규제",
       "title": "[아주사설│기본·원칙·상식] 부동산 정책, 강한 규제보다 일관된 원칙이 먼저다",
@@ -1220,47 +1306,6 @@
       "summary_method": "groq_article",
       "summary_model": "openai/gpt-oss-120b",
       "summary_source_url": "https://www.ajunews.com/view/20261215152732534",
-      "summary_version": 3
-    },
-    {
-      "id": "e59ec2ee441bf4",
-      "category": "정책·규제",
-      "title": "인천시교육청, 경제·금융·부동산교육 성과공유회 개최…102개 학교 운영 성과 공유",
-      "summary": "",
-      "verification": "기사 본문 요약 대기",
-      "article_count": 1,
-      "publisher_count": 1,
-      "last_published_at": "2026-12-15T15:15:48+09:00",
-      "sources": [
-        {
-          "title": "인천시교육청, 경제·금융·부동산교육 성과공유회 개최…102개 학교 운영 성과 공유",
-          "publisher": "여성종합뉴스",
-          "published_at": "2026-12-15T15:15:48+09:00",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE13Ql9na0FZQjUwdWxiSVVQUnNWbGplZEpDeHRrLV9yNkdWSkZQNThRNGxtdkFHajRhN01UQzV2QmxWTHhUTms1REVpZkZnd1Y4WmZ3cTlPOENHMTdNTF8tZDd1OGxRQzgzQnZSekJjNA?oc=5"
-        }
-      ],
-      "summary_method": "headline_only"
-    },
-    {
-      "id": "04339437792571",
-      "category": "정책·규제",
-      "title": "국토교통부'도시정비법 시행령' 개정안 입법예고",
-      "summary": "국토교통부는 정비사업의 주택공급을 지원하기 위해 도시정비법 시행령 개정안을 입법예고했다.\n전용 60세대 이하 소형주택을 3분의 2 이상 공급하면 1천 세대 이상이라도 공원 확보 기준이 완화된다.\n이번 개정안은 12월 16일부터 내년 1월 25일까지 입법예고 기간을 거쳐 추진된다.",
-      "verification": "Gemini 기사 본문 요약 · 사실 미검증",
-      "article_count": 1,
-      "publisher_count": 1,
-      "last_published_at": "2026-12-15T15:02:10+09:00",
-      "sources": [
-        {
-          "title": "국토교통부'도시정비법 시행령' 개정안 입법예고",
-          "publisher": "메트로타임즈",
-          "published_at": "2026-12-15T15:02:10+09:00",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5ZZWJ0WDRPbExJd0VGRW9CQkk1LU9qLTczZnd5YkJyc3BibXB0RDBBYzBKMjZ2RXItcS1vcV92THp6bllWR01HSGlzX0tZSy1NSGdyU3EtMU4?oc=5"
-        }
-      ],
-      "summary_method": "gemini_article",
-      "summary_model": "gemini-3.5-flash-lite",
-      "summary_source_url": "https://metrotimes.co.kr/View.aspx?No=4359456",
       "summary_version": 3
     },
     {
@@ -1312,7 +1357,7 @@
       "category": "정책·규제",
       "title": "소형주택 늘리면 공원·녹지 부담 준다… 재건축·재개발 사업성 개선 추진",
       "summary": "국토교통부는 소형주택 공급 확대 등 정비사업 제도를 개선하는 도시정비법 시행령 개정안을 마련했다.\n개정안은 1000세대 이상 사업장이 전용 60㎡ 이하 주택을 3분의 2 이상 공급하면 공원·녹지 기준을 세대당 2㎡로 완화한다.\n이번 개정안은 12월 16일부터 내년 1월 25일까지 입법예고된다.",
-      "verification": "Gemini 기사 본문 요약 · 사실 미검증",
+      "verification": "기사 본문 기반 AI 요약 · 최종 확인은 원문",
       "article_count": 1,
       "publisher_count": 1,
       "last_published_at": "2026-12-15T14:06:15+09:00",
@@ -1374,6 +1419,25 @@
       "summary_version": 3
     },
     {
+      "id": "20d6dc237a381c",
+      "category": "송도 종합",
+      "title": "송도 제임스메디슨, 코넬대 이어 케이스웨스턴리저브대 합격생 배출",
+      "summary": "",
+      "verification": "기사 본문 요약 대기",
+      "article_count": 1,
+      "publisher_count": 1,
+      "last_published_at": "2026-12-15T13:11:25+09:00",
+      "sources": [
+        {
+          "title": "송도 제임스메디슨, 코넬대 이어 케이스웨스턴리저브대 합격생 배출",
+          "publisher": "하이뉴스",
+          "published_at": "2026-12-15T13:11:25+09:00",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9GV21FcmotdUpPTjd5WTNJVXZiZU9rY05tOVk0TDRNSHJyaUtSd1B4bUNaOXRpOXRnTF9LcmdMd3llWWJ4S3MyTkctLWYyTDlJOUxqaThPcWc3Z3dIMHhuaC1yZkNhYl9RYUVmLWNkWVh3ZW5COG00?oc=5"
+        }
+      ],
+      "summary_method": "headline_only"
+    },
+    {
       "id": "44a88b191f0341",
       "category": "정책·규제",
       "title": "임대주택·청년 주거지원 궁금하다면…16일 양재 aT센터서 ‘주거복지 페스타’",
@@ -1391,6 +1455,56 @@
         }
       ],
       "summary_method": "headline_only"
+    },
+    {
+      "id": "af5819ca89976d",
+      "category": "정책·규제",
+      "title": "청년·무주택자 주거 고민 한자리에…국토부, 주거복지 페스타 개최",
+      "summary": "국토교통부는 서울 양재 aT센터에서 2026 대한민국 주거복지 페스타를 개최한다고 밝혔다.\n행사장에는 지방정부와 LH 등이 참여하는 홍보부스가 마련되어 다양한 상담을 제공한다.\n이번 행사는 16일 오전 10시부터 오후 6시까지 진행된다.",
+      "verification": "Gemini 기사 본문 요약 · 사실 미검증",
+      "article_count": 2,
+      "publisher_count": 2,
+      "last_published_at": "2026-12-15T11:01:01+09:00",
+      "sources": [
+        {
+          "title": "청년·무주택자 주거 고민 한자리에…국토부, 주거복지 페스타 개최",
+          "publisher": "더팩트",
+          "published_at": "2026-12-15T11:01:01+09:00",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9xSTBKSGJGZ2lKNjh3akhhdDVkMkZpMTBCdzgxeFV1QVktSjNaTnRnbXJKQTJiTHgzbXVIYzBnUlpGRzIxSUdTb0dENHBlUE9fWEVrN2ZWUVF6QdIBVEFVX3lxTE9aMlBsTnBONDhaeDdvd0hXMmhOQkFZd0xaaEJrMlUtSUdQaXJrbU1ERXlEYktIODByTzZYVkJnUFZHWVZ2ZkVyMXR0emU4Z1BwaTdDdQ?oc=5"
+        },
+        {
+          "title": "\"맞춤형 주거복지정책 한자리에\"…국토부 주거복지 페스타 개최",
+          "publisher": "매일경제 마켓",
+          "published_at": "2026-12-15T11:00:06+09:00",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1zUGxlYnU0Q0pUd2U5Tk9UT2dDWE1wVkRIeHR5SUZLOXl3WG5vZ0tRZnhaM0hPLTZaVDl5T1QxdVVxNkZjaGFBTllKU3c2a2t1aHc?oc=5"
+        }
+      ],
+      "summary_method": "gemini_article",
+      "summary_model": "gemini-3.5-flash-lite",
+      "summary_source_url": "https://news.tf.co.kr/read/economy/2401027.htm",
+      "summary_version": 3
+    },
+    {
+      "id": "bed5fab1b511a9",
+      "category": "정책·규제",
+      "title": "재건축·재개발 단지, 녹지 의무면적 줄어든다…세입자, 임대주택 입주 쉬워져",
+      "summary": "국토교통부는 재건축과 재개발 단지의 공원녹지 의무면적을 줄이는 도시정비법 시행령 개정안을 마련했다.\n전용면적 60제곱미터 이하 주택을 3분의 2 이상 공급하면 공원녹지 기준이 가구당 3제곱미터에서 2제곱미터로 완화된다.\n이번 개정안은 오는 16일부터 내년 1월 25일까지 입법예고 된다.",
+      "verification": "Gemini 기사 본문 요약 · 사실 미검증",
+      "article_count": 1,
+      "publisher_count": 1,
+      "last_published_at": "2026-12-15T11:00:00+09:00",
+      "sources": [
+        {
+          "title": "재건축·재개발 단지, 녹지 의무면적 줄어든다…세입자, 임대주택 입주 쉬워져",
+          "publisher": "뉴스핌",
+          "published_at": "2026-12-15T11:00:00+09:00",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9FVXRkYW5RWGlHeFdWdE1jTHlMUU85Y2tBeTBCaHJtRWE0VnJFV1F6TWVLdkxjTDdfSkZIUWp0ZURHTnZaVFNobk9CVXhSS3dkcFJ5dDRuVGl3VzN1?oc=5"
+        }
+      ],
+      "summary_method": "gemini_article",
+      "summary_model": "gemini-3.5-flash-lite",
+      "summary_source_url": "https://www.newspim.com/news/view/20261215000153",
+      "summary_version": 3
     },
     {
       "id": "30fe52a9c125b0",
@@ -1412,6 +1526,40 @@
       "summary_method": "groq_article",
       "summary_model": "openai/gpt-oss-120b",
       "summary_source_url": "https://stock.mk.co.kr/news/view/1217354",
+      "summary_version": 3
+    },
+    {
+      "id": "09a93df1645bfa",
+      "category": "세금·대출",
+      "title": "양도세, 한국 재산 관련 세수 비중 OECD 1위",
+      "summary": "한국의 전체 세수에서 재산 관련 세금이 차지하는 비중이 경제협력개발기구 회원국 가운데 3년 연속 가장 높았다.\n지난해 총조세 수입 대비 재산 관련 세수 비중은 11.5%였으며 거래세와 상속·증여세 비중이 각각 1위를 기록했다.\n국회예산정책처는 반도체 업종 실적 호조에 힘입어 내년 법인세가 올해 전망치보다 83조8000억원 늘어날 것으로 내다봤다.",
+      "verification": "Gemini 기사 본문 요약 · 사실 미검증",
+      "article_count": 3,
+      "publisher_count": 3,
+      "last_published_at": "2026-12-15T09:52:43+09:00",
+      "sources": [
+        {
+          "title": "양도세, 한국 재산 관련 세수 비중 OECD 1위",
+          "publisher": "용인신문",
+          "published_at": "2026-12-15T09:52:43+09:00",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1xZFBGUHZWX3pySGlTcHpTVjFORUF5WVRiYUtWVDVjVGZNSllKS05tdE1lclE0R0xCYVRwb25RZjlRMFlBWm96aTlyUzBvWGpoYktXYk1kck5tWjJ0bEhqVkFxYVE?oc=5"
+        },
+        {
+          "title": "한국 재산 관련 세수 비중 OECD 1위…부동산 보유세는 12위",
+          "publisher": "아시아투데이",
+          "published_at": "2026-12-13T10:09:13+09:00",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5NbG5keHV6bkZJbmZ2bWl3dUZwVE5HV3dNandGNi1rdFRocDdnT0FyVmtrMm5jRjhrdl9zcmhQRktIZmpYakNlT1VHdVlRZXJHTlFmWFpZd0JpU3NZRDFEcU5ILUIzU3hwRW9rN3pB?oc=5"
+        },
+        {
+          "title": "한국 부동산 보유세 비중 OECD 12위⋯취득세 부담은 여전",
+          "publisher": "이투데이",
+          "published_at": "2026-12-13T08:36:00+09:00",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8zM3RpcktqMG12NVNlNGlnVFpXbTY3VlZXWXpmX3FkN0hsY29ZZ05XUVgwZ0pUUHZsOUdvMW1mZWd5YWlvSmNkX3o2N1FBdEtNS0pkNGhkUHh2ci1tWTNIekNQeUxLUDhKZmljelFB?oc=5"
+        }
+      ],
+      "summary_method": "gemini_article",
+      "summary_model": "gemini-3.5-flash-lite",
+      "summary_source_url": "https://www.asiatoday.co.kr/kn/view.php?key=20261213010004970",
       "summary_version": 3
     },
     {
@@ -1482,7 +1630,7 @@
       "category": "송도 종합",
       "title": "연수구, 송도국제도시정책자문위원회 출범",
       "summary": "연수구청장 이재호가 송도국제도시정책자문위원회 출범을 기념촬영했다.\n위원회는 송도국제도시 정책 자문을 목적으로 위원들을 구성했다.\n위원회는 향후 정책 자문 활동을 지속적으로 진행할 계획이다.",
-      "verification": "Groq 기사 본문 요약 · 사실 미검증",
+      "verification": "기사 본문 기반 AI 요약 · 최종 확인은 원문",
       "article_count": 8,
       "publisher_count": 8,
       "last_published_at": "2026-12-14T22:58:25+09:00",
@@ -1609,8 +1757,8 @@
       "title": "내년부터 고가주택·다주택자 대출 더 죈다···위험가중치 최대 4배",
       "summary": "금융당국은 내년부터 고가주택 및 다주택자 대출에 대한 은행권 자본규제를 강화한다.\n고위험 주택담보대출에 적용되는 위험가중치는 최대 4배까지 차등 적용된다.\n새로운 기준은 내년 1분기 업무보고서부터 적용될 예정이다.",
       "verification": "기사 본문 기반 AI 요약 · 최종 확인은 원문",
-      "article_count": 8,
-      "publisher_count": 8,
+      "article_count": 2,
+      "publisher_count": 2,
       "last_published_at": "2026-12-14T18:09:19+09:00",
       "sources": [
         {
@@ -1618,42 +1766,6 @@
           "publisher": "공유경제신문",
           "published_at": "2026-12-14T18:09:19+09:00",
           "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5GeThSTEY0U2ZpanBmRU0yMGp6RWVXMVViVHdxWkJFTlpGTjhSYTJQelR3T280bWpTMkdidmMxSnd1R1pUSE8yX0RQYmhJTzZEOGRYMEQzckQ4VHZneWVTR1F6QWdxdUJ4a0E?oc=5"
-        },
-        {
-          "title": "고가주택·다주택자 대출 문턱 높아진다…위험가중치 최대 4배",
-          "publisher": "소비자를위한신문",
-          "published_at": "2026-12-10T23:23:23+09:00",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5GZEUwRnB3M2tFZ0NWWUdhN2d6VkhoSVZyMEpzVW9UVXNIcmJPbDRyU1U5TXhYaTlMX04tVS1mSWMwZDQ1RTFQREVzaGxwbVk3RHNUQXRtNWxLbEU1SDJydjFnbTZYY0hGcm9aWXhucw?oc=5"
-        },
-        {
-          "title": "고가주택·고액 주택담보대출 문턱 높아진다…위험가중치 최대 4배",
-          "publisher": "서울신문",
-          "published_at": "2026-12-10T19:11:50+09:00",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE85MEdWTFdoMFZBVzYwSl82b0NhT2VQQXJLaXBRdE13NEJlQXI0eHRoZThqWTQxVFVONGpla1hJTkd3cWhsR1daREl2TnRMLXlON2pPdWlxRnBSUWpWNncxUDBZUE9lUGlpN2RkZ1pzaw?oc=5"
-        },
-        {
-          "title": "내년 아파트 주담대 문턱 높아진다… 은행 위험가중치 최대 4배",
-          "publisher": "파이낸셜뉴스",
-          "published_at": "2026-12-10T18:25:54+09:00",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5WRzBQWUF2dzhtNmtpd2xYSnI0cmo5UmwtbGpXN1V1Uy0zOFBZeUZpRnNjZ24ySl82aFpmby15ZVZDUFVzNEJRcnRoVnlWV3pENnZVMGxCWFJFdw?oc=5"
-        },
-        {
-          "title": "고가주택·고액 주담대 '위험가중치 4배'…내년 은행 대출 문 좁아진다",
-          "publisher": "전남일보|진일보",
-          "published_at": "2026-12-10T16:51:22+09:00",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5TalRGTjd5SmxoR2NxZm9VYlV1MmgtNGNPYlpoUnBSZTJWTVkzX01VLWVpNGpabGJUbDc5NWExOGkzazNxVUlraWNxcHA2bUxPNC1HZ0tZVll3UjU0YWhTcEkwei12cWtFOVpLSjk3UQ?oc=5"
-        },
-        {
-          "title": "25억 넘는 고가주택 대출 문턱 높인다…주담대 위험가중치 최대 4배",
-          "publisher": "중앙일보",
-          "published_at": "2026-12-10T13:19:35+09:00",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4xMU9vb0hBVXBnMXpOenllb0YtXzd3SWp2eFZZeDR6TldFX3ZSUUExblhmVFJoV1E1WEpzdlozTFFWakotbFQ4QlpGNlJjaGZmTVZMQjdR?oc=5"
-        },
-        {
-          "title": "고가주택·고액 주담대 문턱 높인다…위험가중치 최대 4배",
-          "publisher": "연합뉴스",
-          "published_at": "2026-12-10T12:00:01+09:00",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NS252bHpnU0o2OEJLcVl1TU5pa2E4blItUld4akJTX3BucWgxcVdzbkstcmtsWmFZNnpBLVNPbWVSRWtRUzdvb1ZJVl9ETHlkRkdfU3I5WFpLRHfSAWBBVV95cUxOU0tKb2luNERQd3BHdUZMaVdESjhrTFVpalBldlkwdDM4eU9YY3ltRFF3eVRyUjVybDlZSy1tbk1uWlBlOGJ0R0RIY1RuQzJuSUxRV3VIVkt4d05Ec19MWHA?oc=5"
         },
         {
           "title": "고가주택·다주택자·고액 주담대 더 죈다…은행 위험가중치 최대 4배로",
@@ -1674,8 +1786,8 @@
       "title": "인천환경공단 송도사업소, 악취관리 평가 최우수상",
       "summary": "인천환경공단 송도사업소가 음식물류폐기물 처리시설의 밀폐화와 탈취설비 개선을 통해 배출구 복합악취 수치를 법적 허용기준보다 60% 이상 낮췄다.\n송도사업소는 11일 한국환경공단 주관 악취기술진단 완료시설 운영관리평가에서 최우수상을 수상하고 이사장 상장과 상금 150만원을 받았다.\n앞서 11월 25일 공개된 성과에 따르면 올해 악취 개선 과제 113건의 평균 복합악취 희석배수는 개선 전보다 86.5% 감소했다.",
       "verification": "기사 본문 기반 AI 요약 · 최종 확인은 원문",
-      "article_count": 4,
-      "publisher_count": 4,
+      "article_count": 5,
+      "publisher_count": 5,
       "last_published_at": "2026-12-14T17:48:00+09:00",
       "sources": [
         {
@@ -1701,6 +1813,12 @@
           "publisher": "중도일보",
           "published_at": "2026-12-14T09:55:31+09:00",
           "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9fVTc0bThYSU1QV3c0Ym54a0xYcVJQVi14MFJCTkI0Y2s2NXYtbTBoR01GYmRYMzVPUmJYVGt1UjVmYlc2UVdHd0pFVWNrN2dDWHVNM0tRZUxkU21mYVp2ZWhNR0U?oc=5"
+        },
+        {
+          "title": "인천환경공단 송도사업소, 악취시설 평가 최우수상",
+          "publisher": "국제뉴스",
+          "published_at": "2026-12-13T20:47:16+09:00",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE55d0JFU2RIaDdhWll2OWg1MDVwN25hNXFiU2o3T1JMRUJWWGJ1SXFGc3Z1QXZlX09MS0hlT0o4eWstZldyZ0o4U1E2UXllQV9ULWtqcHZWNmZRcmoxN0ttRGVpQTBRNkI2TDNKMDVn?oc=5"
         }
       ],
       "summary_method": "gemini_article",
@@ -1770,28 +1888,6 @@
         }
       ],
       "summary_method": "headline_only"
-    },
-    {
-      "id": "1dbba6729eb15f",
-      "category": "송도 종합",
-      "title": "롯데바이오로직스, 송도 지역사회와 상생 확대…사회공헌 캠페인 강화",
-      "summary": "롯데바이오로직스가 인천 송도 지역사회를 중심으로 사회공헌 활동을 이어가고 있다.\n지난 4일 인천경제자유구역청 등과 난방 취약 가구를 대상으로 연탄 나눔 활동을 펼쳤다.\n회사는 앞으로도 지역 기관 및 기업들과 협력해 사회공헌 활동을 확대할 계획이다.",
-      "verification": "기사 본문 기반 AI 요약 · 최종 확인은 원문",
-      "article_count": 1,
-      "publisher_count": 1,
-      "last_published_at": "2026-12-14T16:52:14+09:00",
-      "sources": [
-        {
-          "title": "롯데바이오로직스, 송도 지역사회와 상생 확대…사회공헌 캠페인 강화",
-          "publisher": "폴리뉴스 Polinews",
-          "published_at": "2026-12-14T16:52:14+09:00",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5zZ2V3UHQ5ZFktY2lSVVZ0MVNXN3BnSFRlMF9lMkQ1TlJ0T1ViejltYWQ2dU1PUm1mczYyXzMyXzh5bk5JdS02NFJRSlh3NUVSdGoxQkxoNkMwalV5azhaYWRDZlQtV0Rub3BIcHRR?oc=5"
-        }
-      ],
-      "summary_method": "gemini_article",
-      "summary_model": "gemini-3.5-flash-lite",
-      "summary_source_url": "https://www.polinews.co.kr/news/articleView.html?idxno=750696",
-      "summary_version": 3
     },
     {
       "id": "1afcbbd5a2e01a",
@@ -1886,7 +1982,7 @@
       "category": "송도 종합",
       "title": "롯데바이오로직스, 송도 준공 이어 ‘지역 상생’ 박차",
       "summary": "롯데바이오로직스가 올해 인천 송도 바이오 캠퍼스 1공장을 준공했다.\n임직원 봉사단은 사랑의 연탄 나눔과 생명나눔 헌혈 봉사를 진행했다.\n봉사 활동은 지난 4일과 14일에 걸쳐 인천 지역사회에서 시행됐다.",
-      "verification": "Gemini 기사 본문 요약 · 사실 미검증",
+      "verification": "기사 본문 기반 AI 요약 · 최종 확인은 원문",
       "article_count": 1,
       "publisher_count": 1,
       "last_published_at": "2026-12-14T14:58:31+09:00",
@@ -1904,33 +2000,11 @@
       "summary_version": 3
     },
     {
-      "id": "9c4a9e957691cf",
-      "category": "정책·규제",
-      "title": "글로벌 ESG 규제를 성장 기회로...인천경제자유구역 입주기업 혁신 성과 공유",
-      "summary": "인천경제자유구역청과 인천상공회의소가 2026년 IFEZ ESG 지원사업 성과 공유회를 개최했다.\n행사에서는 맞춤형 컨설팅과 인증 취득 지원 실적 발표 및 우수 기업의 혁신 성과 공유가 진행됐다.\n양 기관은 지역 기업들이 글로벌 ESG 규제를 성장의 기회로 활용할 수 있도록 도울 예정이다.",
-      "verification": "기사 본문 기반 AI 요약 · 최종 확인은 원문",
-      "article_count": 1,
-      "publisher_count": 1,
-      "last_published_at": "2026-12-14T14:00:00+09:00",
-      "sources": [
-        {
-          "title": "글로벌 ESG 규제를 성장 기회로...인천경제자유구역 입주기업 혁신 성과 공유",
-          "publisher": "중부일보",
-          "published_at": "2026-12-14T14:00:00+09:00",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9SaUlQQ0Z2VHUxOEc5cDFSOWttZmZfbWloLUNVV0JfSG1jRjZpTTFfTzl0UmN6RWllUlo4ZEhtTHk4SFhmLUV4WHpiWkV1YkVNYVNkNUttejYwSWlaMkRBRjdCbW43LUpRZHRQdGdmQQ?oc=5"
-        }
-      ],
-      "summary_method": "gemini_article",
-      "summary_model": "gemini-3.5-flash-lite",
-      "summary_source_url": "https://www.joongboo.com/news/articleView.html?idxno=363745255",
-      "summary_version": 3
-    },
-    {
       "id": "5f12ad7b2959ce",
       "category": "송도 종합",
       "title": "캠시스, 송도동 토지 자산재평가 결정…장부가액 11,663,600,000원",
       "summary": "코스닥 상장사 캠시스가 인천시 연수구 송도동 토지에 대한 자산재평가를 실시하기로 결정했다고 공시했다.\n이번 재평가 대상 토지의 장부가액은 2026년 9월 30일 기준으로 116억 6,360만 원이다.\n해당 자산재평가의 기준일은 2026년 12월 31일로 예정되어 있다.",
-      "verification": "Gemini 기사 본문 요약 · 사실 미검증",
+      "verification": "기사 본문 기반 AI 요약 · 최종 확인은 원문",
       "article_count": 1,
       "publisher_count": 1,
       "last_published_at": "2026-12-14T13:35:49+09:00",
@@ -1971,7 +2045,7 @@
       "category": "송도 종합",
       "title": "인천 연수구, 송도 정책에 주민 목소리 담는다…자문위원 18명 위촉",
       "summary": "인천 연수구가 송도국제도시 정책에 주민 의견을 담기 위한 정책자문위원회를 출범했다.\n당연직 2명과 위촉직 16명을 포함해 총 18명의 위원이 2년 임기로 위촉됐다.\n연수구는 지난 10일 제2청사에서 위촉식을 개최하고 본격적인 운영을 시작했다.",
-      "verification": "Gemini 기사 본문 요약 · 사실 미검증",
+      "verification": "기사 본문 기반 AI 요약 · 최종 확인은 원문",
       "article_count": 1,
       "publisher_count": 1,
       "last_published_at": "2026-12-14T12:54:52+09:00",
@@ -2016,8 +2090,8 @@
       "title": "고위험 주담대 규제 강화…은행 대출 문턱 높아진다",
       "summary": "금융당국은 2027년 1분기부터 고위험 주택담보대출에 대한 위험가중치 규제를 강화한다.\n대출액 4억원과 DSR 35% 초과 대출에는 위험가중치를 3배 적용하고 주택가 25억원과 LTV 40% 초과 대출에는 4배로 높인다.\n예금은행의 주택담보대출 금리는 올해 1월 연 4.29%에서 10월 연 4.98%까지 상승했다.",
       "verification": "기사 본문 기반 AI 요약 · 최종 확인은 원문",
-      "article_count": 1,
-      "publisher_count": 1,
+      "article_count": 3,
+      "publisher_count": 3,
       "last_published_at": "2026-12-14T12:40:36+09:00",
       "sources": [
         {
@@ -2025,6 +2099,18 @@
           "publisher": "https://www.thedailyeconomy.kr/",
           "published_at": "2026-12-14T12:40:36+09:00",
           "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1yTHRLUGxmWHhHUHpuVERlbFg0VDJ0OWJ4NlNNbktVc3VZSGJUdW5SZjdFLWdIbnVFR0FNUm1kZ2JFZ3ltSE01Wl9ZOVZKN2o2RU12ZnpSdTNCT3JzTWhBOUM1d0JZcHdwZ0RlRjJRNS0?oc=5"
+        },
+        {
+          "title": "내년 아파트 주담대 문턱 높아진다… 은행 위험가중치 최대 4배",
+          "publisher": "파이낸셜뉴스",
+          "published_at": "2026-12-10T18:25:54+09:00",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5WRzBQWUF2dzhtNmtpd2xYSnI0cmo5UmwtbGpXN1V1Uy0zOFBZeUZpRnNjZ24ySl82aFpmby15ZVZDUFVzNEJRcnRoVnlWV3pENnZVMGxCWFJFdw?oc=5"
+        },
+        {
+          "title": "고가주택·고액 주담대 '위험가중치 4배'…내년 은행 대출 문 좁아진다",
+          "publisher": "전남일보|진일보",
+          "published_at": "2026-12-10T16:51:22+09:00",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5TalRGTjd5SmxoR2NxZm9VYlV1MmgtNGNPYlpoUnBSZTJWTVkzX01VLWVpNGpabGJUbDc5NWExOGkzazNxVUlraWNxcHA2bUxPNC1HZ0tZVll3UjU0YWhTcEkwei12cWtFOVpLSjk3UQ?oc=5"
         }
       ],
       "summary_method": "gemini_article",
@@ -2074,34 +2160,6 @@
       "summary_method": "gemini_article",
       "summary_model": "gemini-3.5-flash-lite",
       "summary_source_url": "https://www.financialreview.co.kr/news/articleView.html?idxno=47100",
-      "summary_version": 3
-    },
-    {
-      "id": "dfded02c146392",
-      "category": "세금·대출",
-      "title": "[e키워드] 주담대 위험가중치 최대 4배···11월 가계대출 5.8兆↑",
-      "summary": "금융위원회는 고위험 주택담보대출의 은행 위험가중치를 2~4배로 높이는 자본규제 개편안을 발표했다.\n11월 전 금융권 가계대출은 5조8000억원 늘었으나 주택담보대출은 4조1000억원 증가해 전월보다 증가폭이 커졌다.\n금융당국은 은행업감독업무 시행세칙 개정 등을 거쳐 2027년 1분기 업무보고서부터 개편 기준으로 자본비율을 산출할 계획이다.",
-      "verification": "기사 본문 기반 AI 요약 · 최종 확인은 원문",
-      "article_count": 2,
-      "publisher_count": 2,
-      "last_published_at": "2026-12-14T10:52:50+09:00",
-      "sources": [
-        {
-          "title": "[e키워드] 주담대 위험가중치 최대 4배···11월 가계대출 5.8兆↑",
-          "publisher": "시사저널e",
-          "published_at": "2026-12-14T10:52:50+09:00",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBBWEw5UE8tM3BRUE1YUWFjRjJqcV82MmJRSDRDTkxuUEx4QU1neG5pQzFSaXNWY3ZaTHN3aV9DdUYzWFZJMXN3MDRjdG9zUkxwNVczOHF5b0ZTQnp5MnRJMlJ2ekJHWW42LXRxU0ZsNk85dw?oc=5"
-        },
-        {
-          "title": "가계대출 증가폭 축소…내년 고위험 주담대 위험가중치 최대 4배",
-          "publisher": "글로벌이코노믹",
-          "published_at": "2026-12-10T16:45:31+09:00",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNalBCMnhtSzZqRGg5Z2I4VTZpV2pwWDZqZVZIS3I3QnBpcThkcC1KdC1DQzJBMlpjd0ctTDViQlZRel9BcWxEWDhIRGd3SUJkbEt0MnJYTXNKZHVzeV9KQTV3VVFmUGFvRnZoZWYzTVNJa0twX1h4aW1mUVlTNnRmU3lCYzM?oc=5"
-        }
-      ],
-      "summary_method": "gemini_article",
-      "summary_model": "gemini-3.5-flash-lite",
-      "summary_source_url": "https://www.sisajournal-e.com/news/articleView.html?idxno=425764",
       "summary_version": 3
     },
     {
@@ -2197,7 +2255,7 @@
       "category": "세금·대출",
       "title": "[사설] 재산 세수 비중 OECD 1위인데 보유세 더 늘린 정부",
       "summary": "지난해 한국의 총조세 수입 대비 재산 관련 세수 비중이 11.5퍼센트를 기록했다.\n이는 경제협력개발기구 회원국 중 가장 높은 수준인 것으로 나타났다.\n거래세는 2024년 기준 총조세의 5.9퍼센트를 차지해 평균의 5배에 달했다.",
-      "verification": "Gemini 기사 본문 요약 · 사실 미검증",
+      "verification": "기사 본문 기반 AI 요약 · 최종 확인은 원문",
       "article_count": 1,
       "publisher_count": 1,
       "last_published_at": "2026-12-14T00:03:00+09:00",
@@ -2288,7 +2346,7 @@
       "category": "송도 종합",
       "title": "연내 공모도 무산… 기약없는 인천 송도 R2 부지 개발사업 잔혹사",
       "summary": "인천 송도국제도시 R2 부지 개발사업이 기관 간 가이드라인 이견으로 연내 공모가 무산됐다.\niH와 인천경제청은 적정 세대 수와 공공 기여 비율 등의 구체적인 기준을 두고 합의를 찾지 못하고 있다.\n사업이 수년째 지연되면서 구체적인 공모 시기 역시 예측하기 어려운 상황이다.",
-      "verification": "Gemini 기사 본문 요약 · 사실 미검증",
+      "verification": "기사 본문 기반 AI 요약 · 최종 확인은 원문",
       "article_count": 1,
       "publisher_count": 1,
       "last_published_at": "2026-12-13T14:06:00+09:00",
@@ -2333,7 +2391,7 @@
       "category": "세금·대출",
       "title": "“이미 받은 주담대 잔액까지 겨냥”…48조 3천억 불어난 가계빚, 내년 ‘고가·고액 대출’ 죈다",
       "summary": "올해 11개월 만에 전 금융권 가계대출이 48조 3000억원 급증한 것으로 집계됐다.\n금융당국은 내년 1분기부터 고가 및 고액 주담대의 위험가중치를 최대 4배로 높인다.\n개편된 규정은 신규 취급액뿐만 아니라 은행이 이미 보유한 기존 주담대 잔액에도 일괄 반영된다.",
-      "verification": "Gemini 기사 본문 요약 · 사실 미검증",
+      "verification": "기사 본문 기반 AI 요약 · 최종 확인은 원문",
       "article_count": 1,
       "publisher_count": 1,
       "last_published_at": "2026-12-13T12:18:00+09:00",
@@ -2355,7 +2413,7 @@
       "category": "개발·교통",
       "title": "송도 11-1공구 중 1·2구역 기반시설 이달 준공",
       "summary": "송도 11-1공구 1·2구역 기반시설이 이달 말에 준공됩니다.\n1-2구역은 2천301억8천400만 원을 투입해 공정률이 92.15%에 달했습니다.\n현재 시운전 중이며, 이번 달 말에 최종 완공될 예정입니다.",
-      "verification": "Groq 기사 본문 요약 · 사실 미검증",
+      "verification": "기사 본문 기반 AI 요약 · 최종 확인은 원문",
       "article_count": 1,
       "publisher_count": 1,
       "last_published_at": "2026-12-13T12:02:24+09:00",
@@ -2417,21 +2475,15 @@
       "summary_version": 3
     },
     {
-      "id": "a89f9210b8f818",
+      "id": "ea489dbc4b7be1",
       "category": "정책·규제",
-      "title": "국토장관 \"내년 예산 44%가 공적주택…정책은 예산으로 말하는 것\"",
-      "summary": "홍 장관은 내년 국토부 예산의 44%를 공적주택 공급에 배정한다는 발표를 했다.\n예산 30조5천억원으로 21만8천 가구를 공급하고, 청년 월세 지원과 주거급여를 확대한다.\n2차 공공기관 이전 대상은 350여곳이며, 정주 여건 개선 방안은 내년 1분기에 발표한다.",
-      "verification": "기사 본문 기반 AI 요약 · 최종 확인은 원문",
-      "article_count": 2,
-      "publisher_count": 2,
-      "last_published_at": "2026-12-13T10:41:00+09:00",
+      "title": "국토장관 \"내년 예산 44%가 공적주택…정책은 결국 예산\"",
+      "summary": "",
+      "verification": "기사 본문 요약 대기",
+      "article_count": 1,
+      "publisher_count": 1,
+      "last_published_at": "2026-12-13T05:31:20+09:00",
       "sources": [
-        {
-          "title": "국토장관 \"내년 예산 44%가 공적주택…정책은 예산으로 말하는 것\"",
-          "publisher": "중앙이코노미뉴스",
-          "published_at": "2026-12-13T10:41:00+09:00",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5GUGJFaTBxdV9oXzYxQ0lWVExmdmZMTkpGd1gzdDhwNVVsQlNXY0wzY3hCWGkybTN0UmdXNXlFaDRqVGJYZkNVaG5uVG1ZWGtfeUduYk9tLXZ2R2Q1SEk3X2hzRkllZDZrdlBKSTlDdFBTZw?oc=5"
-        },
         {
           "title": "국토장관 \"내년 예산 44%가 공적주택…정책은 결국 예산\"",
           "publisher": "연합뉴스",
@@ -2439,44 +2491,7 @@
           "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9fQWlpdjZsckdmYk9pRlpYSXBwNTR5Rk5sU096Z2NMTHhoeW1acFF4dGFtLVpoSzBSVl93LXZXZTJVbWlYcEtfNkhmcGotX0JBaGdCLXc0bk1LNW_SAWBBVV95cUxNV19IRmpZRTVYUkREN2w4aGxiOU5pdlA0NlhCajhjLXc3QldCbDBGa1dMTmNtQ0tQcEpTYUk1b01QZHFJT0V3d1BaYlpsb3lXcVlPcS1aZjMwN0FNUTdfa3k?oc=5"
         }
       ],
-      "summary_method": "groq_article",
-      "summary_model": "openai/gpt-oss-120b",
-      "summary_source_url": "https://www.yna.co.kr/view/AKR20261212045100003",
-      "summary_version": 3
-    },
-    {
-      "id": "74ae042cf78471",
-      "category": "송도 종합",
-      "title": "인천 송도~서울 강남 광역버스 5대 추가 운행",
-      "summary": "인천시가 2027년 1월 4일부터 광역 M버스 5대를 추가 투입합니다.\n전체 차량이 17대에서 22대로 29.4% 늘어나 배차간격이 30~120분으로 단축됩니다.\n증차는 2027년 1월 4일부터 시행돼 서울 강남권 접근성을 높일 계획입니다.",
-      "verification": "Groq 기사 본문 요약 · 사실 미검증",
-      "article_count": 3,
-      "publisher_count": 3,
-      "last_published_at": "2026-12-13T00:00:00+09:00",
-      "sources": [
-        {
-          "title": "인천 송도~서울 강남 광역버스 5대 추가 운행",
-          "publisher": "시니어오늘",
-          "published_at": "2026-12-13T00:00:00+09:00",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5FWWlNSVJjQ1VPRnpOdG51NFRVUE5NR1NDa1diR3dpbWRFVExpNWU0RHpLRXNIN0cwQ2JBQXN4ZFpKZEdpYUFWWnpqUVhWZGs2ckRaZWxQZ3JJN1dDOFBLX25HLTNRWVZ1QkU0T0hpVQ?oc=5"
-        },
-        {
-          "title": "`인천 송도~서울 강남` 오가는 광역급행(M)버스 추가 증차 운행",
-          "publisher": "일간경인",
-          "published_at": "2026-12-10T16:33:00+09:00",
-          "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBlb3FOZ05WWTdNUHlCNHFjeVE1eENsNTRISVR0YVhiWWlXaFN0TjlMNzhlMkxHajhjT3pOeUctcElTN2N4?oc=5"
-        },
-        {
-          "title": "인천~서울 강남 광역 M버스 5대 증차··· 송도~강남 배차간격 줄어든다",
-          "publisher": "인천투데이",
-          "published_at": "2026-12-10T08:46:14+09:00",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBza3RZZXFvMGxDRmFJOWp6b2RUNUJSa2dHSEpYTV9JZVhaQ0FXUGpFSXRwbmdxZnVHci1UU0tKNmdXc3dNSEtsQjRkVVRNTkpILUotSm5HREE3dFJFWThOZkhlT3JsZkNtM3pNalRyRC0?oc=5"
-        }
-      ],
-      "summary_method": "groq_article",
-      "summary_model": "openai/gpt-oss-120b",
-      "summary_source_url": "https://www.incheontoday.com/news/articleView.html?idxno=327568",
-      "summary_version": 3
+      "summary_method": "headline_only"
     },
     {
       "id": "24b79c6ca427da",
@@ -2528,7 +2543,7 @@
       "category": "송도 종합",
       "title": "한국서예협회 2026년도서예전시지원사업 차세대서예작가전\"죽지마라 제발 戰爭너머\"인천송도 글로벌캠퍼스 전시관에서 개최",
       "summary": "한국서예협회가 주관하는 차세대서예작가전이 12월 4일부터 27일까지 인천 송도 글로벌캠퍼스 전시관에서 열린다.\n전시 주제는 ‘죽지마라, 제발‑전·쟁 너머’이며, 이동국 독립큐레이터가 총괄기획을 맡아 전쟁과 평화를 서예와 디지털 영상으로 융합한다.\n전시 기간 동안 관객 참여형 프로그램이 진행될 예정이며, 전시 종료 후 평가와 향후 전시 계획이 발표될 예정이다.",
-      "verification": "Groq 기사 본문 요약 · 사실 미검증",
+      "verification": "기사 본문 기반 AI 요약 · 최종 확인은 원문",
       "article_count": 1,
       "publisher_count": 1,
       "last_published_at": "2026-12-12T10:59:33+09:00",
@@ -2565,6 +2580,28 @@
       "summary_method": "groq_article",
       "summary_model": "openai/gpt-oss-120b",
       "summary_source_url": "https://www.newsis.com/view/NISX20261211_0003905933",
+      "summary_version": 3
+    },
+    {
+      "id": "95e65594fd2e77",
+      "category": "송도 종합",
+      "title": "[리더십] 송도 시대 연 신유열…롯데바이오로직스 미래 성장 '정조준'",
+      "summary": "신유열 롯데바이오로직스 각자대표가 인천 송도에 대규모 바이오의약품 생산 거점을 마련하고 공장 준공에 앞서 첫 대규모 상업생산 물량을 확보했다.\n송도 1공장은 1만5000L급 배양기 8기를 갖춘 총 12만L 규모의 바이오의약품 생산시설이다.\n회사는 내년 공장 가동을 목표로 준비 절차를 진행하고 2028년부터 본격적인 상업생산에 들어갈 계획이다.",
+      "verification": "Gemini 기사 본문 요약 · 사실 미검증",
+      "article_count": 1,
+      "publisher_count": 1,
+      "last_published_at": "2026-12-12T07:10:00+09:00",
+      "sources": [
+        {
+          "title": "[리더십] 송도 시대 연 신유열…롯데바이오로직스 미래 성장 '정조준'",
+          "publisher": "파이낸셜포스트",
+          "published_at": "2026-12-12T07:10:00+09:00",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBCcENMekRxXzd4T2t3REdEa3lxSGluWEJPdm1FWHlNS3hUWXpyQmhLMWlXeFN2MTJ5eGlOUWRDTzlQWTBGdHFtOExGbDJxaWZQOWhLd01lMU1TTjMwZ2l3YW5CcEVreXFQN01Vc2F4enRRdUJZ?oc=5"
+        }
+      ],
+      "summary_method": "gemini_article",
+      "summary_model": "gemini-3.5-flash-lite",
+      "summary_source_url": "https://www.financialpost.co.kr/news/articleView.html?idxno=306418",
       "summary_version": 3
     },
     {
@@ -2647,28 +2684,6 @@
       "groq_reviewed": true
     },
     {
-      "id": "6123ecc375a70a",
-      "category": "송도 종합",
-      "title": "송도3동 자생 단체 연합, 겨울철 대비 꿈이음길 환경정비·안전 점검",
-      "summary": "송도3동 주민자치회는 관내 자생 단체와 함께 꿈이음길 환경정비와 안전 점검을 시행했다.\n이번 활동에는 자생 단체 회원과 행정복지센터 직원 등 50여 명이 참여했다.\n해당 환경정비와 안전 점검은 지난 3일에 진행되었다.",
-      "verification": "기사 본문 기반 AI 요약 · 최종 확인은 원문",
-      "article_count": 1,
-      "publisher_count": 1,
-      "last_published_at": "2026-12-11T16:45:00+09:00",
-      "sources": [
-        {
-          "title": "송도3동 자생 단체 연합, 겨울철 대비 꿈이음길 환경정비·안전 점검",
-          "publisher": "경남포스트",
-          "published_at": "2026-12-11T16:45:00+09:00",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1saWI3MUFYdGlNTDRlNFNQWDhWUXBnRDFaUWFVOUFIZ3Yyb1FsVURxeGdxLTVham1VdlNPR254N3ExNF9ISDdCY1lEMEhfOFo5?oc=5"
-        }
-      ],
-      "summary_method": "gemini_article",
-      "summary_model": "gemini-3.5-flash-lite",
-      "summary_source_url": "https://gyeongnampost.com/post/941Q1eKZ",
-      "summary_version": 3
-    },
-    {
       "id": "5f1d8205cbb88c",
       "category": "세금·대출",
       "title": "주담대 위험가중치 최대 4배, 25억 넘는 집 LTV 40% 초과면 대상…지방 DSR 완화는 6월까지 연장",
@@ -2700,8 +2715,8 @@
       "id": "ad0a657f1c3007",
       "category": "세금·대출",
       "title": "[이슈플러스] 고가주택·고액 주담대 조인다…위험가중치 최대 4배 상향",
-      "summary": "",
-      "verification": "기사 본문 요약 대기",
+      "summary": "금융위원회가 내부등급법 적용 은행을 대상으로 고위험 주택담보대출의 위험가중치를 최대 4배로 높인다.\n주택가격이 25억원을 초과하고 LTV가 40%를 넘으면 4배, 대출액이 4억원을 초과하면 3배를 적용한다.\n새 기준은 2027년 1분기 업무보고서부터 기존 대출 잔액에도 적용된다.",
+      "verification": "Gemini 기사 본문 요약 · 사실 미검증",
       "article_count": 1,
       "publisher_count": 1,
       "last_published_at": "2026-12-11T15:47:44+09:00",
@@ -2713,7 +2728,10 @@
           "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9CMHEwNzROUkpLdFBYZmdOX2VMRzRnY2FRbXFLWFZQeHZMTVhmNVEzOThTNkdJeHhNYWxQRVpwSVJ4TG1uZ0xwSlR4NW5iamxiOXFBekJn?oc=5"
         }
       ],
-      "summary_method": "headline_only"
+      "summary_method": "gemini_article",
+      "summary_model": "gemini-3.5-flash-lite",
+      "summary_source_url": "https://news.dealsitetv.com/articles/179949",
+      "summary_version": 3
     },
     {
       "id": "e6b561a07f9691",
@@ -2742,7 +2760,7 @@
       "category": "송도 종합",
       "title": "연수구의회 노광주 의원실, 송도국제화복합단지 감사실장 인사, 전문성과 도덕성 검증은 제대로 했는가?",
       "summary": "노광주 의원이 정지열 전 연수구의장의 감사실장 임명을 두고 공정성·전문성 검증을 요구했다.\n임명 과정에서 과거 음주운전·여성 폭행 논란 등 도덕성 검토가 충분했는지 의문을 제기했다.\n노 의원은 채용 절차와 자격 검증 내용을 투명하게 공개하고 공정 인사 원칙을 확립할 것을 촉구했다.",
-      "verification": "Groq 기사 본문 요약 · 사실 미검증",
+      "verification": "기사 본문 기반 AI 요약 · 최종 확인은 원문",
       "article_count": 2,
       "publisher_count": 2,
       "last_published_at": "2026-12-11T12:48:52+09:00",
@@ -2800,93 +2818,6 @@
       "summary_version": 3
     },
     {
-      "id": "004c50be8c0548",
-      "category": "개발·교통",
-      "title": "송도~강남 M6464 광역버스, 내년 초 최대 10대로 증차",
-      "summary": "",
-      "verification": "기사 본문 요약 대기",
-      "article_count": 2,
-      "publisher_count": 2,
-      "last_published_at": "2026-12-11T10:46:16+09:00",
-      "sources": [
-        {
-          "title": "송도~강남 M6464 광역버스, 내년 초 최대 10대로 증차",
-          "publisher": "인천자치신문",
-          "published_at": "2026-12-11T10:46:16+09:00",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBKMVRzaXRiOGtaUnBNUkZTejFfbk9tQnpCLTY0OHl2b0V6M2owVld0aXVESmQxVnA1RmdUMWwwUHhRN2QwTFVBR0RRRE5VQjNXMkJZTmp2aFFSRjdDXzFpN2hpU3NSUzg?oc=5"
-        },
-        {
-          "title": "송도~강남 광역버스 M6464, 1월부터 7대·최대 10대…출퇴근 배차 짧아진다",
-          "publisher": "시사코리아",
-          "published_at": "2026-12-10T16:47:02+09:00",
-          "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE54Vm9kQV9CT1JZMXB1U3IzWjBVR1l2TUNZM2FCUjhZZjdCbDBOaHc2RDcyZjNxMGlOZGo2cDR1d0dpVmZSZHc?oc=5"
-        }
-      ],
-      "summary_method": "headline_only"
-    },
-    {
-      "id": "3b7c7fed6511af",
-      "category": "개발·교통",
-      "title": "인천시의회 조민경 의원, 송도~서울 광역급행버스 M6464 증차 결실 이끌어",
-      "summary": "인천 송도와 서울 강남을 잇는 광역급행버스 M6464번의 대규모 순차 증차가 확정됐다.\n기존 4대에서 최대 10대 규모로 확대되며 1월 4일 3대, 2월 중 최대 3대가 추가 투입된다.\n이번 순차 증차는 내년 초부터 진행되어 출퇴근 시간대 배차 간격이 단축될 예정이다.",
-      "verification": "기사 본문 기반 AI 요약 · 최종 확인은 원문",
-      "article_count": 4,
-      "publisher_count": 4,
-      "last_published_at": "2026-12-11T09:45:40+09:00",
-      "sources": [
-        {
-          "title": "인천시의회 조민경 의원, 송도~서울 광역급행버스 M6464 증차 결실 이끌어",
-          "publisher": "데일리스포츠한국",
-          "published_at": "2026-12-11T09:45:40+09:00",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB2ZEtsd0ZVNDNQdTEtb294czdEcFp1RmdsY0NZd01fN2lnZzZROGE2QzJhSmthLVo5MXM0VHI2a3FGNWppRzJXdWlHMUlkZFloOGUzYkFjazQwd1NCelktdDNJcVpyckpDQzVZbnc0QV9haG1XRWRzVTlyRdIBf0FVX3lxTE1GTzRhT0xkd1hNV0VkXzNkSE9JR1pTZUh3SFg4bXd5N01tb3hpSjY4WE9TUFVRVG03R05qNlk0X3JLYXJrenR5Vl9uNFFJMVVHdE5Gdm5YSTdTanJneUVYOHoxYVdrOHBpXzJOSzJxX0E1NkxPb084SF9QQVFtYmM?oc=5"
-        },
-        {
-          "title": "인천시의회 조민경 의원, 송도 주민 서울 출퇴근 교통여건 개선 결실",
-          "publisher": "경인신문",
-          "published_at": "2026-12-10T22:11:00+09:00",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9fMlIwWUNIUHFTTk03ZUdzMl9fWTVpTFBwU24wWF9tOV9Hcm1DUmlXZFFNc051ZWJzVVRIdTZfNTJKemtxZGk2bGRZbW5SVGF3VW5jVzhOY2VROGIxMFlCdEltd2dpOVU?oc=5"
-        },
-        {
-          "title": "조민경 인천시의원, 송도~강남 출퇴근 교통 개선 이끈다",
-          "publisher": "매일일보",
-          "published_at": "2026-12-10T18:33:56+09:00",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5peG9wZFRudG9NTlBLend6RmM2eWR5U05BQU9Bak9NcnZGOGNaRU5NR0M1YjUtTDcyTXJQbmczQ2paS1BweEJkdnZ1MnVRMHZKU3Jxc2hXM05XRmptOEFfZHVpQk4?oc=5"
-        },
-        {
-          "title": "인천시의회 조민경 의원, 인천 송도 주민 서울 출퇴근 여건 개선 결실 > 뉴스",
-          "publisher": "더코리아",
-          "published_at": "2026-12-10T16:16:19+09:00",
-          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE14WklLVkpwUGFpVlE3a1JaTHhjd1JaWWtxY3dnVDJ5VUU3YkRZc0FKOHFkY3JEWTRsU09TemFORGdiNW1hRFlYYVJJTQ?oc=5"
-        }
-      ],
-      "summary_method": "gemini_article",
-      "summary_model": "gemini-3.5-flash-lite",
-      "summary_source_url": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436576",
-      "summary_version": 3
-    },
-    {
-      "id": "60438d0f6adbda",
-      "category": "송도 종합",
-      "title": "인천 송도중 남녀공학 전환 2029년 재검토…1만2천 주민 서명에 정책 변화",
-      "summary": "인천 송도중학교 남녀공학 전환이 2029년 재검토 절차에 들어갔다.\n주민 1만2000여 명이 서명한 요구에도 교육청은 전환을 조건부 유예하고 재검토 시점을 공식화했다.\n교육청은 2029년 재검토 결과를 바탕으로 2030·2031년 실제 전환 여부를 추가 검토할 계획이다.",
-      "verification": "Groq 기사 본문 요약 · 사실 미검증",
-      "article_count": 1,
-      "publisher_count": 1,
-      "last_published_at": "2026-12-11T09:32:00+09:00",
-      "sources": [
-        {
-          "title": "인천 송도중 남녀공학 전환 2029년 재검토…1만2천 주민 서명에 정책 변화",
-          "publisher": "브릿지경제",
-          "published_at": "2026-12-11T09:32:00+09:00",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBPbF9fb2xTZ3BJTFBQRzVIYkdIeFhqamd3SU8taGpFMEpLeXI0Mm9UWXQ4UExvSmFnSWsyWG5PZ0MtaEVfYk4tXzh0ajYzZHNncXZrSWpIbzFvdw?oc=5"
-        }
-      ],
-      "summary_method": "groq_article",
-      "summary_model": "openai/gpt-oss-120b",
-      "summary_source_url": "https://www.viva100.com/article/20261211500095",
-      "summary_version": 3
-    },
-    {
       "id": "160743aa6ef40a",
       "category": "세금·대출",
       "title": "“분양가도 못 건진 오피스텔 하나 때문에”…30년 맞벌이 은퇴 부부 아파트 양도세만 14억 ‘날벼락’, 무슨 일이 [이세상]",
@@ -2933,8 +2864,8 @@
       "title": "송도~강남권 M6464·M6450번 증차 확정…조민경 시의원 '출퇴근 여건 개선 결실'",
       "summary": "",
       "verification": "기사 본문 요약 대기",
-      "article_count": 1,
-      "publisher_count": 1,
+      "article_count": 2,
+      "publisher_count": 2,
       "last_published_at": "2026-12-11T01:56:12+09:00",
       "sources": [
         {
@@ -2942,6 +2873,12 @@
           "publisher": "포커스인천",
           "published_at": "2026-12-11T01:56:12+09:00",
           "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4tcnlQVDd2Tkk3WWNLZUpiTzF6NmZxQUU0RWRzQWlvXzdfNFVaN2Z6TFAxbzhlRnpISVdfUHJRb1pHMlFQNnZoeVdvb1dWcGpqcXJsV003WjBGbHFhTFAxNF9mbzlQVFdvZ2RxZkJn0gFyQVVfeXFMTzAxNFB1SEpneWcyZkU1SmwxeVpiUWhFbjBpbXEwaXZKM2g3eGlia3B0LXk1UVpGZzZBOWRFM2IxWlFlaWN6OE1EN2RoTkxRU2pOa2RYTWs5X19rbkFUcS1qNC1sYWlCdnZmTDZrZjRaX3Z3?oc=5"
+        },
+        {
+          "title": "인천시의회 조민경 의원, 인천 송도 주민 서울 출퇴근 여건 개선 결실 > 뉴스",
+          "publisher": "더코리아",
+          "published_at": "2026-12-10T16:16:19+09:00",
+          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE14WklLVkpwUGFpVlE3a1JaTHhjd1JaWWtxY3dnVDJ5VUU3YkRZc0FKOHFkY3JEWTRsU09TemFORGdiNW1hRFlYYVJJTQ?oc=5"
         }
       ],
       "summary_method": "headline_only"
@@ -2966,28 +2903,6 @@
       "summary_method": "groq_article",
       "summary_model": "openai/gpt-oss-120b",
       "summary_source_url": "https://edujb.com/news/articleView.html?idxno=10219",
-      "summary_version": 3
-    },
-    {
-      "id": "fe22d6630dbf8d",
-      "category": "정책·규제",
-      "title": "범정부 '주택공급 통합지원센터' 출범…인허가·금융 애로 한곳서 해결",
-      "summary": "정부는 11일 범정부 주택공급 통합지원센터를 출범한다.\n센터는 인허가·금융을 원스톱 지원하고, 서울·경기·인천 8개 권역에 전담팀을 배치한다.\n시범 운영은 서울 성북구와 경기 안양시에서 진행 후 내년 본격 시행한다.",
-      "verification": "기사 본문 기반 AI 요약 · 최종 확인은 원문",
-      "article_count": 1,
-      "publisher_count": 1,
-      "last_published_at": "2026-12-10T22:34:36+09:00",
-      "sources": [
-        {
-          "title": "범정부 '주택공급 통합지원센터' 출범…인허가·금융 애로 한곳서 해결",
-          "publisher": "대한민국 정책브리핑",
-          "published_at": "2026-12-10T22:34:36+09:00",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9MTUJsTl9GSURSdXZMYzNnUG9nNnRZYkJ3b1Q5ZnBOdWg2bnBaYnptenhXU1J0Zl9jNzlHZmR0aUxLOWJtNEVtcHRLaEpqcWZqalIwaTJHbmcwNFhUM0wwXzU1bzhjSlBUNzVPYg?oc=5"
-        }
-      ],
-      "summary_method": "groq_article",
-      "summary_model": "openai/gpt-oss-120b",
-      "summary_source_url": "https://www.korea.kr/news/policyNewsView.do?newsId=148977663",
       "summary_version": 3
     },
     {
@@ -3085,6 +3000,31 @@
       "summary_version": 3
     },
     {
+      "id": "ac462f0d679253",
+      "category": "정책·규제",
+      "title": "[인사] 국토교통부 외",
+      "summary": "",
+      "verification": "기사 본문 요약 대기",
+      "article_count": 2,
+      "publisher_count": 2,
+      "last_published_at": "2026-12-10T18:06:00+09:00",
+      "sources": [
+        {
+          "title": "[인사] 국토교통부 외",
+          "publisher": "한국일보",
+          "published_at": "2026-12-10T18:06:00+09:00",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ObUtraGRnY3NJYWVudjVxOW5vSU5fMkdWemJCR2FlbmdJYXRZUVBXdHFQNEdQaEJLTjdRRjlGeTVQZlNJbVpWWjBtYkVITlNCRG9GOGEwWEtsX002SVdWOXZWNkR6WFMySUR0QjJR0gFzQVVfeXFMTVFMUGlsSmRuSVpSUk4wVTVjWW1EQjh0Yy1pMDd5b0xtTEFETUhsSTZabU1jRDRVZDd0R0NJWER5eE5TTEhkdVNiazA2OEYwTmlQR3E3Yl9aS2ZBUWdXYkJVOUVSREREVnFMRk96VVhBeFo0OA?oc=5"
+        },
+        {
+          "title": "[인사] 국토교통부",
+          "publisher": "연합뉴스",
+          "published_at": "2026-12-10T17:16:10+09:00",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9SOXFIcTJLYlZud3Q1QUxGMkpRQW4zMUlrY0IxMHpyN0QtZERKMXBieE5IY3JvNm5weFVCQjZiVDVPSXpjbVFMLVRsdnRRSXNzTnJma2V6T3dmTGfSAWBBVV95cUxObnpUdXVieUV0bkJxRjNtSmFRVEY0SG9Nb0pTUGRJSEV0empRWGEtS1UtRmtmUUJMc1lOTmJSaWViT3dZdTJaWjNiTG5GbmlVMGNFd0Z3NGtZYXdIZGR2eEg?oc=5"
+        }
+      ],
+      "summary_method": "headline_only"
+    },
+    {
       "id": "40a0cb631c95b1",
       "category": "세금·대출",
       "title": "내년부터 15억 넘는 주택대출 문턱 높인다",
@@ -3157,48 +3097,42 @@
       "summary_version": 3
     },
     {
-      "id": "b447b496f8eba2",
+      "id": "bb6e07f85aa2ce",
       "category": "세금·대출",
-      "title": "내년부터 25억 이상 고가주택 주담대 더 조인다",
-      "summary": "금융위원회는 내년부터 고가주택 주담대에 위험가중치를 최대 4배 적용한다.\n대출액 4억 초과·DSR 35% 초과 시 RW 3배, LTV 40% 초과 25억 초과 주택은 4배가 적용된다.\n새 기준은 2027년 1분기부터 적용되며, 은행은 자본비율 유지 위해 대출 취급을 축소할 전망이다.",
-      "verification": "Groq 기사 본문 요약 · 사실 미검증",
+      "title": "가계대출 증가폭 축소…내년 고위험 주담대 위험가중치 최대 4배",
+      "summary": "",
+      "verification": "기사 본문 요약 대기",
       "article_count": 1,
       "publisher_count": 1,
-      "last_published_at": "2026-12-10T16:48:53+09:00",
+      "last_published_at": "2026-12-10T16:45:31+09:00",
       "sources": [
         {
-          "title": "내년부터 25억 이상 고가주택 주담대 더 조인다",
-          "publisher": "서울경제",
-          "published_at": "2026-12-10T16:48:53+09:00",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBPTnRNWGhodGx3UjhmbENfbVdxV0s1aktjbXRvUktsaUh5a0swcnUtcER1NUJzZVdyNkU0c2h6anBZM3cxbHdyYmVoc3hsYjF1YlHSAVNBVV95cUxOWXU0SzUxUlBvamRzdHJwTmR4VG9LbHNrVjFXX0VCb2FiWXlPOVJpQmhyTi1mUENYUl9zQUxkcktNNTBKTzBwYkRBZkFVNHBIZHBEMA?oc=5"
+          "title": "가계대출 증가폭 축소…내년 고위험 주담대 위험가중치 최대 4배",
+          "publisher": "글로벌이코노믹",
+          "published_at": "2026-12-10T16:45:31+09:00",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNalBCMnhtSzZqRGg5Z2I4VTZpV2pwWDZqZVZIS3I3QnBpcThkcC1KdC1DQzJBMlpjd0ctTDViQlZRel9BcWxEWDhIRGd3SUJkbEt0MnJYTXNKZHVzeV9KQTV3VVFmUGFvRnZoZWYzTVNJa0twX1h4aW1mUVlTNnRmU3lCYzM?oc=5"
         }
       ],
-      "summary_method": "groq_article",
-      "summary_model": "openai/gpt-oss-120b",
-      "summary_source_url": "https://www.sedaily.com/article/20125277",
-      "summary_version": 3
+      "summary_method": "headline_only"
     },
     {
-      "id": "14ee9fb89891bf",
-      "category": "개발·교통",
-      "title": "조민경 인천시의원, 송도~강남 M6464 증차…2027년 2월 최대 10대 운행 전망",
-      "summary": "인천 송도와 서울 강남을 연결하는 M6464번 광역급행버스가 단계적으로 증차될 예정이다.\n기존 4대였던 운행 대수는 2027년 1월 4일 7대로 늘어나고 2월 중 최대 10대까지 확대된다.\n이번 증차를 통해 출퇴근 시간대 배차 간격이 단축되고 송도 주민들의 대중교통 이용 여건이 개선될 전망이다.",
-      "verification": "기사 본문 기반 AI 요약 · 최종 확인은 원문",
+      "id": "12116b2b0754a8",
+      "category": "송도 종합",
+      "title": "`인천 송도~서울 강남` 오가는 광역급행(M)버스 추가 증차 운행",
+      "summary": "",
+      "verification": "기사 본문 요약 대기",
       "article_count": 1,
       "publisher_count": 1,
-      "last_published_at": "2026-12-10T16:33:11+09:00",
+      "last_published_at": "2026-12-10T16:33:00+09:00",
       "sources": [
         {
-          "title": "조민경 인천시의원, 송도~강남 M6464 증차…2027년 2월 최대 10대 운행 전망",
-          "publisher": "자치의정브리핑",
-          "published_at": "2026-12-10T16:33:11+09:00",
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5DWnB0NXlSUXdObTRNRDJaekZFYTNieUJxQnJLNnJWX1B1cE1hekwtVDgzOFNTQ2FobmttRUtrRmFFSkRMcHhlVGhQb19ZMHJDSFIyVTFVT3FNNU9YS1l3?oc=5"
+          "title": "`인천 송도~서울 강남` 오가는 광역급행(M)버스 추가 증차 운행",
+          "publisher": "일간경인",
+          "published_at": "2026-12-10T16:33:00+09:00",
+          "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBlb3FOZ05WWTdNUHlCNHFjeVE1eENsNTRISVR0YVhiWWlXaFN0TjlMNzhlMkxHajhjT3pOeUctcElTN2N4?oc=5"
         }
       ],
-      "summary_method": "gemini_article",
-      "summary_model": "gemini-3.5-flash-lite",
-      "summary_source_url": "https://www.jachiuijeong.co.kr/ko-kr/articles/8135",
-      "summary_version": 3
+      "summary_method": "headline_only"
     },
     {
       "id": "c0e277894e013d",
@@ -3224,7 +3158,7 @@
       "category": "세금·대출",
       "title": "주담대 위험가중치 4배…25억 초과 집 기존 대출까지",
       "summary": "금융당국은 고가주택·고액 대출에 위험가중치 4배 적용을 내년 1분기부터 시행한다.\nLTV 40% 초과·주택가 25억 초과 시 4배, 15~25억 주택은 3배, DSR 35% 초과 대출은 3배가 부과된다.\n은행은 자본비율 하락을 감안해 고위험 주담대 신규 취급을 줄이고 금리 인상을 검토한다.",
-      "verification": "Groq 기사 본문 요약 · 사실 미검증",
+      "verification": "기사 본문 기반 AI 요약 · 최종 확인은 원문",
       "article_count": 2,
       "publisher_count": 2,
       "last_published_at": "2026-12-10T15:10:00+09:00",
@@ -3267,35 +3201,13 @@
       "summary_method": "headline_only"
     },
     {
-      "id": "6e6a3c8b6dde31",
-      "category": "세금·대출",
-      "title": "가계대출 증가폭 줄었지만 주담대는 '껑충'...금융당국, 은행권 자본규제 강화",
-      "summary": "금융당국은 고위험 주담대 분류 기준을 개편하고 은행 자본 적립 부담을 높이기로 했다.\n주담대는 전월 대비 4조1000억원 늘어 3조6000억원으로 확대됐으며, 위험가중치를 기존보다 2~4배 높일 방침이다.\n개정된 규제는 내년 1분기부터 적용돼 은행권 CET1 비율이 평균 0.03%포인트 하락할 것으로 예상된다.",
-      "verification": "Groq 기사 본문 요약 · 사실 미검증",
-      "article_count": 1,
-      "publisher_count": 1,
-      "last_published_at": "2026-12-10T14:42:44+09:00",
-      "sources": [
-        {
-          "title": "가계대출 증가폭 줄었지만 주담대는 '껑충'...금융당국, 은행권 자본규제 강화",
-          "publisher": "핀포인트뉴스",
-          "published_at": "2026-12-10T14:42:44+09:00",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBsWXd3cWswMi15MTR3b1Vocmh4UFlwSDlULWJZMURwbENxU2hGSC1xeG1yUklQTjRTczFRd1ZnUm14c0lwY1FWdThyRzJ1NWxaLVp1ZlFtS244enJIX1ZNc2F2TnN4dGp4ZUV5bVYxcXhTS0nSAXdBVV95cUxPNTNhdGZ4UjhqbDE3WXd6bG8wRHAtUDJFYnRJb1pNQjFpZEdTTThhMW54UGtMYXEwbHFIZnEwMUlDekEtM0prOUlwcndYRnZ5Y3BZckUtRzM4UjItd3RQUm9YMnltRzI1ck9yM3E1cmx3RWktVlAyTQ?oc=5"
-        }
-      ],
-      "summary_method": "groq_article",
-      "summary_model": "openai/gpt-oss-120b",
-      "summary_source_url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512958",
-      "summary_version": 3
-    },
-    {
       "id": "2f6e51e6c993dd",
       "category": "세금·대출",
       "title": "고가주택 주담대 자본부담 최대 4배로…은행 대출 문턱 높인다",
-      "summary": "",
-      "verification": "기사 본문 요약 대기",
-      "article_count": 1,
-      "publisher_count": 1,
+      "summary": "금융당국이 고가주택과 고액 대출 주담대를 고위험 주담대로 규정해 자본규제를 강화하기로 발표했다.\n앞으로 은행들은 고위험 주담대에 대해 위험가중치를 최대 4배까지 적용받게 된다.\n당국은 은행업감독업무 시행세칙 개정을 거쳐 내년 1분기 업무보고서부터 개편된 기준을 적용할 계획이다.",
+      "verification": "Gemini 기사 본문 요약 · 사실 미검증",
+      "article_count": 3,
+      "publisher_count": 3,
       "last_published_at": "2026-12-10T14:26:42+09:00",
       "sources": [
         {
@@ -3303,9 +3215,24 @@
           "publisher": "매일경제",
           "published_at": "2026-12-10T14:26:42+09:00",
           "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE42eWJuRmJNRnNMUTNhSU9oSGJLbUdESzVZQldFcTJGS3hfY1VMWkJYVC0teTI5bUFKZUxVYkxlTkZBV1EtQ2J1Rmg0d2V6SWswU2pQcQ?oc=5"
+        },
+        {
+          "title": "25억 넘는 고가주택 대출 문턱 높인다…주담대 위험가중치 최대 4배",
+          "publisher": "중앙일보",
+          "published_at": "2026-12-10T13:19:35+09:00",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4xMU9vb0hBVXBnMXpOenllb0YtXzd3SWp2eFZZeDR6TldFX3ZSUUExblhmVFJoV1E1WEpzdlozTFFWakotbFQ4QlpGNlJjaGZmTVZMQjdR?oc=5"
+        },
+        {
+          "title": "고가주택·고액 주담대 문턱 높인다…위험가중치 최대 4배",
+          "publisher": "연합뉴스",
+          "published_at": "2026-12-10T12:00:01+09:00",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NS252bHpnU0o2OEJLcVl1TU5pa2E4blItUld4akJTX3BucWgxcVdzbkstcmtsWmFZNnpBLVNPbWVSRWtRUzdvb1ZJVl9ETHlkRkdfU3I5WFpLRHfSAWBBVV95cUxOU0tKb2luNERQd3BHdUZMaVdESjhrTFVpalBldlkwdDM4eU9YY3ltRFF3eVRyUjVybDlZSy1tbk1uWlBlOGJ0R0RIY1RuQzJuSUxRV3VIVkt4d05Ec19MWHA?oc=5"
         }
       ],
-      "summary_method": "headline_only"
+      "summary_method": "gemini_article",
+      "summary_model": "gemini-3.5-flash-lite",
+      "summary_source_url": "https://www.mk.co.kr/news/economy/12230946",
+      "summary_version": 3
     },
     {
       "id": "2fd29b8e40d1e2",
@@ -3334,7 +3261,7 @@
       "category": "정책·규제",
       "title": "업황 부침 속 원매자 찾은 SK인천석화…몸값 떠받치는 '부동산 가치'",
       "summary": "SK이노베이션이 SK인천석유화학 지분 절반을 비톨에 매각 작업이 마무리 단계에 진입했다.\n토지 재평가로 장부가 1조575억→3조5046억으로 상승해 부채비율이 152.8%로 절반 이하로 낮아졌다.\n거래는 이달 중 SPA 체결 예정이며, 완료 시 50%씩 공동 경영한다.",
-      "verification": "Groq 기사 본문 요약 · 사실 미검증",
+      "verification": "기사 본문 기반 AI 요약 · 최종 확인은 원문",
       "article_count": 1,
       "publisher_count": 1,
       "last_published_at": "2026-12-10T13:55:00+09:00",
@@ -3355,8 +3282,8 @@
       "id": "22de2840b24903",
       "category": "세금·대출",
       "title": "“주담대 직격탄” 규제 더 세진다",
-      "summary": "",
-      "verification": "기사 본문 요약 대기",
+      "summary": "금융당국은 내년부터 은행권 고위험 주택담보대출에 대한 자본규제를 강화한다.\n25억 원 초과 주택에 LTV 40%를 넘는 대출은 위험가중치를 4배 적용한다.\n금융위원회는 10일 가계부채 점검 회의를 열고 관련 개편안을 발표했다.",
+      "verification": "Gemini 기사 본문 요약 · 사실 미검증",
       "article_count": 1,
       "publisher_count": 1,
       "last_published_at": "2026-12-10T13:42:00+09:00",
@@ -3368,14 +3295,17 @@
           "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBNMjgySEQwZFZ5TmVhSlJHbHcxVk9oVEcxWllJN3pMTmpFMUFuQTNQNUpOeE5TQUxsM25OZ2doM01DdnNRM1RpUnZJaGJxWmVYektiV1VPWFYzOWdFZzVHY2EwMzZiVk9HbnVWeg?oc=5"
         }
       ],
-      "summary_method": "headline_only"
+      "summary_method": "gemini_article",
+      "summary_model": "gemini-3.5-flash-lite",
+      "summary_source_url": "https://magazine.hankyung.com/business/article/202612101802b",
+      "summary_version": 3
     },
     {
       "id": "aa779fd28b0216",
       "category": "세금·대출",
       "title": "올해 가계대출 누적 48조원 넘어…당국, `고위험 주담대 자본규제`·`지방 DSR 유예` 병행",
       "summary": "2026년 11월까지 가계대출이 누적 48조3천억원을 넘어 연간 증가 규모를 초과했다.\n금융당국은 2027년 1분기부터 고위험 주담대에 위험가중치를 2~4배로 상향하고, 지방 주담대는 DSR 적용을 유예한다.\n새 규제는 2027년 1분기 업무보고서부터 시행되며, 은행의 CET1 비율이 평균 0.03%포인트 낮아질 전망이다.",
-      "verification": "Groq 기사 본문 요약 · 사실 미검증",
+      "verification": "기사 본문 기반 AI 요약 · 최종 확인은 원문",
       "article_count": 1,
       "publisher_count": 1,
       "last_published_at": "2026-12-10T13:21:38+09:00",
@@ -3438,7 +3368,7 @@
       "category": "세금·대출",
       "title": "집값 25억·대출 4억·3주택 주담대, 은행 위험가중치 최대 4배 올린다",
       "summary": "금융위원회는 내년부터 3주택 이상·고가 주택담보대출의 위험가중치를 최대 4배로 올린다.\n주담대 위험가중치는 고액·고DSR은 3배, 고가·고LTV는 4배 등으로 상향한다.\n개편된 규제는 내년 1분기부터 적용되며, 가계부채 시스템리스크 완충자본도 1분기부터 시범운영한다.",
-      "verification": "Groq 기사 본문 요약 · 사실 미검증",
+      "verification": "기사 본문 기반 AI 요약 · 최종 확인은 원문",
       "article_count": 1,
       "publisher_count": 1,
       "last_published_at": "2026-12-10T12:00:00+09:00",
@@ -3456,73 +3386,92 @@
       "summary_version": 3
     },
     {
-      "id": "74041401494968",
+      "id": "186c743224d698",
       "category": "송도 종합",
-      "title": "송도컨벤시아 현장서 MICE 배운다… 인천관광공사, 한양대 ERICA와 전문인재 양성 맞손",
-      "summary": "인천관광공사는 12월 9일 한양대 ERICA와 MICE 전문인재 양성을 위한 MOU를 체결했다.\n협약에 따라 송도컨벤시아 현장실습과 국제회의 참여 기회를 2년간 제공하고, 대학은 학생 모집·관리를 담당한다.\n양 기관은 향후 특강·견학 등 프로그램을 운영하며 협력 기반을 지속적으로 확대할 계획이다.",
-      "verification": "기사 본문 기반 AI 요약 · 최종 확인은 원문",
+      "title": "최장 3시간 기다리던 송도~강남 M버스, 배차 2시간으로 줄인다",
+      "summary": "인천시는 송도와 강남을 오가는 M버스 등 3개 노선에 차량을 추가 투입한다.\n이번 증차 조치로 광역버스 운행률은 시행 전보다 40.5%포인트 높아진다.\n인천시는 내년 1월 4일부터 광역버스 3개 노선에 차량 5대를 추가 투입한다.",
+      "verification": "Gemini 기사 본문 요약 · 사실 미검증",
       "article_count": 1,
       "publisher_count": 1,
-      "last_published_at": "2026-12-10T09:37:31+09:00",
+      "last_published_at": "2026-12-10T10:51:50+09:00",
       "sources": [
         {
-          "title": "송도컨벤시아 현장서 MICE 배운다… 인천관광공사, 한양대 ERICA와 전문인재 양성 맞손",
-          "publisher": "에이빙",
-          "published_at": "2026-12-10T09:37:31+09:00",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5raVVpM3FsSURZbzUwd2RWZzROeU1oOEhDdlp2b0RCTHVMdE9KVkcyUkpJOU5wTzVEVEZNc1NsNlF5VmhScmVKZEpkd1BsMGx3MHBSTlg5QTVkQW41T2xXQzhPS3VqMlXSAWtBVV95cUxQM0pJRWw4cDFKZ2hEaTlNeTRISEZxdWpsSUlFMHFYTVNGQUl1UU9VWnQ3a2tQWDBPMG94OUNfRjJMRjJ0cFRFVDkxaE1UYkxicDRTMVRTRS1HbTVIZjNGYzVHMXFFTzNMa2tYWQ?oc=5"
-        }
-      ],
-      "summary_method": "groq_article",
-      "summary_model": "openai/gpt-oss-120b",
-      "summary_source_url": "https://kr.aving.net/news/articleView.html?idxno=1818008",
-      "summary_version": 3
-    },
-    {
-      "id": "c50794149e6c43",
-      "category": "분양·입주",
-      "title": "테라스 무너지고 빗물 샌 송도 아파트의 전화위복…시공사, 하이엔드 업그레이드 선언",
-      "summary": "인천 송도럭스오션SK뷰 아파트에서 테라스 붕괴와 100여 가구의 집단 누수가 발생했습니다.\n누적 하자는 5만7000건에 달하고, 시공사는 브랜드를 ‘드파인’으로 교체하고 안전진단·보상을 약속했습니다.\n사고 조사 기간이 2개월 연장돼 내년 1월까지 진행되며, 개선 방안은 현재 협의 단계에 있습니다.",
-      "verification": "기사 본문 기반 AI 요약 · 최종 확인은 원문",
-      "article_count": 1,
-      "publisher_count": 1,
-      "last_published_at": "2026-12-10T09:36:02+09:00",
-      "sources": [
-        {
-          "title": "테라스 무너지고 빗물 샌 송도 아파트의 전화위복…시공사, 하이엔드 업그레이드 선언",
-          "publisher": "땅집고",
-          "published_at": "2026-12-10T09:36:02+09:00",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1WckJmbXNrdExzWG1TdlE2UjVTOWJuVnhKUW9CQmVJUkhfWFpLR1BRdm5Xa3J3ZUR2NWhEdnB6LWU4cTVsc1F3UVg3WExrWXlibHhuOGNhNXhETF95ZnBmb2RPYnVXWXpkUzJocTR2RC04T3FyT2VpN2ZXTDdaYTDSAXNBVV95cUxQaFRsRXAtVDEtWmpqOFJ1ZzlGdTJlRjA5RFpRNkZxdk5sQl84RlVkNGhjNUFJSElPQUtFck1famZMa2tnaFFCc2x2dkN0ZU1KOFRSMjRTNm8wWTd6VkZaWF9RemNCYTE3MkVGc0ZGUXdZbDkw?oc=5"
-        }
-      ],
-      "summary_method": "groq_article",
-      "summary_model": "openai/gpt-oss-120b",
-      "summary_source_url": "https://realty.chosun.com/site/data/html_dir/2026/12/10/2026121000939.html",
-      "summary_version": 3
-    },
-    {
-      "id": "81231b71cac41c",
-      "category": "송도 종합",
-      "title": "인천 M버스 3개 노선 1월 4일 증차…송도~강남역 M6464 배차 30~120분으로 단축",
-      "summary": "인천시는 2027년 1월 4일부터 강남권 광역급행버스 3개 노선에 차량 5대를 추가 투입한다.\n송도~강남역 M6464번은 차량이 4대에서 7대로 늘어 배차 간격이 30~120분으로 줄어든다.\n이번 증차를 반영하면 광역버스 운행률은 준공영제 시행 전보다 40.5%포인트 오른 95.9%가 된다.",
-      "verification": "기사 본문 기반 AI 요약 · 최종 확인은 원문",
-      "article_count": 1,
-      "publisher_count": 1,
-      "last_published_at": "2026-12-10T08:51:25+09:00",
-      "sources": [
-        {
-          "title": "인천 M버스 3개 노선 1월 4일 증차…송도~강남역 M6464 배차 30~120분으로 단축",
-          "publisher": "월드장애인사랑뉴스",
-          "published_at": "2026-12-10T08:51:25+09:00",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBOSG85eTZxRzVGNURrQTctUnRSNFpESWk4N1ZCNFpIZWMxaEJTQnctaFhiamp3WXJmaFNFRDh6QVlXTEFoNnF2eWR1YS1INmNzR2doUnh0QmRVM1dKV0NRR1BFSy1DbjFLZEFSamdsVQ?oc=5"
+          "title": "최장 3시간 기다리던 송도~강남 M버스, 배차 2시간으로 줄인다",
+          "publisher": "교통일보",
+          "published_at": "2026-12-10T10:51:50+09:00",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE42R0otX0dhTlB0cDBWQ0pBMXlGYWFWckNOaTFrSC0yNlFjTktrY2xZSktIUGNQemZiRGdNVEJZZG9aSzBWLUlVeWlBVnN6VmdnNWJ5ZjltNUdpWWZG?oc=5"
         }
       ],
       "summary_method": "gemini_article",
       "summary_model": "gemini-3.5-flash-lite",
-      "summary_source_url": "https://www.youcandonews.com/news/articleView.html?idxno=22835",
+      "summary_source_url": "https://www.tdaily.co.kr/news/view.php?idx=67488",
       "summary_version": 3
     }
   ],
   "articles": [
+    {
+      "title": "연수구, 송도·동춘동 공동주택에 국공립어린이집·다함께돌봄센터 확충",
+      "publisher": "미디어생활",
+      "published_at": "2026-12-17T10:21:34+09:00",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0tLXNvdkNqSUxHYkdiMGJEVGVmb3JyZDVMZGVPT1NIOHlrN2RUUy05eFBYVEdlaE5hTzJiUHVObXlja0gtN1BiZEhBcWU1aUkxZnRDTVpWcnh2ZGRfSEVUMEQ4bk03S1dkbTBDdl9SNA?oc=5",
+      "category": "송도 종합",
+      "query": "인천 연수구 송도",
+      "id": "9a64088fe5f195687b"
+    },
+    {
+      "title": "한국주택학회, 미래 주택정책 방향 모색…18일 하반기 학술대회 개최",
+      "publisher": "BBS불교방송",
+      "published_at": "2026-12-17T09:53:39+09:00",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE85LWN3STc1aVN0NVNTQlVxbDNUd2JSZW9lejBVbWZQX2Z0MUw0VmdmUGMtdUNWX2dHZmdOODZXWGUwSWpSTTBkZ25VM2lNcXFpeUIzdHZ2VEVHOVVZMElMaVBJUjNaczVnVEZV?oc=5",
+      "category": "정책·규제",
+      "query": "국토교통부 주택 정책",
+      "id": "efeed463e0d0708052"
+    },
+    {
+      "title": "한국주택학회, 고령화·기후위기·AI 시대 주택정책 방향 모색",
+      "publisher": "뉴스핌",
+      "published_at": "2026-12-17T09:10:00+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9sdlM1dnRWM01CQXhJRjNtc3h1TVlQQ2NRNFctZDhONjMwOXhpWjBQVlVqQ2g3RDhNVmFmTDlodmtCZl84NmtfUGo4UU9TZUJNRlBuakdLNDRiclA2?oc=5",
+      "category": "정책·규제",
+      "query": "국토교통부 주택 정책",
+      "id": "1f13ce277735e48c89"
+    },
+    {
+      "title": "인천 송도서 만취 운전하다 교통섬 돌진…40대 입건",
+      "publisher": "경인방송 뉴스",
+      "published_at": "2026-12-17T09:00:52+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5xRXNmTkp2b3gtc2ZrNE5Lam9jVmRxcHMyX0NVUFFMWEpMVW1UbkhSdHVzNFJHTEVuby11T0lPMU42clZIVWo0c2xCRkxYZFBlVG4xMlZXMDFKLUZ1Vi1hRTIydUHSAWhBVV95cUxPbW0xRlNKTHpkRkkwMVRjSnoxdDJ3aWRuM0x5X1BYV3dVMFVCWkJqQ00yd3J0SmVQRTlxZkRHTWdPcTkxdGt6WUoyUG9OZ3gtMC1aSWFWckw2cEE2VEFZbFVWUmxFTVFPRg?oc=5",
+      "category": "송도 종합",
+      "query": "인천 송도동",
+      "id": "6d1174d7b6908f0b89"
+    },
+    {
+      "title": "[2026 더파워 연말결산⑤] 서울 아파트값 8.9% 상승·지방 미분양 5만호…엇갈린 주택시장",
+      "publisher": "더파워",
+      "published_at": "2026-12-17T08:50:00+09:00",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBBVG9kZEQ3TWxNMGhNcmlrVUtSQ28yWHUybXhvaEdVTXg0ajdBSk82TmVEOWk4cm9sbERMZGpRXzBLVTNRbmZnLThYUTlmZzRRdGgwaUVqT254TGZaMGdVU2lyS2VvU0tpb1BNenM5aXNxTi1EMjJPNk5COUk0QQ?oc=5",
+      "category": "정책·규제",
+      "query": "국토교통부 주택 정책",
+      "id": "69bfcc5e42122621c7"
+    },
+    {
+      "title": "인천 송도서 만취 운전하다 교통섬 울타리 쾅…40대 조사",
+      "publisher": "뉴시스",
+      "published_at": "2026-12-17T08:18:11+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1SSGJaOVJlV2daT1ItN2dXekxHN3JKY2V3QWJxRTU2a1M4RmtJQWF0TWpnVWoyYkxKTWljWXJ3S2xmd21vRzc5NE1JRzVZbkpVc0NQbVdtNGozZU5CRU1obw?oc=5",
+      "category": "송도 종합",
+      "query": "인천 송도",
+      "id": "46737f26e0fd3d07ec"
+    },
+    {
+      "title": "송도서 음주운전하다 교통섬 울타리 들이받은 40대 입건",
+      "publisher": "연합뉴스",
+      "published_at": "2026-12-17T07:38:13+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBDT2s5bTJpNVIxcEh5R3NXZ3Nqa0g0Yk1FMEkzTnVKajUwOUxJc0RkQmk3RU16ZXU5TGpENHcwcHkyZFNfUXVraVVwVjBTcF9vR0VfNTh5a3BLdWM?oc=5",
+      "category": "송도 종합",
+      "query": "인천 연수구 송도",
+      "id": "580b170196b7ba741d"
+    },
     {
       "title": "진주시, 주거복지대상 국토교통부 장관 기관표창 수상",
       "publisher": "㈜한국탑뉴스",
@@ -3542,21 +3491,12 @@
       "id": "a194c71a51db1fb2b4"
     },
     {
-      "title": "한국자산신탁, 송도 생활숙박시설 수분양자 447명과 1787억원대 소송",
-      "publisher": "뉴스필드",
-      "published_at": "2026-12-16T20:13:06+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxORHRZelQtQTF4NHF5cGVjWTljTTU3Q0tmc2M1Z01nempLLWZmbjg5WXFrTEhLOHBGamNnamZwajMwYzQwX05weHBUQldTSzB5dExOY0NxMXN1SmMwVUtrTVNLU0FSQ2h5NjVYaldSVjR3VG44eDlpN0RlV0ZVSEZlZDlWY0QzZ2tlSUc5ZlNaQlNzanN0SFFKMUVqTTllLXpIS3BERmN3Z2FmYUhxQ2RSX1NHb0t4VmZqcjJ0bXFCclVySWhpWnBCZGYtWHhhR0UzMndlT1A4MzV5OERVR2NHeng4eVk0RWZqZkp0cEhpbWJxWmQxZGJIRkh5ek0yT1Z2ckhlSzEtbkh5dEtQd2FYUHNKTk9OcFAxbTkyMHBzLXk5aURMeWs3SGFicEVvMU5BaGlKemUzUTIzUGM?oc=5",
-      "category": "송도 종합",
-      "query": "인천 송도",
-      "id": "b29cf50c2b07608b4b"
-    },
-    {
       "title": "16년 기다린 송도세브란스병원…2028년 말 개원 약속 이행 촉구안 연수구의회서 부결",
       "publisher": "자치의정브리핑",
       "published_at": "2026-12-16T18:55:37+09:00",
       "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE51Ui16SUl5VjcwQnhpQVpNWHJGbDQ3RFBRVVJtN3B2U3NxNEtaYlU0YUM0WEx5MVVNcDlTeWY4blBabWxqRUJkandMcnZBYUl3V0JyZnM3MzIxRk1TOThn?oc=5",
       "category": "송도 종합",
-      "query": "인천 연수구 송도",
+      "query": "인천 송도",
       "id": "4a0b1a280a85f9479a"
     },
     {
@@ -3567,15 +3507,6 @@
       "category": "송도 종합",
       "query": "인천 송도",
       "id": "22cd5793cf08686f90"
-    },
-    {
-      "title": "연수구의회, 2027년 예산 9584억 원 확정…송도세브란스병원·건보공단 연수지사 촉구안 부결",
-      "publisher": "자치의정브리핑",
-      "published_at": "2026-12-16T18:54:22+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE00U0gwdnJDaFpsUzluODVrTnBWdVNIS25vQ2c5bWhnczFqLWhTTTdTdzd4anRQOUZob1daV0hrYzZhREFTWVB0RkFGQ3pWZW5IeU0yQmFTakozWTBVX0pn?oc=5",
-      "category": "송도 종합",
-      "query": "인천 연수구 송도",
-      "id": "22fb39ccc1cdc7cd73"
     },
     {
       "title": "[현장] 송도문화마루 개관...'돌비 음향' 갖춘 음악감상실 눈길",
@@ -3659,6 +3590,15 @@
       "id": "d7e51b622f5b2a294a"
     },
     {
+      "title": "공시가격 상승…내년 보유세는 어떻게 달라지나",
+      "publisher": "시사통신",
+      "published_at": "2026-12-16T15:35:48+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5iVlBCdU9hektYQVRoYnFkdlBBYlZqcTliaElsVVFudEdZczRhQ0p6YnJNcHhuQkFyeXBMY2xBMVhVV1VoZzJtYlp2WGlqeVBNR0RUVnhzbDByWDg4dXVLaElHZVlDQUU20gFrQVVfeXFMT2l6TE9KQlIyWXVpMmtFeXFzRlk5OHlXMm9VaUUxZ3pEQzAzM0xPeTNVM3ZGRUR5ZC1GLUdmX0hfTF9Rckh0MmtfcmlIZ2RVOE51NUl0WmFVN2FVUzJzVHFZYndMQjRXMDdlOE0?oc=5",
+      "category": "정책·규제",
+      "query": "국토교통부 주택 정책",
+      "id": "15369fddc5f265a359"
+    },
+    {
       "title": "GTX-B 평내호평역 인근 평내4지구 5000여 가구 개발 본격화",
       "publisher": "경기신문",
       "published_at": "2026-12-16T15:29:58+09:00",
@@ -3695,6 +3635,15 @@
       "id": "d6a15915373a686625"
     },
     {
+      "title": "GTX-B 평내호평역 평내4지구 5천가구 개발",
+      "publisher": "동방일보",
+      "published_at": "2026-12-16T13:54:16+09:00",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1SOVN6bkloaEZ1VWZKUmc0NVRNV255WE1tTElwZnNqRVJXRGEzSnN6YnZ0MHpoU19pMHFTd1l0TFQwNFFxQ2dLOEV0Nmc5Qmp3cjdtZFJOY2ZNdzVyT01Ka3BiSmp4dU9GMTFQaW9EVlJJTmM?oc=5",
+      "category": "개발·교통",
+      "query": "송도 GTX-B",
+      "id": "a0c98797b5b8ccd72e"
+    },
+    {
       "title": "[피플H] \"집값 잡기 80년 전쟁…소유와 임대의 대결\"",
       "publisher": "한스경제",
       "published_at": "2026-12-16T13:51:47+09:00",
@@ -3711,6 +3660,15 @@
       "category": "정책·규제",
       "query": "국토교통부 주택 정책",
       "id": "116f3dc71a47423976"
+    },
+    {
+      "title": "GTX-B 평내호평역 인근 남양주 평내4지구, 5천가구 미니 신도시 개발 협력체계 구축",
+      "publisher": "데이터투자",
+      "published_at": "2026-12-16T13:20:37+09:00",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE54TEU2T0tVMm1SVGhObVpiWmE3OW1xOERScHJ1N0VDZFE2eFF6Z1EzaVd4cWdOSVhQQlBaR0VJN24tSnhKRXhLMDNDX3IxWHBwUWdQSFRuSTA5RHA5cnNCZm5Rc0ZXaVNQd0I0b2NpTVJLblk?oc=5",
+      "category": "개발·교통",
+      "query": "송도 GTX-B",
+      "id": "525451518cd5567164"
     },
     {
       "title": "새해 주담대 문 다시 여는 은행권…대출 문턱 낮아질까",
@@ -3736,7 +3694,7 @@
       "published_at": "2026-12-16T12:34:06+09:00",
       "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8zY3BqaXV4RHF1OW1FcktyWkQ0WFI1OU5SMnZYSFhiai1GQWZETkdQdmFSWjQyRE5ob1I3akNOYTRsNXBsSkMwRFQ0dkR3UE1mdnZCamkwTWd5SmhmdlNr?oc=5",
       "category": "송도 종합",
-      "query": "인천 연수구 송도",
+      "query": "\"송도국제도시\"",
       "id": "83767549d8ed1cdcc7"
     },
     {
@@ -3756,6 +3714,15 @@
       "category": "세금·대출",
       "query": "부동산 취득세 양도소득세",
       "id": "f71cb9684838a3444f"
+    },
+    {
+      "title": "GTX-B 평내호평역에 5천가구 주거단지…평내4지구 개발 본격화",
+      "publisher": "www.ebn.co.kr",
+      "published_at": "2026-12-16T12:15:52+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5VeXI4dDZRMGJLaHIzMGpOQmhTeXc4bGhnb3VTdk1zN2VscklnZXV6U3FYaFFzTDVRazZKMEYxTXVzNXR2UENhQnd6Q2hUSFhBMUhER2tmSmVoSVgxTVdwRDZuYVEzbklC?oc=5",
+      "category": "개발·교통",
+      "query": "송도 GTX-B",
+      "id": "9223a78d7b9d9c3281"
     },
     {
       "title": "한국디벨로퍼협회 ‘일반주택 공급 정상화’ 정책토론회 개최",
@@ -3792,15 +3759,6 @@
       "category": "정책·규제",
       "query": "국토교통부 주택 정책",
       "id": "72da5d1a01130f24be"
-    },
-    {
-      "title": "국토교통부, 소형주택 3분의 2 이상 공급 땐 공원·녹지 기준 3㎡→2㎡로 완화:경인투데이뉴스",
-      "publisher": "경인투데이뉴스",
-      "published_at": "2026-12-16T10:04:00+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9JeWJXRklWR05Lb0hiZVFuVUI3MWU3UkZnamNpSGVNd2plcFlkZlNmX2hZaUdkcnpjdE5kYUdIdnZiX1HSAV9BVV95cUxQWXFUOENRR3pMdWxfU255Z0VPUWdKMExKSHBKal9IM2NNX2JrbDkzd0xXM1J2QkE1UEhDYzExU3BMMnR4Q0RZVEhrTm1XZGxCOV9lRnM5eUdSOVBjQ19wOA?oc=5",
-      "category": "정책·규제",
-      "query": "국토교통부 주택 정책",
-      "id": "feba7476982bc38e0c"
     },
     {
       "title": "서울 20억 아파트 세금, 해외 주요 도시 평균의 절반 이하",
@@ -3871,7 +3829,7 @@
       "published_at": "2026-12-16T08:23:25+09:00",
       "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE42eWFidjdKQll4TUdTcllCb3dCVGpvQ3dSa2tWVkNWNDJmdUxlZ3dYUnZfUVRHaHJzWUlndGVCb2dmYmpvTHdhcjVRWUNLeVFVbTBISTdpUGlHRlhqT0c5VXR5QQ?oc=5",
       "category": "송도 종합",
-      "query": "인천 송도동",
+      "query": "인천 송도",
       "id": "057d8cd7220749fb55"
     },
     {
@@ -3889,7 +3847,7 @@
       "published_at": "2026-12-16T05:36:17+09:00",
       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1GenBMbUlwbURHUEhXRnhxenRSdlZoRnlSQXdldm4tYVRSNXYtZ0lwb2QtQmlXa09ISmJkZTI3ZXhyTXc0cXVLdXFxTXFqQTdhM3NSdm4xaUFaTHh4MlZtWGVXQUx5WWc1d1c3WlpDcw?oc=5",
       "category": "송도 종합",
-      "query": "인천 연수구 송도",
+      "query": "\"송도국제도시\"",
       "id": "c03cc24d9debfeb48a"
     },
     {
@@ -3992,15 +3950,6 @@
       "id": "9a7884e51158325685"
     },
     {
-      "title": "국토부, 재개발·재건축 문턱 낮춘다…조합설립 간소화·기반시설 규제 완화",
-      "publisher": "디벨로퍼뉴스",
-      "published_at": "2026-12-15T17:42:08+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBtY0NsUThGUTFOQVJzbC1TLXRFbGlqaFpIM0xtYVhhVHNhY0lXM1NIMXNzZlNEVXJWTDdiYmI2MTExbEM0M3E2NjlSSDRLQlRSNUhxdU1tUGNyeEFUZUlPTEpzdWJnMG5Z?oc=5",
-      "category": "정책·규제",
-      "query": "국토교통부 주택 정책",
-      "id": "44896f4e1446eca844"
-    },
-    {
       "title": "인천, 첨단의료복합단지 재도전…송도 바이오 140곳 묶는다",
       "publisher": "경기일보",
       "published_at": "2026-12-15T17:22:41+09:00",
@@ -4008,6 +3957,15 @@
       "category": "송도 종합",
       "query": "인천 송도",
       "id": "80d5cccc5e70361824"
+    },
+    {
+      "title": "집은 팔지 않고 세금만 피했다…국세청, 부동산 탈세 731억원 적발",
+      "publisher": ":: 위즈경제 ::",
+      "published_at": "2026-12-15T17:00:00+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE53ZmxVYy1LWmtyUHBXRkFhQTRlR2ktOFd3am5MRUdYU2dTbVhPal9vTjRQUHZqdHhORGFkbmw3aDQyMnJadkJ6NTNTb2RhTFZUT0xTRA?oc=5",
+      "category": "세금·대출",
+      "query": "부동산 취득세 양도소득세",
+      "id": "b7dc30b95b3a9ca642"
     },
     {
       "title": "인천시의회, 정례회에서 글로벌 AI 허브 송도 유치 촉구 결의안 채택",
@@ -4055,6 +4013,15 @@
       "id": "e62dad41aa381aa943"
     },
     {
+      "title": "[포토] 인천자유연대 “대한민국 자유민주주의를 지키자”…송도서 집회·행진 개최",
+      "publisher": "프리진뉴스",
+      "published_at": "2026-12-15T15:46:12+09:00",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5YdUtVTzJwSnBjcTJyWF9ESlI4UWRPNnp1ZF8tczVibFZDamNDbUNELVNGOGJmckoxeGYzdEJ2Qi1BeXR3TlJiOGc1dFBDeTUyMENza2NSQl9BaVNoOVRIazkwSVlITTRXdHBCUjc4RQ?oc=5",
+      "category": "송도 종합",
+      "query": "인천 송도",
+      "id": "a9d6fa8332567d4f5f"
+    },
+    {
       "title": "DL이앤씨, '송도 e편한세상 부실시공 의혹' 청문…\"일반적 하자\"",
       "publisher": "더팩트",
       "published_at": "2026-12-15T15:39:06+09:00",
@@ -4089,24 +4056,6 @@
       "category": "정책·규제",
       "query": "국토교통부 주택 정책",
       "id": "dc7ae51a483cfe0c21"
-    },
-    {
-      "title": "인천시교육청, 경제·금융·부동산교육 성과공유회 개최…102개 학교 운영 성과 공유",
-      "publisher": "여성종합뉴스",
-      "published_at": "2026-12-15T15:15:48+09:00",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE13Ql9na0FZQjUwdWxiSVVQUnNWbGplZEpDeHRrLV9yNkdWSkZQNThRNGxtdkFHajRhN01UQzV2QmxWTHhUTms1REVpZkZnd1Y4WmZ3cTlPOENHMTdNTF8tZDd1OGxRQzgzQnZSekJjNA?oc=5",
-      "category": "정책·규제",
-      "query": "인천 부동산 규제",
-      "id": "53b5a9589107c6be11"
-    },
-    {
-      "title": "국토교통부'도시정비법 시행령' 개정안 입법예고",
-      "publisher": "메트로타임즈",
-      "published_at": "2026-12-15T15:02:10+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5ZZWJ0WDRPbExJd0VGRW9CQkk1LU9qLTczZnd5YkJyc3BibXB0RDBBYzBKMjZ2RXItcS1vcV92THp6bllWR01HSGlzX0tZSy1NSGdyU3EtMU4?oc=5",
-      "category": "정책·규제",
-      "query": "국토교통부 주택 정책",
-      "id": "d51e999aed8ce80cee"
     },
     {
       "title": "서울 전셋값 96주째 상승...정부, 내년 임대주택 공급 확대",
@@ -4163,6 +4112,15 @@
       "id": "d185f702873e302ec5"
     },
     {
+      "title": "송도 제임스메디슨, 코넬대 이어 케이스웨스턴리저브대 합격생 배출",
+      "publisher": "하이뉴스",
+      "published_at": "2026-12-15T13:11:25+09:00",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9GV21FcmotdUpPTjd5WTNJVXZiZU9rY05tOVk0TDRNSHJyaUtSd1B4bUNaOXRpOXRnTF9LcmdMd3llWWJ4S3MyTkctLWYyTDlJOUxqaThPcWc3Z3dIMHhuaC1yZkNhYl9RYUVmLWNkWVh3ZW5COG00?oc=5",
+      "category": "송도 종합",
+      "query": "인천 송도동",
+      "id": "956254f76ec00b70a6"
+    },
+    {
       "title": "김찬진 제물포구청장 “원도심 교육 위기 더는 방치 못해”…송도중 남녀공학 전환 대책 촉구",
       "publisher": "브릿지경제",
       "published_at": "2026-12-15T12:05:00+09:00",
@@ -4208,13 +4166,22 @@
       "id": "e0cea25eedfb6c76bc"
     },
     {
-      "title": "\"맞춤형 주거복지정책 한자리에\"…국토부 주거복지 페스타 개최",
-      "publisher": "연합뉴스",
-      "published_at": "2026-12-15T11:00:06+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0xaDc4R2FIT3JmRThVdmc4MmhoWkV4Wnd1QUo2b3p3S1FmT2RmUFZuMmN1RzZSWVJ0ZUpBbjMyOThzaHBDSHlOM2FlT1pRV0I4bEdaY0hMU0RQeVFFd1owdtIBYEFVX3lxTE0xaDc4R2FIT3JmRThVdmc4MmhoWkV4Wnd1QUo2b3p3S1FmT2RmUFZuMmN1RzZSWVJ0ZUpBbjMyOThzaHBDSHlOM2FlT1pRV0I4bEdaY0hMU0RQeVFFd1owdg?oc=5",
+      "title": "청년·무주택자 주거 고민 한자리에…국토부, 주거복지 페스타 개최",
+      "publisher": "더팩트",
+      "published_at": "2026-12-15T11:01:01+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9xSTBKSGJGZ2lKNjh3akhhdDVkMkZpMTBCdzgxeFV1QVktSjNaTnRnbXJKQTJiTHgzbXVIYzBnUlpGRzIxSUdTb0dENHBlUE9fWEVrN2ZWUVF6QdIBVEFVX3lxTE9aMlBsTnBONDhaeDdvd0hXMmhOQkFZd0xaaEJrMlUtSUdQaXJrbU1ERXlEYktIODByTzZYVkJnUFZHWVZ2ZkVyMXR0emU4Z1BwaTdDdQ?oc=5",
       "category": "정책·규제",
       "query": "국토교통부 주택 정책",
-      "id": "832345329af3b2f150"
+      "id": "4e93937f07eb269c25"
+    },
+    {
+      "title": "\"맞춤형 주거복지정책 한자리에\"…국토부 주거복지 페스타 개최",
+      "publisher": "매일경제 마켓",
+      "published_at": "2026-12-15T11:00:06+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1zUGxlYnU0Q0pUd2U5Tk9UT2dDWE1wVkRIeHR5SUZLOXl3WG5vZ0tRZnhaM0hPLTZaVDl5T1QxdVVxNkZjaGFBTllKU3c2a2t1aHc?oc=5",
+      "category": "정책·규제",
+      "query": "국토교통부 주택 정책",
+      "id": "14f1bce6dd146cc08b"
     },
     {
       "title": "임대주택부터 전세사기 예방까지…국토부, 주거복지 페스타 개최",
@@ -4233,6 +4200,15 @@
       "category": "정책·규제",
       "query": "국토교통부 주택 정책",
       "id": "8868f048986abe2fe5"
+    },
+    {
+      "title": "재건축·재개발 단지, 녹지 의무면적 줄어든다…세입자, 임대주택 입주 쉬워져",
+      "publisher": "뉴스핌",
+      "published_at": "2026-12-15T11:00:00+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9FVXRkYW5RWGlHeFdWdE1jTHlMUU85Y2tBeTBCaHJtRWE0VnJFV1F6TWVLdkxjTDdfSkZIUWp0ZURHTnZaVFNobk9CVXhSS3dkcFJ5dDRuVGl3VzN1?oc=5",
+      "category": "정책·규제",
+      "query": "국토교통부 주택 정책",
+      "id": "9eae514f2f5c4934bd"
     },
     {
       "title": "김찬진 제물포구청장, \"송도중 남녀공학 전환 유예, 판단 근거 제시해야\"",
@@ -4406,24 +4382,6 @@
       "id": "2310de0b0b775469cd"
     },
     {
-      "title": "GTX-B 평내호평역 평내4지구 5천가구 개발",
-      "publisher": "충남일보",
-      "published_at": "2026-12-14T17:00:00+09:00",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5PWW5TaWlzMjlWLUNDRFVhVTNEN1ROZF9YLWNtbDJQbDBTNHpYVzRoVjF5QTJ3ZEMxOUVKeHR1aTB6dDNtWHdHS2dsMjlweHNFSjJDTnZNRjBmQUtZQ19adXcyNjJTem1raHZrS2xuc0RaYzA?oc=5",
-      "category": "개발·교통",
-      "query": "송도 GTX-B",
-      "id": "f50a9255800151af8d"
-    },
-    {
-      "title": "롯데바이오로직스, 송도 지역사회와 상생 확대…사회공헌 캠페인 강화",
-      "publisher": "폴리뉴스 Polinews",
-      "published_at": "2026-12-14T16:52:14+09:00",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5zZ2V3UHQ5ZFktY2lSVVZ0MVNXN3BnSFRlMF9lMkQ1TlJ0T1ViejltYWQ2dU1PUm1mczYyXzMyXzh5bk5JdS02NFJRSlh3NUVSdGoxQkxoNkMwalV5azhaYWRDZlQtV0Rub3BIcHRR?oc=5",
-      "category": "송도 종합",
-      "query": "인천 송도",
-      "id": "330194ac17b3d9bfa2"
-    },
-    {
       "title": "인천 송도글로벌타운 3단계 시공사 재선정 지연...내년 초 재개 전망",
       "publisher": "중부일보",
       "published_at": "2026-12-14T16:52:00+09:00",
@@ -4469,13 +4427,13 @@
       "id": "b57a72ebcf81c3c72d"
     },
     {
-      "title": "롯데바이오로직스, 송도에 ‘나눔’도 풀가동",
+      "title": "롯데바이오로직스, 송도에 ‘나눔’도 풀가동 |",
       "publisher": "한스경제",
-      "published_at": "2026-12-14T15:33:57+09:00",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBoYXUxNDlYeWJsR3JxSjMwcmlhWDZBZHA0dlk0TXZxUUlLd3ZHLWxMWWpFUE56SV9ZLVBnMkEyNVk5SGxRZE5lTnpDUFI1YmZlcVFvd1NTaW1Ub2VoSVR2NXR5X2xRM2s2cU91NQ?oc=5",
+      "published_at": "2026-12-14T15:42:12+09:00",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1rNTIxVmxsbEdOQmxkenFFUXh0LTBSWFhWaU4zcVA3eXBpMXhnWG5FLXJEYjVVRGRaVFBacjJ1Q1A5N1VSQThQenF4T2xVZXZYc3RpZWxub3JIeEFidVpObEIwV2JXUGxLSkJHQW85SQ?oc=5",
       "category": "송도 종합",
       "query": "인천 송도",
-      "id": "ba1261b56ff7754a7b"
+      "id": "45b445e95dfe01b1e1"
     },
     {
       "title": "“보유세 개편은 신뢰도가 관건”…세입자 부담은 불가피",
@@ -4530,15 +4488,6 @@
       "category": "송도 종합",
       "query": "인천 송도",
       "id": "65bea3acf605abf985"
-    },
-    {
-      "title": "글로벌 ESG 규제를 성장 기회로...인천경제자유구역 입주기업 혁신 성과 공유",
-      "publisher": "중부일보",
-      "published_at": "2026-12-14T14:00:00+09:00",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9SaUlQQ0Z2VHUxOEc5cDFSOWttZmZfbWloLUNVV0JfSG1jRjZpTTFfTzl0UmN6RWllUlo4ZEhtTHk4SFhmLUV4WHpiWkV1YkVNYVNkNUttejYwSWlaMkRBRjdCbW43LUpRZHRQdGdmQQ?oc=5",
-      "category": "정책·규제",
-      "query": "인천 부동산 규제",
-      "id": "091ae4c19f5c974523"
     },
     {
       "title": "캠시스, 송도동 토지 자산재평가 결정…장부가액 11,663,600,000원",
@@ -4631,15 +4580,6 @@
       "id": "733872932d7fa8184a"
     },
     {
-      "title": "[e키워드] 주담대 위험가중치 최대 4배···11월 가계대출 5.8兆↑",
-      "publisher": "시사저널e",
-      "published_at": "2026-12-14T10:52:50+09:00",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBBWEw5UE8tM3BRUE1YUWFjRjJqcV82MmJRSDRDTkxuUEx4QU1neG5pQzFSaXNWY3ZaTHN3aV9DdUYzWFZJMXN3MDRjdG9zUkxwNVczOHF5b0ZTQnp5MnRJMlJ2ekJHWW42LXRxU0ZsNk85dw?oc=5",
-      "category": "세금·대출",
-      "query": "주택담보대출 DSR 정책",
-      "id": "39f80f4d876748681b"
-    },
-    {
       "title": "금융위, 가계대출 5.8조 증가…고위험 주담대 자본규제 개편",
       "publisher": "토큰포스트",
       "published_at": "2026-12-14T10:04:14+09:00",
@@ -4719,6 +4659,15 @@
       "category": "송도 종합",
       "query": "\"송도국제도시\"",
       "id": "4b3225158d0f7f8a23"
+    },
+    {
+      "title": "인천환경공단 송도사업소, 악취시설 평가 최우수상",
+      "publisher": "국제뉴스",
+      "published_at": "2026-12-13T20:47:16+09:00",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE55d0JFU2RIaDdhWll2OWg1MDVwN25hNXFiU2o3T1JMRUJWWGJ1SXFGc3Z1QXZlX09MS0hlT0o4eWstZldyZ0o4U1E2UXllQV9ULWtqcHZWNmZRcmoxN0ttRGVpQTBRNkI2TDNKMDVn?oc=5",
+      "category": "송도 종합",
+      "query": "인천 송도",
+      "id": "708a0927dc6adad900"
     },
     {
       "title": "11월 가계대출 5조8000억 원 증가… 금융당국, 고위험 주담대 자본규제 강화한다",
@@ -4802,15 +4751,6 @@
       "id": "1238b1fd4d505b4ecc"
     },
     {
-      "title": "국토장관 \"내년 예산 44%가 공적주택…정책은 예산으로 말하는 것\"",
-      "publisher": "중앙이코노미뉴스",
-      "published_at": "2026-12-13T10:41:00+09:00",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5GUGJFaTBxdV9oXzYxQ0lWVExmdmZMTkpGd1gzdDhwNVVsQlNXY0wzY3hCWGkybTN0UmdXNXlFaDRqVGJYZkNVaG5uVG1ZWGtfeUduYk9tLXZ2R2Q1SEk3X2hzRkllZDZrdlBKSTlDdFBTZw?oc=5",
-      "category": "정책·규제",
-      "query": "국토교통부 주택 정책",
-      "id": "5d62334924f042853b"
-    },
-    {
       "title": "한국 재산 관련 세수 비중 OECD 1위…부동산 보유세는 12위",
       "publisher": "아시아투데이",
       "published_at": "2026-12-13T10:09:13+09:00",
@@ -4836,15 +4776,6 @@
       "category": "정책·규제",
       "query": "국토교통부 주택 정책",
       "id": "537b4aa2259ca0f4fa"
-    },
-    {
-      "title": "인천 송도~서울 강남 광역버스 5대 추가 운행",
-      "publisher": "시니어오늘",
-      "published_at": "2026-12-13T00:00:00+09:00",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5FWWlNSVJjQ1VPRnpOdG51NFRVUE5NR1NDa1diR3dpbWRFVExpNWU0RHpLRXNIN0cwQ2JBQXN4ZFpKZEdpYUFWWnpqUVhWZGs2ckRaZWxQZ3JJN1dDOFBLX25HLTNRWVZ1QkU0T0hpVQ?oc=5",
-      "category": "송도 종합",
-      "query": "인천 송도동",
-      "id": "1abd67121ea7df2708"
     },
     {
       "title": "금융당국, 고위험 주담대 위험가중치 2~4배 상향",
@@ -4883,6 +4814,15 @@
       "id": "6a2cc4f37468608447"
     },
     {
+      "title": "[리더십] 송도 시대 연 신유열…롯데바이오로직스 미래 성장 '정조준'",
+      "publisher": "파이낸셜포스트",
+      "published_at": "2026-12-12T07:10:00+09:00",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBCcENMekRxXzd4T2t3REdEa3lxSGluWEJPdm1FWHlNS3hUWXpyQmhLMWlXeFN2MTJ5eGlOUWRDTzlQWTBGdHFtOExGbDJxaWZQOWhLd01lMU1TTjMwZ2l3YW5CcEVreXFQN01Vc2F4enRRdUJZ?oc=5",
+      "category": "송도 종합",
+      "query": "인천 송도",
+      "id": "f85b38127d5a9f5656"
+    },
+    {
       "title": "인천 연수구 송도3동, ‘이웃사랑 명예의 전당’ 조성…나눔 문화 확산",
       "publisher": "연합시민의소리",
       "published_at": "2026-12-11T19:25:55+09:00",
@@ -4919,15 +4859,6 @@
       "id": "04bc247449ca9c21a8"
     },
     {
-      "title": "송도3동 자생 단체 연합, 겨울철 대비 꿈이음길 환경정비·안전 점검",
-      "publisher": "경남포스트",
-      "published_at": "2026-12-11T16:45:00+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1saWI3MUFYdGlNTDRlNFNQWDhWUXBnRDFaUWFVOUFIZ3Yyb1FsVURxeGdxLTVham1VdlNPR254N3ExNF9ISDdCY1lEMEhfOFo5?oc=5",
-      "category": "송도 종합",
-      "query": "\"송도국제도시\"",
-      "id": "3d52766e94ac89e52f"
-    },
-    {
       "title": "주담대 위험가중치 최대 4배, 25억 넘는 집 LTV 40% 초과면 대상…지방 DSR 완화는 6월까지 연장",
       "publisher": "경제시그널",
       "published_at": "2026-12-11T16:00:00+09:00",
@@ -4951,7 +4882,7 @@
       "published_at": "2026-12-11T14:41:11+09:00",
       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1XZ2tDM3VEX1RxNXZ2TllnVUpIaXJoRHZxZHcwUGFKY2owUzF2cXNHamRrQjFlVzlSSG51dXQwcWxRcDNjdFVobUhYdmlzLXA1M3NHbWVoQV9sVTRxUFliN1BtYkU4Nk1Ja2FRemdn0gFwQVVfeXFMTmZkQ0Fia04tUlJIN2ZNZkJQdTVmZlVVNGRiQ051VVdKeTBoOHFWc0JTRm9kUi1sWTJZUlJnRWJrR0hqWGhaQzNLSXF5NDgtaDdyMjNDU2ZzTVhtUGdNVG5xMUVLWW9mQlRwblQ5dE9iQw?oc=5",
       "category": "송도 종합",
-      "query": "인천 연수구 송도",
+      "query": "인천 송도",
       "id": "1b10557aed5ef2b734"
     },
     {
@@ -4980,33 +4911,6 @@
       "category": "송도 종합",
       "query": "인천 송도",
       "id": "d768355aa2a1fc07b7"
-    },
-    {
-      "title": "송도~강남 M6464 광역버스, 내년 초 최대 10대로 증차",
-      "publisher": "인천자치신문",
-      "published_at": "2026-12-11T10:46:16+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBKMVRzaXRiOGtaUnBNUkZTejFfbk9tQnpCLTY0OHl2b0V6M2owVld0aXVESmQxVnA1RmdUMWwwUHhRN2QwTFVBR0RRRE5VQjNXMkJZTmp2aFFSRjdDXzFpN2hpU3NSUzg?oc=5",
-      "category": "개발·교통",
-      "query": "송도 GTX-B",
-      "id": "ff2f1dee9e346622f4"
-    },
-    {
-      "title": "인천시의회 조민경 의원, 송도~서울 광역급행버스 M6464 증차 결실 이끌어",
-      "publisher": "데일리스포츠한국",
-      "published_at": "2026-12-11T09:45:40+09:00",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB2ZEtsd0ZVNDNQdTEtb294czdEcFp1RmdsY0NZd01fN2lnZzZROGE2QzJhSmthLVo5MXM0VHI2a3FGNWppRzJXdWlHMUlkZFloOGUzYkFjazQwd1NCelktdDNJcVpyckpDQzVZbnc0QV9haG1XRWRzVTlyRdIBf0FVX3lxTE1GTzRhT0xkd1hNV0VkXzNkSE9JR1pTZUh3SFg4bXd5N01tb3hpSjY4WE9TUFVRVG03R05qNlk0X3JLYXJrenR5Vl9uNFFJMVVHdE5Gdm5YSTdTanJneUVYOHoxYVdrOHBpXzJOSzJxX0E1NkxPb084SF9QQVFtYmM?oc=5",
-      "category": "개발·교통",
-      "query": "송도 GTX-B",
-      "id": "82b89168b70c6411a1"
-    },
-    {
-      "title": "인천 송도중 남녀공학 전환 2029년 재검토…1만2천 주민 서명에 정책 변화",
-      "publisher": "브릿지경제",
-      "published_at": "2026-12-11T09:32:00+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBPbF9fb2xTZ3BJTFBQRzVIYkdIeFhqamd3SU8taGpFMEpLeXI0Mm9UWXQ4UExvSmFnSWsyWG5PZ0MtaEVfYk4tXzh0ajYzZHNncXZrSWpIbzFvdw?oc=5",
-      "category": "송도 종합",
-      "query": "인천 송도동",
-      "id": "38ac5a75cf2fb5365b"
     },
     {
       "title": "“분양가도 못 건진 오피스텔 하나 때문에”…30년 맞벌이 은퇴 부부 아파트 양도세만 14억 ‘날벼락’, 무슨 일이 [이세상]",
@@ -5045,15 +4949,6 @@
       "id": "468f02bec3c65d7992"
     },
     {
-      "title": "고가주택·다주택자 대출 문턱 높아진다…위험가중치 최대 4배",
-      "publisher": "소비자를위한신문",
-      "published_at": "2026-12-10T23:23:23+09:00",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5GZEUwRnB3M2tFZ0NWWUdhN2d6VkhoSVZyMEpzVW9UVXNIcmJPbDRyU1U5TXhYaTlMX04tVS1mSWMwZDQ1RTFQREVzaGxwbVk3RHNUQXRtNWxLbEU1SDJydjFnbTZYY0hGcm9aWXhucw?oc=5",
-      "category": "세금·대출",
-      "query": "주택담보대출 DSR 정책",
-      "id": "a9a0a8a56312c303e4"
-    },
-    {
       "title": "국내 외국교육기관 8곳, 인천 송도에 7곳 몰려…초·중등 3곳·대학 5곳",
       "publisher": "전북미래교육신문",
       "published_at": "2026-12-10T23:14:57+09:00",
@@ -5063,24 +4958,6 @@
       "id": "333aadd982121d14ce"
     },
     {
-      "title": "범정부 '주택공급 통합지원센터' 출범…인허가·금융 애로 한곳서 해결",
-      "publisher": "대한민국 정책브리핑",
-      "published_at": "2026-12-10T22:34:36+09:00",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9MTUJsTl9GSURSdXZMYzNnUG9nNnRZYkJ3b1Q5ZnBOdWg2bnBaYnptenhXU1J0Zl9jNzlHZmR0aUxLOWJtNEVtcHRLaEpqcWZqalIwaTJHbmcwNFhUM0wwXzU1bzhjSlBUNzVPYg?oc=5",
-      "category": "정책·규제",
-      "query": "국토교통부 주택 정책",
-      "id": "7d8a62d38a5a05e477"
-    },
-    {
-      "title": "인천시의회 조민경 의원, 송도 주민 서울 출퇴근 교통여건 개선 결실",
-      "publisher": "경인신문",
-      "published_at": "2026-12-10T22:11:00+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9fMlIwWUNIUHFTTk03ZUdzMl9fWTVpTFBwU24wWF9tOV9Hcm1DUmlXZFFNc051ZWJzVVRIdTZfNTJKemtxZGk2bGRZbW5SVGF3VW5jVzhOY2VROGIxMFlCdEltd2dpOVU?oc=5",
-      "category": "개발·교통",
-      "query": "송도 GTX-B",
-      "id": "0d2203839d19aa24d7"
-    },
-    {
       "title": "포스코이앤씨, 송도개발 PF 보증 1조 덜었다",
       "publisher": "Daum",
       "published_at": "2026-12-10T19:53:28+09:00",
@@ -5088,15 +4965,6 @@
       "category": "송도 종합",
       "query": "인천 송도",
       "id": "e635619e9b6675f283"
-    },
-    {
-      "title": "고가주택·고액 주택담보대출 문턱 높아진다…위험가중치 최대 4배",
-      "publisher": "서울신문",
-      "published_at": "2026-12-10T19:11:50+09:00",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE85MEdWTFdoMFZBVzYwSl82b0NhT2VQQXJLaXBRdE13NEJlQXI0eHRoZThqWTQxVFVONGpla1hJTkd3cWhsR1daREl2TnRMLXlON2pPdWlxRnBSUWpWNncxUDBZUE9lUGlpN2RkZ1pzaw?oc=5",
-      "category": "세금·대출",
-      "query": "주택담보대출 DSR 정책",
-      "id": "76a1c480c020f03697"
     },
     {
       "title": "[심층분석] 고가주택, 고액대출, 다주택자…내년 주담대 더 까다로워진다",
@@ -5126,15 +4994,6 @@
       "id": "cf7f197999811d244b"
     },
     {
-      "title": "조민경 인천시의원, 송도~강남 출퇴근 교통 개선 이끈다",
-      "publisher": "매일일보",
-      "published_at": "2026-12-10T18:33:56+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5peG9wZFRudG9NTlBLend6RmM2eWR5U05BQU9Bak9NcnZGOGNaRU5NR0M1YjUtTDcyTXJQbmczQ2paS1BweEJkdnZ1MnVRMHZKU3Jxc2hXM05XRmptOEFfZHVpQk4?oc=5",
-      "category": "개발·교통",
-      "query": "송도 GTX-B",
-      "id": "6fc084a5248967d8cf"
-    },
-    {
       "title": "내년 아파트 주담대 문턱 높아진다… 은행 위험가중치 최대 4배",
       "publisher": "파이낸셜뉴스",
       "published_at": "2026-12-10T18:25:54+09:00",
@@ -5144,12 +5003,21 @@
       "id": "0aadf86fd3b10a1034"
     },
     {
+      "title": "[인사] 국토교통부 외",
+      "publisher": "한국일보",
+      "published_at": "2026-12-10T18:06:00+09:00",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ObUtraGRnY3NJYWVudjVxOW5vSU5fMkdWemJCR2FlbmdJYXRZUVBXdHFQNEdQaEJLTjdRRjlGeTVQZlNJbVpWWjBtYkVITlNCRG9GOGEwWEtsX002SVdWOXZWNkR6WFMySUR0QjJR0gFzQVVfeXFMTVFMUGlsSmRuSVpSUk4wVTVjWW1EQjh0Yy1pMDd5b0xtTEFETUhsSTZabU1jRDRVZDd0R0NJWER5eE5TTEhkdVNiazA2OEYwTmlQR3E3Yl9aS2ZBUWdXYkJVOUVSREREVnFMRk96VVhBeFo0OA?oc=5",
+      "category": "정책·규제",
+      "query": "국토교통부 주택 정책",
+      "id": "36e12aecb261cc79a9"
+    },
+    {
       "title": "포스코이앤씨, 송도개발 PF 보증 1조 덜었다",
       "publisher": "블로터",
       "published_at": "2026-12-10T17:57:07+09:00",
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBSSmU2dGxmWlNWRTRiMUZZR0ViQmRsUF9ZVzZ2T0pTMU81cWlFNW1WVHNYa2xNSFRQYkJpdmpreTh4YTVkVmVrQkh2Zi1uQzN3Y1VGcm5pNkRQNjVxY20yd0Y3QUZIcXhl0gFsQVVfeXFMUGtBSFJwdV9FM2xURThhVUNwYzlGWi03YW5Ra2R3bWNhVWw1cXZWUmxES05nXzUxNlhwVkF2akNkaGpuVEx5NkZDbUVMOTZ6cDh4RVA5U2hkVlhyZXNueDNxZ1RjX1V2Q3FET3hT?oc=5",
       "category": "송도 종합",
-      "query": "인천 송도",
+      "query": "인천 송도동",
       "id": "3689745b7014ba6203"
     },
     {
@@ -5189,6 +5057,15 @@
       "id": "e450a934ed005a5cb3"
     },
     {
+      "title": "[인사] 국토교통부",
+      "publisher": "연합뉴스",
+      "published_at": "2026-12-10T17:16:10+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9SOXFIcTJLYlZud3Q1QUxGMkpRQW4zMUlrY0IxMHpyN0QtZERKMXBieE5IY3JvNm5weFVCQjZiVDVPSXpjbVFMLVRsdnRRSXNzTnJma2V6T3dmTGfSAWBBVV95cUxObnpUdXVieUV0bkJxRjNtSmFRVEY0SG9Nb0pTUGRJSEV0empRWGEtS1UtRmtmUUJMc1lOTmJSaWViT3dZdTJaWjNiTG5GbmlVMGNFd0Z3NGtZYXdIZGR2eEg?oc=5",
+      "category": "정책·규제",
+      "query": "국토교통부 주택 정책",
+      "id": "930d2af16e5bf7b336"
+    },
+    {
       "title": "고가주택·고액 주담대 '위험가중치 4배'…내년 은행 대출 문 좁아진다",
       "publisher": "전남일보|진일보",
       "published_at": "2026-12-10T16:51:22+09:00",
@@ -5198,24 +5075,6 @@
       "id": "b82cefdc333970ec1d"
     },
     {
-      "title": "내년부터 25억 이상 고가주택 주담대 더 조인다",
-      "publisher": "서울경제",
-      "published_at": "2026-12-10T16:48:53+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBPTnRNWGhodGx3UjhmbENfbVdxV0s1aktjbXRvUktsaUh5a0swcnUtcER1NUJzZVdyNkU0c2h6anBZM3cxbHdyYmVoc3hsYjF1YlHSAVNBVV95cUxOWXU0SzUxUlBvamRzdHJwTmR4VG9LbHNrVjFXX0VCb2FiWXlPOVJpQmhyTi1mUENYUl9zQUxkcktNNTBKTzBwYkRBZkFVNHBIZHBEMA?oc=5",
-      "category": "세금·대출",
-      "query": "주택담보대출 DSR 정책",
-      "id": "12f2fdf754d6077fd3"
-    },
-    {
-      "title": "송도~강남 광역버스 M6464, 1월부터 7대·최대 10대…출퇴근 배차 짧아진다",
-      "publisher": "시사코리아",
-      "published_at": "2026-12-10T16:47:02+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE54Vm9kQV9CT1JZMXB1U3IzWjBVR1l2TUNZM2FCUjhZZjdCbDBOaHc2RDcyZjNxMGlOZGo2cDR1d0dpVmZSZHc?oc=5",
-      "category": "개발·교통",
-      "query": "송도 GTX-B",
-      "id": "d98e005cd4460ee011"
-    },
-    {
       "title": "가계대출 증가폭 축소…내년 고위험 주담대 위험가중치 최대 4배",
       "publisher": "글로벌이코노믹",
       "published_at": "2026-12-10T16:45:31+09:00",
@@ -5223,15 +5082,6 @@
       "category": "세금·대출",
       "query": "주택담보대출 DSR 정책",
       "id": "f6193a0f32b5b145e3"
-    },
-    {
-      "title": "조민경 인천시의원, 송도~강남 M6464 증차…2027년 2월 최대 10대 운행 전망",
-      "publisher": "자치의정브리핑",
-      "published_at": "2026-12-10T16:33:11+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5DWnB0NXlSUXdObTRNRDJaekZFYTNieUJxQnJLNnJWX1B1cE1hekwtVDgzOFNTQ2FobmttRUtrRmFFSkRMcHhlVGhQb19ZMHJDSFIyVTFVT3FNNU9YS1l3?oc=5",
-      "category": "개발·교통",
-      "query": "송도 GTX-B",
-      "id": "cd091c6d9da266b5f9"
     },
     {
       "title": "`인천 송도~서울 강남` 오가는 광역급행(M)버스 추가 증차 운행",
@@ -5286,15 +5136,6 @@
       "category": "정책·규제",
       "query": "인천 부동산 규제",
       "id": "e30f0a852e66cfadad"
-    },
-    {
-      "title": "가계대출 증가폭 줄었지만 주담대는 '껑충'...금융당국, 은행권 자본규제 강화",
-      "publisher": "핀포인트뉴스",
-      "published_at": "2026-12-10T14:42:44+09:00",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBsWXd3cWswMi15MTR3b1Vocmh4UFlwSDlULWJZMURwbENxU2hGSC1xeG1yUklQTjRTczFRd1ZnUm14c0lwY1FWdThyRzJ1NWxaLVp1ZlFtS244enJIX1ZNc2F2TnN4dGp4ZUV5bVYxcXhTS0nSAXdBVV95cUxPNTNhdGZ4UjhqbDE3WXd6bG8wRHAtUDJFYnRJb1pNQjFpZEdTTThhMW54UGtMYXEwbHFIZnEwMUlDekEtM0prOUlwcndYRnZ5Y3BZckUtRzM4UjItd3RQUm9YMnltRzI1ck9yM3E1cmx3RWktVlAyTQ?oc=5",
-      "category": "세금·대출",
-      "query": "주택담보대출 DSR 정책",
-      "id": "ed55a8c747726c25ac"
     },
     {
       "title": "고가주택 주담대 자본부담 최대 4배로…은행 대출 문턱 높인다",
@@ -5432,108 +5273,61 @@
       "id": "2e07a09b2a8c6d43e2"
     },
     {
-      "title": "송도컨벤시아 현장서 MICE 배운다… 인천관광공사, 한양대 ERICA와 전문인재 양성 맞손",
-      "publisher": "에이빙",
-      "published_at": "2026-12-10T09:37:31+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5raVVpM3FsSURZbzUwd2RWZzROeU1oOEhDdlp2b0RCTHVMdE9KVkcyUkpJOU5wTzVEVEZNc1NsNlF5VmhScmVKZEpkd1BsMGx3MHBSTlg5QTVkQW41T2xXQzhPS3VqMlXSAWtBVV95cUxQM0pJRWw4cDFKZ2hEaTlNeTRISEZxdWpsSUlFMHFYTVNGQUl1UU9VWnQ3a2tQWDBPMG94OUNfRjJMRjJ0cFRFVDkxaE1UYkxicDRTMVRTRS1HbTVIZjNGYzVHMXFFTzNMa2tYWQ?oc=5",
+      "title": "최장 3시간 기다리던 송도~강남 M버스, 배차 2시간으로 줄인다",
+      "publisher": "교통일보",
+      "published_at": "2026-12-10T10:51:50+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE42R0otX0dhTlB0cDBWQ0pBMXlGYWFWckNOaTFrSC0yNlFjTktrY2xZSktIUGNQemZiRGdNVEJZZG9aSzBWLUlVeWlBVnN6VmdnNWJ5ZjltNUdpWWZG?oc=5",
       "category": "송도 종합",
       "query": "인천 송도",
-      "id": "d3da1045123bf6da3e"
-    },
-    {
-      "title": "테라스 무너지고 빗물 샌 송도 아파트의 전화위복…시공사, 하이엔드 업그레이드 선언",
-      "publisher": "땅집고",
-      "published_at": "2026-12-10T09:36:02+09:00",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1WckJmbXNrdExzWG1TdlE2UjVTOWJuVnhKUW9CQmVJUkhfWFpLR1BRdm5Xa3J3ZUR2NWhEdnB6LWU4cTVsc1F3UVg3WExrWXlibHhuOGNhNXhETF95ZnBmb2RPYnVXWXpkUzJocTR2RC04T3FyT2VpN2ZXTDdaYTDSAXNBVV95cUxQaFRsRXAtVDEtWmpqOFJ1ZzlGdTJlRjA5RFpRNkZxdk5sQl84RlVkNGhjNUFJSElPQUtFck1famZMa2tnaFFCc2x2dkN0ZU1KOFRSMjRTNm8wWTd6VkZaWF9RemNCYTE3MkVGc0ZGUXdZbDkw?oc=5",
-      "category": "분양·입주",
-      "query": "송도 분양 입주",
-      "id": "d215f1dba47f240dbc"
-    },
-    {
-      "title": "인천 M버스 3개 노선 1월 4일 증차…송도~강남역 M6464 배차 30~120분으로 단축",
-      "publisher": "월드장애인사랑뉴스",
-      "published_at": "2026-12-10T08:51:25+09:00",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBOSG85eTZxRzVGNURrQTctUnRSNFpESWk4N1ZCNFpIZWMxaEJTQnctaFhiamp3WXJmaFNFRDh6QVlXTEFoNnF2eWR1YS1INmNzR2doUnh0QmRVM1dKV0NRR1BFSy1DbjFLZEFSamdsVQ?oc=5",
-      "category": "송도 종합",
-      "query": "인천 송도",
-      "id": "e6f2bcf8937f4f5a5d"
-    },
-    {
-      "title": "인천~서울 강남 광역 M버스 5대 증차··· 송도~강남 배차간격 줄어든다",
-      "publisher": "인천투데이",
-      "published_at": "2026-12-10T08:46:14+09:00",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBza3RZZXFvMGxDRmFJOWp6b2RUNUJSa2dHSEpYTV9JZVhaQ0FXUGpFSXRwbmdxZnVHci1UU0tKNmdXc3dNSEtsQjRkVVRNTkpILUotSm5HREE3dFJFWThOZkhlT3JsZkNtM3pNalRyRC0?oc=5",
-      "category": "송도 종합",
-      "query": "인천 송도",
-      "id": "7fc3b1e80824e89d7d"
+      "id": "152577b26e3bf233aa"
     }
   ],
   "counts": {
-    "briefs": 142,
-    "articles": 216
+    "briefs": 138,
+    "articles": 208
   },
   "ai_summary_stats": {
-    "created": 21,
-    "reused": 88,
-    "article_fetches": 58,
-    "source_links_resolved": 58,
-    "body_readable": 41,
-    "gemini_requests": 17,
-    "retry_requests": 11,
+    "created": 14,
+    "reused": 102,
+    "article_fetches": 38,
+    "source_links_resolved": 38,
+    "body_readable": 22,
+    "gemini_requests": 10,
+    "retry_requests": 6,
     "retry_strategy": "two_article_batch",
-    "gemini_circuit": "quota",
-    "candidate_articles": 38,
-    "groq_created": 13,
-    "groq_requests": 10,
+    "gemini_circuit": "open",
+    "candidate_articles": 17,
+    "groq_created": 1,
+    "groq_requests": 3,
     "groq_reviewed": 1,
-    "awaiting_body": 20,
-    "gemini_http_requests_total": 18
+    "awaiting_body": 21,
+    "gemini_http_requests_total": 12
   },
   "ai_office_digest_stats": {
     "state": "created",
-    "count": 3,
-    "method": "groq"
+    "count": 1,
+    "method": "gemini"
   },
   "ai_office_digest": {
     "schema_version": 1,
     "prompt_version": 2,
-    "fingerprint": "4320ca2faf2e65a57526a528f2cb3eb7",
-    "generated_at": "2026-12-16T19:30:05.828260+00:00",
-    "model": "openai/gpt-oss-120b",
-    "method": "groq",
+    "fingerprint": "da17d3a2911ad4f153f6515b820f7c78",
+    "generated_at": "2026-12-17T01:48:01.381463+00:00",
+    "model": "gemini-3.5-flash-lite",
+    "method": "gemini",
     "items": [
       {
-        "id": "c50794149e6c43",
-        "point": "인천 송도럭스오션SK뷰 아파트에서 테라스 붕괴와 100여 가구의 집단 누수가 발생했습니다.",
-        "evidence": "인천 송도럭스오션SK뷰 아파트에서 테라스 붕괴와 100여 가구의 집단 누수가 발생했습니다.",
-        "check": "해당 아파트의 현재 시공 안전 진단 결과와 보상 진행 상황을 확인하시겠습니까?",
-        "audiences": [
-          "매수",
-          "매도"
-        ],
-        "questions": []
-      },
-      {
-        "id": "4c850958d3aaf8",
-        "point": "한국자산신탁은 인천 송도 생활숙박시설 개발사업과 관련해 수분양자들과 1787억원 규모의 소송을 진행하고 있다.",
-        "evidence": "한국자산신탁은 인천 송도 생활숙박시설 개발사업과 관련해 수분양자들과 1787억원 규모의 소송을 진행하고 있다.",
-        "check": "해당 생활숙박시설 분양 계약의 취소·반환 청구 진행 상황을 문의하시겠습니까?",
-        "audiences": [
-          "매수",
-          "매도"
-        ],
-        "questions": []
-      },
-      {
-        "id": "58b1aa46bcc8c6",
-        "point": "송도세브란스병원의 2028년 말 개원 약속 이행을 촉구하는 결의안이 연수구의회 본회의에서 부결됐다.",
-        "evidence": "송도세브란스병원의 2028년 말 개원 약속 이행을 촉구하는 결의안이 연수구의회 본회의에서 부결됐다.",
-        "check": "병원 개원 일정 연기에 따른 주변 부동산 가치 변동을 확인하시겠습니까?",
+        "id": "d28791ec5588de",
+        "point": "보육 및 돌봄 시설은 단지 준공 이후 2027년 8월과 9월 개원을 목표로 추진된다.",
+        "evidence": "보육 및 돌봄 시설은 단지 준공 이후 2027년 8월과 9월 개원을 목표로 추진된다.",
+        "check": "송도 및 동춘동 공동주택 단지 내 국공립어린이집과 다함께돌봄센터 확충에 따른 개원 일정과 시설 이용 계획을 문의해 보시기 바랍니다.",
         "audiences": [
           "매수",
           "임차"
         ],
-        "questions": []
+        "questions": [
+          "조성될 시설의 각각 정원 규모인 51명과 37명에 대한 입소 자격 기준을 확인해 주세요."
+        ]
       }
     ],
     "notice": "공개 기사 기반 AI 참고 요약 · 수치·일정·정책은 원문 확인"
