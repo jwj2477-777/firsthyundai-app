@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "state": "awaiting_approval",
-  "updated_at": "2026-12-18T11:09:39+0900",
+  "updated_at": "2026-12-19T11:00:07+0900",
   "note": "신청·인증 전에는 빈 배열을 실제 조회 0건으로 해석하지 않습니다. 학구도와 가까운 학교를 배정학교로 자동 판단하지 않습니다. 키는 GitHub Secrets에만 보관.",
   "schools": {
     "state": "awaiting_key",
@@ -30218,12 +30218,40 @@
   },
   "subscriptions": {
     "state": "verified",
-    "updated_at": "2026-12-18T11:09:14+0900",
+    "updated_at": "2026-12-19T10:59:42+0900",
     "source_url": "https://www.data.go.kr/data/15098547/openapi.do",
     "note": "한국부동산원 청약홈 공식 모집공고일 기준 인천광역시 전체 소재 공고. 접수일 미기재는 별도 확인 필요. 접수 마감 공고도 지난 공고 탭에서 조회 가능.",
-    "window_start": "2025-10-24",
-    "window_end": "2027-02-16",
+    "window_start": "2025-10-25",
+    "window_end": "2027-02-17",
     "records": [
+      {
+        "kind": "아파트",
+        "house_manage_no": "2026000628",
+        "notice_no": "2026000628",
+        "name": "영종에테르자이르네",
+        "address": "인천광역시 영종구 운남동 1695-1번지 (영종하늘도시 A18BL)",
+        "notice_date": "2026-12-18",
+        "apply_start": "2026-12-28",
+        "apply_end": "2026-12-28",
+        "announcement_date": "2027-01-07",
+        "move_in": "202909",
+        "households": 438,
+        "notice_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000628&pblancNo=2026000628"
+      },
+      {
+        "kind": "아파트",
+        "house_manage_no": "2026000616",
+        "notice_no": "2026000616",
+        "name": "검단 서해그랑블 라비에",
+        "address": "인천광역시 검단구 왕길동 산136번지 일원",
+        "notice_date": "2026-12-18",
+        "apply_start": "2026-12-28",
+        "apply_end": "2026-12-28",
+        "announcement_date": "2027-01-07",
+        "move_in": "203010",
+        "households": 620,
+        "notice_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000616&pblancNo=2026000616"
+      },
       {
         "kind": "무순위·잔여세대",
         "house_manage_no": "2026910321",
@@ -31567,20 +31595,6 @@
         "move_in": "202809",
         "households": 165,
         "notice_url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2025910211&pblancNo=2025910211"
-      },
-      {
-        "kind": "아파트",
-        "house_manage_no": "2025000425",
-        "notice_no": "2025000425",
-        "name": "인하대역 수자인 로이센트",
-        "address": "인천광역시 미추홀구 용현동 604-7번지 일원 (용현·학익 2-2블록 인하대역 1구역 내)",
-        "notice_date": "2025-10-24",
-        "apply_start": "2025-11-04",
-        "apply_end": "2025-11-04",
-        "announcement_date": "2025-11-12",
-        "move_in": "202904",
-        "households": 959,
-        "notice_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2025000425&pblancNo=2025000425"
       }
     ]
   },
@@ -31906,11 +31920,24 @@
   },
   "office_sales": {
     "state": "verified",
-    "updated_at": "2026-12-18T11:09:39+0900",
+    "updated_at": "2026-12-19T11:00:07+0900",
     "source_url": "https://apis.data.go.kr/1613000/RTMSDataSvcOffiTrade/getRTMSDataSvcOffiTrade",
     "note": "연수구 송도동의 오피스텔 매매 신고정보. 아파트/전월세 자료와 별개, 호수 미제공.",
     "months": 6,
     "records": [
+      {
+        "building": "힐스테이트 송도 더테라스",
+        "contract_date": "2026-12-18",
+        "area_m2": 84.05,
+        "floor": "16",
+        "lot_number": "316",
+        "type": "매매",
+        "price_10k": 35000,
+        "status": "신고",
+        "cancellation_date": "",
+        "dealing_type": "중개거래",
+        "source_month": "202612"
+      },
       {
         "building": "힐스테이트 송도 더테라스",
         "contract_date": "2026-12-11",
