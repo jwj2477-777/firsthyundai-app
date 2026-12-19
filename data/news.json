@@ -1,32 +1,80 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-19T04:43:53+09:00",
-  "state": "ok",
-  "errors": [],
+  "checked_at": "2026-12-19T09:25:52+09:00",
+  "state": "partial",
+  "errors": [
+    "개발·교통/송도 롯데몰: HTTPError",
+    "세금·대출/부동산 취득세 양도소득세: HTTPError"
+  ],
   "source": "Google 뉴스 RSS (보도 제목·출처 메타데이터)",
   "brief_method": "기사 본문 확인 Gemini 요약 + Groq 보완(짧은 3~4문장)",
   "warning": "언론 기사 제목은 공식 확정 발표가 아닙니다. 사업 일정, 세금, 대출, 시행일은 기관 원문 확인 필요.",
   "briefs": [
     {
+      "id": "43ee6bf1ff27aa",
+      "category": "정책·규제",
+      "title": "착공 목표 미달 전망에 재건축 조합은 소송 예고…정부 주택 공급정책 시험대",
+      "summary": "정부는 올해 수도권 주택 착공 목표를 26만8000가구로 설정했으며, 실제 착공 물량은 목표보다 3만8000~4만8000가구 부족할 것으로 전망된다.\n정부는 내년에도 동일 목표인 26만8000가구를 유지하고, LH를 통해 8만가구 이상을 직접 착공한다.\n서초구는 30일까지 재건축 부담금을 부과할 예정이다.",
+      "verification": "2개 AI 검토 · 사실 확인은 원문 기준",
+      "article_count": 1,
+      "publisher_count": 1,
+      "last_published_at": "2026-12-19T09:05:08+09:00",
+      "sources": [
+        {
+          "title": "착공 목표 미달 전망에 재건축 조합은 소송 예고…정부 주택 공급정책 시험대",
+          "publisher": "더퍼블릭",
+          "published_at": "2026-12-19T09:05:08+09:00",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5UZVNhUWJpWWVBX2EtdHhrdExaNGplRWJXUmpLQlR3ekVoRjFGLTVBZk9rOHZKZUw2U0dfZmM1Znl1MkYzUDBiSDhqemhYVEV6bDlmSnVJSk84Mk9CblhtZ2E5UjdfV3REOFF30gFvQVVfeXFMTUVYeGlXLXM5dWtPTnhQUFFVWFV4ZVFOMEFDYjJuVjRmdEUxbGhFaXhISHc5RjZCRzlBWTFhVEtSUEwteS1SOFRpa0hBbkJWR3VIR0Zua0dKUU9JRWlMTThfamFPRE1uTGlQclVYbTBV?oc=5"
+        }
+      ],
+      "summary_method": "gemini_article",
+      "summary_model": "gemini-3.5-flash-lite",
+      "summary_source_url": "https://www.thepublic.kr/news/articleView.html?idxno=332250",
+      "summary_version": 3,
+      "groq_reviewed": true
+    },
+    {
+      "id": "ecd233d0327535",
+      "category": "세금·대출",
+      "title": "[2026결산/부동산] 집값은 꺾이고 전셋값은 뛰고…엇갈린 주택시장, 깊어진 양극화",
+      "summary": "2026년 연말, 서울 아파트 매매가격이 하락세로 전환됐다.\n서울 아파트 매매가격은 전주 대비 0.05% 떨어졌으며, 전셋값은 0.10% 상승했다.\n정부는 2030년까지 수도권에 13만 가구 착공 지원과 23만 가구 추가 공급을 계획하고 있다.",
+      "verification": "Groq 기사 본문 요약 · 사실 미검증",
+      "article_count": 1,
+      "publisher_count": 1,
+      "last_published_at": "2026-12-19T09:00:00+09:00",
+      "sources": [
+        {
+          "title": "[2026결산/부동산] 집값은 꺾이고 전셋값은 뛰고…엇갈린 주택시장, 깊어진 양극화",
+          "publisher": "디지털데일리",
+          "published_at": "2026-12-19T09:00:00+09:00",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBHRkFKUkh1NFhvankxT0k5Q3NBVk82ZG1kQTUyVVkxMnE2SnNlMlRyUjYtUHZKSmQyM0JXQTJNQ1c0ZEoxbmVSSkExd1ozREVQZ1FVRWlLWDVwQ2xPanRNb193?oc=5"
+        }
+      ],
+      "summary_method": "groq_article",
+      "summary_model": "openai/gpt-oss-120b",
+      "summary_source_url": "https://m.ddaily.co.kr/page/view/2026121411161054806",
+      "summary_version": 3
+    },
+    {
       "id": "b1712abc05fcb0",
       "category": "송도 종합",
       "title": "인천 송도에 앰코테크놀로지코리아 반도체 테스트동 준공",
       "summary": "인천 송도국제도시 첨단산업클러스터에 위치한 앰코테크놀로지코리아 송도공장에 반도체 테스트동이 준공됐다.\n테스트동은 외국인직접투자 2661억 원이 투입돼 지상 4층, 연면적 46200㎡ 규모로 건립됐다.\n해당 시설 준공은 18일에 이루어졌으며, 고성능 칩의 테스트를 담당한다.",
-      "verification": "Gemini 기사 본문 요약 · 사실 미검증",
-      "article_count": 14,
-      "publisher_count": 14,
-      "last_published_at": "2026-12-19T03:49:51+09:00",
+      "verification": "기사 본문 기반 AI 요약 · 최종 확인은 원문",
+      "article_count": 16,
+      "publisher_count": 16,
+      "last_published_at": "2026-12-19T08:01:23+09:00",
       "sources": [
         {
           "title": "인천 송도에 앰코테크놀로지코리아 반도체 테스트동 준공",
           "publisher": "웹이코노미",
-          "published_at": "2026-12-19T03:49:51+09:00",
+          "published_at": "2026-12-19T08:01:23+09:00",
           "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE04NzdKOUltWnJrLXRlY3VTTGdQSUlGN25pVHRxWGtNVjNnaUF1RGNpcU9jb2Z0dGZfWWRCOW5EUm9hN1Z5UkNySDRCSGJ3N0FsT05WYmswUzdxbUUyRGQ1VlpLRGdaRlVSOUJ6U0Q3bkw1Zw?oc=5"
         },
         {
           "title": "인천경제청, 송도에 앰코테크놀로지 테스트동 준공… 2,661억 투입",
           "publisher": "한국정경신문",
-          "published_at": "2026-12-19T02:10:17+09:00",
+          "published_at": "2026-12-18T22:51:36+09:00",
           "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBuMVg3cUFuNmdtSGdXemE5TVdieDZLdjdmYVBuS2o1MFRndEJSVkNzX1ZMU2JUUGw2akZ5TE52ZGZqMTFlUnY5Q1phVzZSZEg5Ymc?oc=5"
         },
         {
@@ -72,10 +120,10 @@
           "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA3akpqQ0gtX0FDQmhSN3Z3UXR4NGFaVnREUkJxdFhIOVZHVjdIdERGcGx4aUczaXdGUW9TRVpZXzhuRjItQVJEXzFnQllmQktUd0pfS21IX2VWQ3dQdTB1eDdaUTBqY2c?oc=5"
         },
         {
-          "title": "앰코테크놀로지코리아, 송도에 반도체 테스트동 준공…2027년 양산 목표",
-          "publisher": "인천신문",
-          "published_at": "2026-12-18T11:11:06+09:00",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5VMzFUT01MSDZsNWQ4czZPSURCb2RhSGdzUk1HOGxQTGFhd2xvWklWRmRfaERJRndfT0kxbkJxMGloVEQxbWxDRUJod1RUYXNnSlRfSnFSdy1tcEUtUXg2dUZyS2twMzhGZE14SlZFNVZabjUyQjFvZ9IBeEFVX3lxTE5VMzFUT01MSDZsNWQ4czZPSURCb2RhSGdzUk1HOGxQTGFhd2xvWklWRmRfaERJRndfT0kxbkJxMGloVEQxbWxDRUJod1RUYXNnSlRfSnFSdy1tcEUtUXg2dUZyS2twMzhGZE14SlZFNVZabjUyQjFvZw?oc=5"
+          "title": "앰코테크놀로지코리아, 송도에 반도체 '테스트동' 준공",
+          "publisher": "미디어인천신문",
+          "published_at": "2026-12-18T12:44:58+09:00",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBpYUJtaHVwbFpYUkt2TF9YNFhUYXhvWUozZVI2UlBSQlJ5UlZ3WEVTcVg2ZUlYbUswQ3hJYWFhVGtmamhVYmM5ODRLV2ZvSFlyV2M2cWdWTGlzaG9vVjB6YzcyYzQ4enNfc0Jr?oc=5"
         }
       ],
       "summary_method": "gemini_article",
@@ -84,25 +132,31 @@
       "summary_version": 3
     },
     {
-      "id": "92430cbb30eaa4",
-      "category": "세금·대출",
-      "title": "규제가 바꾼 수도권 아파트 거래 지형도…동탄·구리 '반토막'-병점·남양주 '급증'",
-      "summary": "규제 지정으로 수도권 일부 아파트 거래가 급감했다.\n동탄구는 1460건(60%↓), 구리는 520건(63%↓) 등 크게 감소했다.\n규제 지역 외 인접 지역은 거래가 늘며 수요가 이동 중이다.",
-      "verification": "Groq 기사 본문 요약 · 사실 미검증",
-      "article_count": 1,
-      "publisher_count": 1,
-      "last_published_at": "2026-12-19T00:00:34+09:00",
+      "id": "e7a7e4ac095eca",
+      "category": "개발·교통",
+      "title": "앰코코리아, 송도공장 테스트동 준공... 'AI 반도체 후공정 허브’ 도약",
+      "summary": "인천시가 세계 2위 반도체 기업 앰코코리아의 송도공장 테스트동 준공식을 개최했다.\n신설 테스트동은 외국인직접투자 2661억 원을 투입해 지상 4층과 연면적 4만 6200㎡ 규모로 건립됐다.\n이번 준공식은 지난 18일 진행되었으며 주요 고객사와 관계자 200여 명이 참석했다.",
+      "verification": "Gemini 기사 본문 요약 · 사실 미검증",
+      "article_count": 2,
+      "publisher_count": 2,
+      "last_published_at": "2026-12-19T07:48:58+09:00",
       "sources": [
         {
-          "title": "규제가 바꾼 수도권 아파트 거래 지형도…동탄·구리 '반토막'-병점·남양주 '급증'",
-          "publisher": "더구루",
-          "published_at": "2026-12-19T00:00:34+09:00",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBZMkItZFo3SWZwSEpTMUdaREdtSHNEcVhvdTRtYnhpcGlIZjh4OWZRbXVSZUlhV0VGdG4tcFpnV0xFbmZUVmdobmRsREJ4cEd4VVQyYUVCVGpvNmFjVDdoeWpRUQ?oc=5"
+          "title": "앰코코리아, 송도공장 테스트동 준공... 'AI 반도체 후공정 허브’ 도약",
+          "publisher": "투어코리아",
+          "published_at": "2026-12-19T07:48:58+09:00",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1CQ1pYdkFTbjFMLVZNTno2c3BoYTZnSnpMYUVITGp5ZDNhNFcycmlKZWNKSnZwa21JbnB6NW1BYy14V0JNeXUxT1ZpSnB2cFJlOWpMSFdoQ1VYSjJBMTVjcThfWDRzT0FSVFJmZzNR?oc=5"
+        },
+        {
+          "title": "AI 반도체 후공정 거점 굳힌다…앰코코리아, 인천 송도에 테스트동 준공",
+          "publisher": "미디어이슈",
+          "published_at": "2026-12-18T23:28:00+09:00",
+          "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE0tUlBWUi1aZlVWcUtNZVFJajRtUzg4b1NKSjJZbFBQR0wxVENnYW1XdFR6N3Znd0huRVlKODNWWXR1dllEbXdoRw?oc=5"
         }
       ],
-      "summary_method": "groq_article",
-      "summary_model": "openai/gpt-oss-120b",
-      "summary_source_url": "https://www.theguru.co.kr/news/article.html?no=111143",
+      "summary_method": "gemini_article",
+      "summary_model": "gemini-3.5-flash-lite",
+      "summary_source_url": "https://www.tournews21.com/news/articleView.html?idxno=150801",
       "summary_version": 3
     },
     {
@@ -110,7 +164,7 @@
       "category": "송도 종합",
       "title": "15년째 제자리 송도 국제학교 유치…노광주 연수구의원 “이제는 실행력 보여야”",
       "summary": "인천시 연수구의회 노광주 의원은 송도국제도시 국제학교 추가 유치사업의 조속한 추진을 촉구했다.\n인천경제자유구역청은 2026년 4월 영국 럭비스쿨을 포함한 11개 학교로부터 사업계획서 등을 접수했다.\n이번 건의안에는 구체적인 일정 제시와 공정한 학교 선정 절차 마련 등의 주요 내용이 담겼다.",
-      "verification": "Gemini 기사 본문 요약 · 사실 미검증",
+      "verification": "기사 본문 기반 AI 요약 · 최종 확인은 원문",
       "article_count": 2,
       "publisher_count": 2,
       "last_published_at": "2026-12-18T23:38:00+09:00",
@@ -134,32 +188,83 @@
       "summary_version": 3
     },
     {
-      "id": "e787ab60b469b4",
-      "category": "개발·교통",
-      "title": "AI 반도체 후공정 거점 굳힌다…앰코코리아, 인천 송도에 테스트동 준공",
-      "summary": "",
-      "verification": "기사 본문 요약 대기",
-      "article_count": 1,
-      "publisher_count": 1,
-      "last_published_at": "2026-12-18T23:28:00+09:00",
+      "id": "f67444f8693bab",
+      "category": "송도 종합",
+      "title": "글로벌 2위 앰코코리아, 송도 테스트동 준공…광주 연계 AI 반도체 후공정 구축",
+      "summary": "앰코테크놀로지코리아가 인천 송도에 인공지능 반도체 검증을 위한 테스트동을 완공했다.\n이번 테스트동은 총 9700억 원이 투입되었으며 지상 4층과 연면적 4만 6200㎡ 규모이다.\n2027년 본격 양산을 목표로 하며 광주사업장과 연계해 국내 완결형 후공정 체계를 구축한다.",
+      "verification": "Gemini 기사 본문 요약 · 사실 미검증",
+      "article_count": 9,
+      "publisher_count": 9,
+      "last_published_at": "2026-12-18T23:00:00+09:00",
       "sources": [
         {
-          "title": "AI 반도체 후공정 거점 굳힌다…앰코코리아, 인천 송도에 테스트동 준공",
-          "publisher": "미디어이슈",
-          "published_at": "2026-12-18T23:28:00+09:00",
-          "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE0tUlBWUi1aZlVWcUtNZVFJajRtUzg4b1NKSjJZbFBQR0wxVENnYW1XdFR6N3Znd0huRVlKODNWWXR1dllEbXdoRw?oc=5"
+          "title": "글로벌 2위 앰코코리아, 송도 테스트동 준공…광주 연계 AI 반도체 후공정 구축",
+          "publisher": "뉴시안",
+          "published_at": "2026-12-18T23:00:00+09:00",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB3NU44MnBiREdsai1JZEU5MVRoMDRrNzBYUVFPUDZPQnhIMDV2NmdGZlJ2TnljY0FXclZoMUYyS3BhV1Q5dDAyeEZuU3lab24wb3dDOHQycW1GTlBIYzJ2Nkl6WkhzaXJsQnV1Wg?oc=5"
+        },
+        {
+          "title": "세계 2위 반도체 후공정 ‘앰코코리아’ 인천 송도 사업장 테스트동 준공",
+          "publisher": "현대일보",
+          "published_at": "2026-12-18T16:36:00+09:00",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE14M3ZvYjBWS1ZDUDBNUGE0QldsLWpzX01WTFZvbTRGZjhIV01Tb2FVWVo5bVN6NXVpd2c1R0F0X3pvcjMyaDJRLTg5TFNWSUZTR2VyaEZ2cE1MM3F1WGpSa093SFVpZGtFOGdOQTVn?oc=5"
+        },
+        {
+          "title": "앰코코리아, 송도 반도체 테스트동 준공…AI 칩 후공정 허브 도약",
+          "publisher": "중도일보",
+          "published_at": "2026-12-18T16:23:56+09:00",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE05UnZKUEVTcXVRVHR3X0F3RmlhcXRvVW1YRWFyZVQ4SDVTZDJPM3paM1FoWHFsOXBQTksyUFdCX1oydjMxQVhEeWNoNXdZcXl0b01adk5tMXp1Q3hXN2RDckxRMkw?oc=5"
+        },
+        {
+          "title": "세계 2위 반도체 후공정 기업 앰코, 인천 송도에 테스트동 준공",
+          "publisher": "한국NGO신문",
+          "published_at": "2026-12-18T10:50:41+09:00",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5WdHEzaDZxcndfUmVab1duWERYVHAxTDFjRExXRlM0VFp1M25pT3RsaF82V2hYcHNxYmhLNGtfUXJUeWFNSm1NMVc4dlB1cVBlTXJtZkhjUl92ZVg1eFdJUTlFZno3eWl3?oc=5"
+        },
+        {
+          "title": "인천 송도, 글로벌 반도체 후공정 핵심 거점으로 도약… 앰코 테스트동 준공",
+          "publisher": "뉴스프리존",
+          "published_at": "2026-12-18T10:48:33+09:00",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5Vd1U5MnhkY0ZXTEVsRlNSXzF6VWFzRVpPcWRjSzFKX2pUY2tyOTdyTW5UWW1jc0YtTHpnd0o4bldDaU85RmEzWm5Zd01vbDV1RHJUck01NEpOUnhCVndSN1VZeENRaHBSZGtHcFJ2N0lxS3fSAXdBVV95cUxPV0FLVzN5WWJCa3E3V0JhZnVqalloUmxJX3JQVjk2MDBOQ0FwWmF5MUhQWnZzcnJvYXFKTXh1NV96WFdnN05DNWRwT3VHTzBNbnFNWm1rb2RTSGVEMjM1WkdLSjJoZFRBa3dVVkg5OFRCYUptcXF3QQ?oc=5"
+        },
+        {
+          "title": "엠코코리아 반도체 후공정 테스트동 인천 송도에 준공",
+          "publisher": "KBS 뉴스",
+          "published_at": "2026-12-18T09:41:00+09:00",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9RUlc4aFlmdVpqWW1Bci1qZVZWdG4tZEx3OXVmVl9GVHZHcXhVdDNLZ042VHZZOHdIODFfYnVhVlNHeHc2ZDVvSngtTDk4REJtcGlVSkROdTdYU00?oc=5"
+        },
+        {
+          "title": "반도체 후공정 앰코코리아 송도 테스트동 준공",
+          "publisher": "연합뉴스",
+          "published_at": "2026-12-18T09:34:26+09:00",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5weFhIZmJXVmExc1FxY1AtSExob3hLZFpMUGZJX001cFBoeVhra3l3N3MwMUxFRlMzbW9fU0lwVGZZREQ0d3F2VmpBZ1E4NnE0X1BfdTdfX0tCUnPSAWBBVV95cUxOT1B0Q0tMNVB6anhOa1p4Mjg5cmFYVjZBT0ZUUlB3ZWpjbFFIM0poNUpDaWdmZ1FkUE1EUlZsNW5HaDkwRFNhaHR5QTV4djdFdTlDSWhPR1RENzdLN01HQ0Y?oc=5"
+        },
+        {
+          "title": "반도체 후공정 앰코코리아 송도 테스트동 준공",
+          "publisher": "연합뉴스 한민족센터",
+          "published_at": "2026-12-18T09:34:26+09:00",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE81QjlJLU56M3lLWHVGRkN5NWZUWFk1YWZRalZtX09rZlNhdW5sSlp3Z3Y1LU0ta0dpU3FySFZOT3pXZVRFcmM3Ym1pU29iMTdVdi15aEJ0OGRZNTcwb2taNV9DQzJmQmdnQi1kbWFuQjZSLVBY?oc=5"
+        },
+        {
+          "title": "AI 반도체 후공정 키운다…광주·송도 생산거점 연계",
+          "publisher": "에너지신문",
+          "published_at": "2026-12-18T09:23:12+09:00",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBpN2ZNTUpUS0hCYXB5SElrVW54MWNoRGtreVIzdEpOaUF1SUJoMlZSVV9IVGZQdFhqMi05dWpxN3NsLXdraXFFRGF6VW9sLTZIYU9QVExNZnRScmphVURhTTNNX1p5bHM0bnFoMDZEZGtQZw?oc=5"
         }
       ],
-      "summary_method": "headline_only"
+      "summary_method": "gemini_article",
+      "summary_model": "gemini-3.5-flash-lite",
+      "summary_source_url": "https://www.newsian.co.kr/news/articleView.html?idxno=103514",
+      "summary_version": 3
     },
     {
       "id": "4de8dbd55fff11",
       "category": "정책·규제",
       "title": "서울 전역·경기 12곳 토지거래허가구역 지정 6개월 연장",
       "summary": "국토교통부는 서울 전역과 경기 12개 지역의 토지거래허가구역 지정을 6개월 연장했다.\n이번에 연장 및 재지정되는 토지거래허가구역의 지정 기간은 2027년 1월 1일부터 6월 30일까지다.\n국토교통부는 주거정책심의위원회 등을 거쳐 수도권 규제지역 유지 및 토지거래허가구역 안을 17일 의결했다.",
-      "verification": "Gemini 기사 본문 요약 · 사실 미검증",
-      "article_count": 1,
-      "publisher_count": 1,
+      "verification": "기사 본문 기반 AI 요약 · 최종 확인은 원문",
+      "article_count": 2,
+      "publisher_count": 2,
       "last_published_at": "2026-12-18T22:59:43+09:00",
       "sources": [
         {
@@ -167,6 +272,12 @@
           "publisher": "대한민국 정책브리핑",
           "published_at": "2026-12-18T22:59:43+09:00",
           "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE04LWhKUHpucnZ1U3FVMUFod1BtODhSemNzV1lubzE0Z0JCREFId1VRV3d2T05xa2NRNnpaSWV5NlNUbnBzQWR5UjRQUmJqRXdmTGpIU3ptZ0xIQ1pSOGNkTFVGaEU5bk04LTVyTw?oc=5"
+        },
+        {
+          "title": "수도권 규제지역 유지, 토지거래허가구역 6개월 연장…12월 17일 의결",
+          "publisher": "피디언뉴스",
+          "published_at": "2026-12-18T16:14:17+09:00",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA2Y0dwaG1LYWJWekZZSktLWDN4a0sxQk9wRG5ZODhXS1U1RVhIQ01uNGFVSHhNQl9GdWUwTXRnMmVycEY1NXNKTmFObWdRWm5ZeE5qTm51Zy1ueXIw?oc=5"
         }
       ],
       "summary_method": "gemini_article",
@@ -180,8 +291,8 @@
       "title": "앰코테크놀로지코리아, 송도 반도체 테스트동 준공…AI 반도체 후공정 경쟁력 강화",
       "summary": "앰코테크놀로지코리아가 외국인직접투자 2,661억 원을 투입해 송도공장 테스트동을 준공했다.\n테스트동은 지상 4층과 연면적 4만6,200㎡ 규모로 클린룸 4개와 첨단 공정 설비를 갖췄다.\n인천광역시는 18일 송도국제도시 첨단산업클러스터에서 준공식이 열렸다고 밝혔다.",
       "verification": "기사 본문 기반 AI 요약 · 최종 확인은 원문",
-      "article_count": 3,
-      "publisher_count": 3,
+      "article_count": 2,
+      "publisher_count": 2,
       "last_published_at": "2026-12-18T20:51:32+09:00",
       "sources": [
         {
@@ -189,12 +300,6 @@
           "publisher": "서프라이즈뉴스",
           "published_at": "2026-12-18T20:51:32+09:00",
           "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9aSnEwb1hlWUdCYlRWM1Yxa2hrNnFPWFJadnMxdW1aWlJzU3dfMTZNT2JZMDFNTk5XNlQxR1R3cm9NWXlyMFU4OGdoNEF3VzRaRm5udjBpanZmblhLVzA4ak95cTNyMFpmWGRiaXdB?oc=5"
-        },
-        {
-          "title": "앰코 송도 테스트동 준공…2,661억 원 투자로 반도체 후공정 역량 강화",
-          "publisher": "자치의정브리핑",
-          "published_at": "2026-12-18T11:40:12+09:00",
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBnUDV5WVB3dHdYVlhES3czejlSMEdTUUZIc2F4WDNtUFFvOHF6MTFGUmtrZ2ZZWGo3WXZPOC01TEs5WUQ1cmxjR0FiM2IzWkZfQ0FVQ0RwNTRyUUhmX1Rj?oc=5"
         },
         {
           "title": "앰코테크놀로지코리아, 송도 반도체 테스트동 준공",
@@ -275,8 +380,8 @@
       "id": "36341658e00bf6",
       "category": "정책·규제",
       "title": "한국의 다층 주택 시장 개발 경험.",
-      "summary": "",
-      "verification": "기사 본문 요약 대기",
+      "summary": "한국은 공공주택과 상업주택의 역할을 명확히 구분하여 다양한 주택 수요를 충족하고 있다.\n한국 정부는 주택 안전망 강화를 위해 20년 장기 민간 임대 및 보편적 공공 임대 모델을 발표했다.\n베트남의 개정 주택법은 2027년 7월 1일부터 시행될 예정이다.",
+      "verification": "Gemini 기사 본문 요약 · 사실 미검증",
       "article_count": 1,
       "publisher_count": 1,
       "last_published_at": "2026-12-18T17:18:36+09:00",
@@ -288,16 +393,19 @@
           "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUE1LbXhwMmxMNHJVVDZVakNiS0hfZUhJcWtRYmVNZTFXdjR6UkxzWG5yRlAzU0R4WC13RlRrZ09hdFJIejc3eW5nQ1lCbnlOTXJTXzdOanpWa2tFZFhFbVI5ZHYzMEkxSDBydVh0Zy1MNEVlUkZ4ZFE3akJ6aUtETklDcnFTUDI3SWM2YlNrQkswQQ?oc=5"
         }
       ],
-      "summary_method": "headline_only"
+      "summary_method": "gemini_article",
+      "summary_model": "gemini-3.5-flash-lite",
+      "summary_source_url": "https://www.vietnam.vn/ko/kinh-nghiem-han-quoc-trong-phat-trien-thi-truong-nha-o-da-tang",
+      "summary_version": 3
     },
     {
-      "id": "5945ddb096a4f2",
-      "category": "송도 종합",
+      "id": "8c12b3e2a8e1a2",
+      "category": "개발·교통",
       "title": "인천 송도 앰코 반도체 테스트동 준공…2661억원 외국인 투자 결실",
-      "summary": "앰코테크놀로지코리아가 인천 송도국제도시에 첨단 반도체 테스트동을 준공했다.\n이번 시설은 2661억원 규모의 투자를 통해 조성되었으며 4개 생산라인을 갖췄다.\n테스트동 준공식은 18일 송도사업장에서 개최되었고 내년 본격 양산에 들어간다.",
-      "verification": "기사 본문 기반 AI 요약 · 최종 확인은 원문",
-      "article_count": 3,
-      "publisher_count": 3,
+      "summary": "앰코테크놀로지코리아가 인천 송도국제도시에 첨단 반도체 테스트동을 준공했다.\n이번 시설은 2661억원 규모의 외국인직접투자로 조성되어 4개 생산라인을 갖췄다.\n내년 본격적인 양산에 들어가면 약 1000명의 신규 고용이 창출될 것으로 예상된다.",
+      "verification": "Gemini 기사 본문 요약 · 사실 미검증",
+      "article_count": 2,
+      "publisher_count": 2,
       "last_published_at": "2026-12-18T16:40:40+09:00",
       "sources": [
         {
@@ -307,16 +415,10 @@
           "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5KVTlsWXJxR0lQSnVGcUs1NEtqdnAyRjBmeEtqZm56NGRjZFkwalBsUll4dHNsNnMxZzZJVm5DcXFmeWNZR2dxZzAyVzVmWk82NV9paDA4REVDNXpwRl9rUktscC1ZRllQN2c?oc=5"
         },
         {
-          "title": "*AI 반도체 승부처 ‘후공정’…앰코, 송도에 2661억원 투자해 테스트동 준공",
-          "publisher": "경기신문",
-          "published_at": "2026-12-18T15:14:44+09:00",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBGUGI3ZU5Od05KellIWWwyVXBNbFItTFFzWnFMZG94X1hUUzBWNVh5MGstVUluT1Z3eno4a1NXZ1p5a2NDYTRWSFNRaGlEOGF1UGxiLXF2MGdEcU1rUEYxRU5B?oc=5"
-        },
-        {
-          "title": "인천 송도 앰코테크놀로지 반도체 테스트동 준공…외국인직접투자 2661억 원",
-          "publisher": "여성종합뉴스",
-          "published_at": "2026-12-18T10:15:28+09:00",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBxX1JycEIxTzB6TDFSWExrXzl2aUZYRjJhak05MlcyY01YNnh2anhTemw5SkFoek1NeFA5SWFBd0EwSDFMUDVHYzItdjNjTEhVUExrQ2FOcXNpQQ?oc=5"
+          "title": "앰코 송도 테스트동 준공…2,661억 원 투자로 반도체 후공정 역량 강화",
+          "publisher": "자치의정브리핑",
+          "published_at": "2026-12-18T11:40:12+09:00",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBnUDV5WVB3dHdYVlhES3czejlSMEdTUUZIc2F4WDNtUFFvOHF6MTFGUmtrZ2ZZWGo3WXZPOC01TEs5WUQ1cmxjR0FiM2IzWkZfQ0FVQ0RwNTRyUUhmX1Rj?oc=5"
         }
       ],
       "summary_method": "gemini_article",
@@ -325,63 +427,11 @@
       "summary_version": 3
     },
     {
-      "id": "cf36703ffab889",
-      "category": "송도 종합",
-      "title": "세계 2위 반도체 후공정 ‘앰코코리아’ 인천 송도 사업장 테스트동 준공",
-      "summary": "세계 2위 반도체 후공정 기업 앰코테크놀로지코리아가 인천 송도에 대규모 반도체 테스트 시설을 준공했다.\n이번 시설은 외국인직접투자 2661억원을 투입해 지상 4층과 연면적 4만6200㎡ 규모로 조성됐다.\n인천시는 지난 18일 송도국제도시 첨단산업클러스터에서 앰코 송도공장 테스트동 준공식이 열렸다고 밝혔다.",
-      "verification": "Gemini 기사 본문 요약 · 사실 미검증",
-      "article_count": 6,
-      "publisher_count": 6,
-      "last_published_at": "2026-12-18T16:36:00+09:00",
-      "sources": [
-        {
-          "title": "세계 2위 반도체 후공정 ‘앰코코리아’ 인천 송도 사업장 테스트동 준공",
-          "publisher": "현대일보",
-          "published_at": "2026-12-18T16:36:00+09:00",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE14M3ZvYjBWS1ZDUDBNUGE0QldsLWpzX01WTFZvbTRGZjhIV01Tb2FVWVo5bVN6NXVpd2c1R0F0X3pvcjMyaDJRLTg5TFNWSUZTR2VyaEZ2cE1MM3F1WGpSa093SFVpZGtFOGdOQTVn?oc=5"
-        },
-        {
-          "title": "앰코코리아, 송도 반도체 테스트동 준공…AI 칩 후공정 허브 도약",
-          "publisher": "중도일보",
-          "published_at": "2026-12-18T16:23:56+09:00",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE05UnZKUEVTcXVRVHR3X0F3RmlhcXRvVW1YRWFyZVQ4SDVTZDJPM3paM1FoWHFsOXBQTksyUFdCX1oydjMxQVhEeWNoNXdZcXl0b01adk5tMXp1Q3hXN2RDckxRMkw?oc=5"
-        },
-        {
-          "title": "세계 2위 반도체 후공정 기업 앰코, 인천 송도에 테스트동 준공",
-          "publisher": "한국NGO신문",
-          "published_at": "2026-12-18T10:50:41+09:00",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5WdHEzaDZxcndfUmVab1duWERYVHAxTDFjRExXRlM0VFp1M25pT3RsaF82V2hYcHNxYmhLNGtfUXJUeWFNSm1NMVc4dlB1cVBlTXJtZkhjUl92ZVg1eFdJUTlFZno3eWl3?oc=5"
-        },
-        {
-          "title": "인천 송도, 글로벌 반도체 후공정 핵심 거점으로 도약… 앰코 테스트동 준공",
-          "publisher": "뉴스프리존",
-          "published_at": "2026-12-18T10:48:33+09:00",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5Vd1U5MnhkY0ZXTEVsRlNSXzF6VWFzRVpPcWRjSzFKX2pUY2tyOTdyTW5UWW1jc0YtTHpnd0o4bldDaU85RmEzWm5Zd01vbDV1RHJUck01NEpOUnhCVndSN1VZeENRaHBSZGtHcFJ2N0lxS3fSAXdBVV95cUxPV0FLVzN5WWJCa3E3V0JhZnVqalloUmxJX3JQVjk2MDBOQ0FwWmF5MUhQWnZzcnJvYXFKTXh1NV96WFdnN05DNWRwT3VHTzBNbnFNWm1rb2RTSGVEMjM1WkdLSjJoZFRBa3dVVkg5OFRCYUptcXF3QQ?oc=5"
-        },
-        {
-          "title": "엠코코리아 반도체 후공정 테스트동 인천 송도에 준공",
-          "publisher": "KBS 뉴스",
-          "published_at": "2026-12-18T09:41:00+09:00",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9RUlc4aFlmdVpqWW1Bci1qZVZWdG4tZEx3OXVmVl9GVHZHcXhVdDNLZ042VHZZOHdIODFfYnVhVlNHeHc2ZDVvSngtTDk4REJtcGlVSkROdTdYU00?oc=5"
-        },
-        {
-          "title": "반도체 후공정 앰코코리아 송도 테스트동 준공",
-          "publisher": "연합뉴스",
-          "published_at": "2026-12-18T09:34:26+09:00",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5weFhIZmJXVmExc1FxY1AtSExob3hLZFpMUGZJX001cFBoeVhra3l3N3MwMUxFRlMzbW9fU0lwVGZZREQ0d3F2VmpBZ1E4NnE0X1BfdTdfX0tCUnPSAWBBVV95cUxOT1B0Q0tMNVB6anhOa1p4Mjg5cmFYVjZBT0ZUUlB3ZWpjbFFIM0poNUpDaWdmZ1FkUE1EUlZsNW5HaDkwRFNhaHR5QTV4djdFdTlDSWhPR1RENzdLN01HQ0Y?oc=5"
-        }
-      ],
-      "summary_method": "gemini_article",
-      "summary_model": "gemini-3.5-flash-lite",
-      "summary_source_url": "https://www.ngonews.kr/news/articleView.html?idxno=246475",
-      "summary_version": 3
-    },
-    {
       "id": "ce75a64bc5a17c",
       "category": "송도 종합",
       "title": "세계 2위 앰코, 송도에 2억달러 투자…반도체 후공정 거점 확충",
       "summary": "세계 2위 반도체 후공정 기업 앰코테크놀로지가 인천 송도에 첨단 반도체 검사시설을 건립했다.\n이번에 준공된 테스트동은 지상 4층 규모로 클린룸 4개와 첨단 검사 설비를 갖췄다.\n앰코테크놀로지코리아는 18일 송도사업장에서 반도체 테스트동 준공식을 개최했다.",
-      "verification": "Gemini 기사 본문 요약 · 사실 미검증",
+      "verification": "기사 본문 기반 AI 요약 · 최종 확인은 원문",
       "article_count": 1,
       "publisher_count": 1,
       "last_published_at": "2026-12-18T16:11:00+09:00",
@@ -460,7 +510,7 @@
       "category": "송도 종합",
       "title": "앰코테크놀러지, 송도에 반도체 후공정 테스트동 준공…1000명 고용 창출",
       "summary": "앰코테크놀로지가 인천 송도에 테스트동을 준공했다.\n시설은 4층·연면적 4만6200㎡ 규모로 2661억 원 투자됐다.\n2027년 양산 시 약 1000명 고용이 예상된다.",
-      "verification": "Groq 기사 본문 요약 · 사실 미검증",
+      "verification": "기사 본문 기반 AI 요약 · 최종 확인은 원문",
       "article_count": 1,
       "publisher_count": 1,
       "last_published_at": "2026-12-18T15:56:00+09:00",
@@ -503,8 +553,8 @@
       "id": "7642f21f2833d2",
       "category": "개발·교통",
       "title": "국민의힘 인천시당 \"GTX-B 청학역 국비 투입\" 주장 두고 '무리수'",
-      "summary": "",
-      "verification": "기사 본문 요약 대기",
+      "summary": "국민의힘 인천시당이 GTX-B 청학역 건설에 국비를 투입해야 한다고 주장했다.\n인천시는 청학역 건설을 위해 총사업비 약 2694억원을 전액 시비로 부담하는 계획을 마련했다.\n사업 기간은 2027년부터 2033년까지로 예정되어 있다.",
+      "verification": "Gemini 기사 본문 요약 · 사실 미검증",
       "article_count": 1,
       "publisher_count": 1,
       "last_published_at": "2026-12-18T15:44:28+09:00",
@@ -514,6 +564,28 @@
           "publisher": "인천투데이",
           "published_at": "2026-12-18T15:44:28+09:00",
           "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE85WjVOanBaeTNxMzkwRTd5VDRQUEgwMnRXZTZLZ0dHZFZRSDFSUWxRLVpjckN3YkpnazBWOWswNW8wRm5uNlBhMkgxMmp0RWJuai02Yml3QWdhVmdHb294RGJkU2ZkYWpvMGFfeS1ZMjg?oc=5"
+        }
+      ],
+      "summary_method": "gemini_article",
+      "summary_model": "gemini-3.5-flash-lite",
+      "summary_source_url": "https://www.incheontoday.com/news/articleView.html?idxno=328029",
+      "summary_version": 3
+    },
+    {
+      "id": "f0858d7374926d",
+      "category": "송도 종합",
+      "title": "*AI 반도체 승부처 ‘후공정’…앰코, 송도에 2661억원 투자해 테스트동 준공",
+      "summary": "",
+      "verification": "기사 본문 요약 대기",
+      "article_count": 1,
+      "publisher_count": 1,
+      "last_published_at": "2026-12-18T15:14:44+09:00",
+      "sources": [
+        {
+          "title": "*AI 반도체 승부처 ‘후공정’…앰코, 송도에 2661억원 투자해 테스트동 준공",
+          "publisher": "경기신문",
+          "published_at": "2026-12-18T15:14:44+09:00",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBGUGI3ZU5Od05KellIWWwyVXBNbFItTFFzWnFMZG94X1hUUzBWNVh5MGstVUluT1Z3eno4a1NXZ1p5a2NDYTRWSFNRaGlEOGF1UGxiLXF2MGdEcU1rUEYxRU5B?oc=5"
         }
       ],
       "summary_method": "headline_only"
@@ -658,7 +730,7 @@
       "category": "송도 종합",
       "title": "송도건강생활지원센터, 2027년 건강생활실천사업 1기 참여자 모집",
       "summary": "송도건강생활지원센터가 2027년 건강생활실천사업 1기 프로그램 참여자를 1월 4일부터 이틀간 모집한다.\n시니어 대상 3개 과정과 성인 대상 5개 과정을 포함해 총 8개 과정이 주 1~2회 무료로 운영된다.\n참여 신청은 1월 4일 오전 9시부터 5일 오후 6시까지 온라인과 방문으로 진행된다.",
-      "verification": "Gemini 기사 본문 요약 · 사실 미검증",
+      "verification": "기사 본문 기반 AI 요약 · 최종 확인은 원문",
       "article_count": 3,
       "publisher_count": 3,
       "last_published_at": "2026-12-18T12:39:54+09:00",
@@ -685,28 +757,6 @@
       "summary_method": "gemini_article",
       "summary_model": "gemini-3.5-flash-lite",
       "summary_source_url": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2422204",
-      "summary_version": 3
-    },
-    {
-      "id": "8dd584e2958685",
-      "category": "세금·대출",
-      "title": "버티자니 보유세, 늦게 팔자니 양도세…압구정 집주인의 딜레마",
-      "summary": "압구정 현대아파트 급매가 38억 등 가격이 크게 하락했다.\n소득세법 개정안으로 2028년부터 보유공제율이 연 2%로 낮아진다.\n2027년 50억 매각 시 양도세는 약 2억1900만원이며 2029년 60억 매각 시 약 12억9200만원이다.",
-      "verification": "기사 본문 기반 AI 요약 · 최종 확인은 원문",
-      "article_count": 1,
-      "publisher_count": 1,
-      "last_published_at": "2026-12-18T12:21:00+09:00",
-      "sources": [
-        {
-          "title": "버티자니 보유세, 늦게 팔자니 양도세…압구정 집주인의 딜레마",
-          "publisher": "에너지경제신문",
-          "published_at": "2026-12-18T12:21:00+09:00",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1QVkpaTldqTVByOU95X2dMOTdYNVR2cUtNUzZMM3BwUWQ2MndSbk45VEx6NUVuRXpjRllMbWYya016OWhxZ3k4ek9JNml4M3h5NEc2QlRVZERSN1k?oc=5"
-        }
-      ],
-      "summary_method": "groq_article",
-      "summary_model": "openai/gpt-oss-120b",
-      "summary_source_url": "https://www.ekn.kr/web/view.php?key=20261218024185263",
       "summary_version": 3
     },
     {
@@ -751,33 +801,11 @@
       "summary_method": "headline_only"
     },
     {
-      "id": "a5f738c617ba86",
-      "category": "송도 종합",
-      "title": "AI 반도체 후공정 키운다…광주·송도 생산거점 연계",
-      "summary": "앰코테크놀로지코리아는 18일 인천 송도사업장에서 첨단 반도체 테스트동 준공식을 개최했다.\n이번 테스트동은 약 2억달러의 외국인직접투자를 통해 지상 4층, 연면적 4만 6200㎡ 규모로 건설됐다.\n내년 본격적인 양산에 들어가면 약 1000명의 신규 고용이 이뤄질 것으로 예상된다.",
-      "verification": "기사 본문 기반 AI 요약 · 최종 확인은 원문",
-      "article_count": 1,
-      "publisher_count": 1,
-      "last_published_at": "2026-12-18T09:23:12+09:00",
-      "sources": [
-        {
-          "title": "AI 반도체 후공정 키운다…광주·송도 생산거점 연계",
-          "publisher": "에너지신문",
-          "published_at": "2026-12-18T09:23:12+09:00",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9nMzliMXJuM2dVZXNMU3hMdVlxZ1ZGQ3U3QUxJOXlqX3E1bk1ra3FTejA3bmJ0cjJ1NXh3MHhOSEoxQnRBMkxVWUxpYlhxOGtFTHd0U3QyQWJWSk1TWnpFQmZIMUFUdDRGRnYtUUpGVjI?oc=5"
-        }
-      ],
-      "summary_method": "gemini_article",
-      "summary_model": "gemini-3.5-flash-lite",
-      "summary_source_url": "https://www.energy-news.co.kr/news/articleView.html?idxno=230737",
-      "summary_version": 3
-    },
-    {
       "id": "1f8048b55b8d09",
       "category": "개발·교통",
       "title": "세계 2위 반도체 후공정 기업 앰코, 인천 송도 테스트동 준공",
       "summary": "세계 2위 반도체 후공정 기업 앰코테크놀로지가 인천 송도에 테스트동을 준공했다.\n인천 송도사업장에 외국인직접투자 형태로 2661억원을 투입해 고성능 반도체 검사시설을 증설했다.\n인천시는 18일 송도 첨단산업클러스터에서 앰코코리아 송도공장 테스트동 준공식을 개최했다.",
-      "verification": "Gemini 기사 본문 요약 · 사실 미검증",
+      "verification": "기사 본문 기반 AI 요약 · 최종 확인은 원문",
       "article_count": 1,
       "publisher_count": 1,
       "last_published_at": "2026-12-18T09:20:47+09:00",
@@ -882,7 +910,7 @@
       "category": "세금·대출",
       "title": "2026년 11월 가계대출 동향(잠정) 및 ｢가계부채 점검회의｣ 개최",
       "summary": "26년 11월 전체 금융권 가계대출은 전월 대비 증가폭이 축소된 5조 8천억원이 증가했다.\n주택담보대출은 4조 1천억원 증가하여 전월보다 확대되었고 기타대출은 1조 7천억원 증가했다.\n금융위원회는 12월 10일에 관계기관 합동 가계부채 점검회의를 개최하고 동향을 점검했다.",
-      "verification": "Gemini 기사 본문 요약 · 사실 미검증",
+      "verification": "기사 본문 기반 AI 요약 · 최종 확인은 원문",
       "article_count": 1,
       "publisher_count": 1,
       "last_published_at": "2026-12-18T06:42:22+09:00",
@@ -919,34 +947,6 @@
       "summary_method": "groq_article",
       "summary_model": "openai/gpt-oss-120b",
       "summary_source_url": "https://www.youthassembly.kr/news/1026262",
-      "summary_version": 3
-    },
-    {
-      "id": "51c7d9e8041944",
-      "category": "정책·규제",
-      "title": "수도권 집 임대하고 비수도권 이주해도 주택연금 계속 받는다",
-      "summary": "수도권 주택연금 가입자가 담보주택을 안심신탁으로 임대하고 비수도권으로 이주하면 연금과 월 임대수익을 동시에 받을 수 있다.\n내년부터 수도권 주택 2년 이상 실거주 등의 요건을 충족하면 안심신탁과 주택연금을 연계하여 매달 추가 수익을 얻을 수 있다.\n참여를 희망하는 가입자는 2027년 1월 1일부터 전국 주택도시보증공사 지사나 안심전세포털을 통해 신청할 수 있다.",
-      "verification": "기사 본문 기반 AI 요약 · 최종 확인은 원문",
-      "article_count": 2,
-      "publisher_count": 2,
-      "last_published_at": "2026-12-17T21:53:52+09:00",
-      "sources": [
-        {
-          "title": "수도권 집 임대하고 비수도권 이주해도 주택연금 계속 받는다",
-          "publisher": "대한민국 정책브리핑",
-          "published_at": "2026-12-17T21:53:52+09:00",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAzRXh0TkxCQWE5a1l3aFR2S0UyMXZnMUhpNm1Ec3FaN3l4dEZ3MzgtYnNnLS1zTmw5NG9FRGRHTHBwbWw4YUFoM1JNdGFNc1BOdlY5SWhuNzJFcFk5T2JLOG96dDYyZnZ5MDZvTw?oc=5"
-        },
-        {
-          "title": "수도권 집 임대하고 지방 가도 주택연금 받는다",
-          "publisher": "국토경제",
-          "published_at": "2026-12-17T15:50:05+09:00",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB6eUNLYlJQX29oQ3NwaDYzU0M5cFdDQlpGU1l1cEktSE13dTZxUTZQMlRrdTNua2wxcHZPSk5UQ0hxeXFlTTNseEpUMHVoZFlyNmk1VUpXUlExaTZKZ3BDUlN4eGRRc0NjNHfSAW5BVV95cUxPRzAxVEJTbjNvejQ4QVJTbGlDRkIwSWZNeWlQUEFJakgtX21iQWg5Y29nZ2xYdktHdGp2eFZ6bHlJS056YVVQZ2tMb29HTlI3UV9NQm1Pakw1ejlmbUJVNWl2LWlKRWF3RU9Mems1dw?oc=5"
-        }
-      ],
-      "summary_method": "gemini_article",
-      "summary_model": "gemini-3.5-flash-lite",
-      "summary_source_url": "https://m.korea.kr/news/policyNewsView.do?newsId=148978205&pWise=mSub&pWiseSub=C1",
       "summary_version": 3
     },
     {
@@ -1016,28 +1016,6 @@
       "summary_version": 3
     },
     {
-      "id": "fcd5a7270e3e8b",
-      "category": "세금·대출",
-      "title": "일반주택 착공 10년 새 85.6% 급감…'주택 수 제외 특례 상시화·오피스텔 85㎡로' 제안 나왔다",
-      "summary": "최근 10년 사이 다가구와 다세대 등 비아파트 일반주택 착공 물량이 급감한 것으로 나타났다.\n전국 일반주택 착공 물량은 2015년과 비교해 2025년에 85.6% 줄었고 수도권은 91.3% 감소했다.\n한국디벨로퍼협회 등은 16일 국회의원회관에서 일반주택 공급 정상화 과제 정책세미나를 개최했다.",
-      "verification": "기사 본문 기반 AI 요약 · 최종 확인은 원문",
-      "article_count": 1,
-      "publisher_count": 1,
-      "last_published_at": "2026-12-17T18:01:33+09:00",
-      "sources": [
-        {
-          "title": "일반주택 착공 10년 새 85.6% 급감…'주택 수 제외 특례 상시화·오피스텔 85㎡로' 제안 나왔다",
-          "publisher": "ISSUE ON (이슈온)",
-          "published_at": "2026-12-17T18:01:33+09:00",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE12aXRLZHR6TDAyVWNaWW1yOGdXZHk4Tk5PcmFoVkd3TFM5Z2JpaGluQUt6eHdhNXVVcVdQRVdwV2VFZTQ3ZThPZGJTS3B3UUtqRmNmTDFYc2ZYSHhGZ1lUTy1fcFZ1SmVFX0dF?oc=5"
-        }
-      ],
-      "summary_method": "gemini_article",
-      "summary_model": "gemini-3.5-flash-lite",
-      "summary_source_url": "https://www.issueon.co.kr/news/articleView.html?idxno=14620",
-      "summary_version": 3
-    },
-    {
       "id": "023c2de191392e",
       "category": "송도 종합",
       "title": "소각장 확충, 송도 '본궤도' 나머진 '제자리'",
@@ -1100,11 +1078,39 @@
       "summary_version": 3
     },
     {
-      "id": "fcd0c90b096c5d",
-      "category": "개발·교통",
-      "title": "롯데지주, 송도 제1공장 준공…바이오로 기업가치 끌어올린다",
-      "summary": "롯데지주가 송도 바이오 로직스 제1공장을 준공했다고 밝혔다.\n총 투자액은 8830억원이며, 연면적 9만9558㎡에 1만5000리터급 배양기 8기를 갖추고 내년부터 상업 생산에 들어간다.\n공장은 내년부터 상업용 물량을 생산하며, 미국 시러큐스 공장과 함께 공급망 다변화에 대응한다.",
+      "id": "51c7d9e8041944",
+      "category": "정책·규제",
+      "title": "수도권 집 임대하고 비수도권 이주해도 주택연금 계속 받는다",
+      "summary": "수도권 주택연금 가입자가 담보주택을 안심신탁으로 임대하고 비수도권으로 이주하면 연금과 월 임대수익을 동시에 받을 수 있다.\n내년부터 수도권 주택 2년 이상 실거주 등의 요건을 충족하면 안심신탁과 주택연금을 연계하여 매달 추가 수익을 얻을 수 있다.\n참여를 희망하는 가입자는 2027년 1월 1일부터 전국 주택도시보증공사 지사나 안심전세포털을 통해 신청할 수 있다.",
       "verification": "기사 본문 기반 AI 요약 · 최종 확인은 원문",
+      "article_count": 2,
+      "publisher_count": 2,
+      "last_published_at": "2026-12-17T15:55:21+09:00",
+      "sources": [
+        {
+          "title": "수도권 집 임대하고 비수도권 이주해도 주택연금 계속 받는다",
+          "publisher": "대한민국 정책브리핑",
+          "published_at": "2026-12-17T15:55:21+09:00",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUUdPdnhrNXk1VFZ5ZnYtZ2Q5NThmTTVuZGd4VllrajQ3MnVOOVBDQ2J4Z05LWVMxX1FOYWVndDhhaC1WT1Z1c1E3a014cThjTGJhT2lROGtfLVNFUFdrVWltWUpzRnRtQ2ZmYVFfR1NtM291LWZIOHRzR2FRd2J1bHNTeDAtbncw?oc=5"
+        },
+        {
+          "title": "수도권 집 임대하고 지방 가도 주택연금 받는다",
+          "publisher": "국토경제",
+          "published_at": "2026-12-17T15:50:05+09:00",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB6eUNLYlJQX29oQ3NwaDYzU0M5cFdDQlpGU1l1cEktSE13dTZxUTZQMlRrdTNua2wxcHZPSk5UQ0hxeXFlTTNseEpUMHVoZFlyNmk1VUpXUlExaTZKZ3BDUlN4eGRRc0NjNHfSAW5BVV95cUxPRzAxVEJTbjNvejQ4QVJTbGlDRkIwSWZNeWlQUEFJakgtX21iQWg5Y29nZ2xYdktHdGp2eFZ6bHlJS056YVVQZ2tMb29HTlI3UV9NQm1Pakw1ejlmbUJVNWl2LWlKRWF3RU9Mems1dw?oc=5"
+        }
+      ],
+      "summary_method": "gemini_article",
+      "summary_model": "gemini-3.5-flash-lite",
+      "summary_source_url": "https://m.korea.kr/news/policyNewsView.do?newsId=148978205&pWise=mSub&pWiseSub=C1",
+      "summary_version": 3
+    },
+    {
+      "id": "7b5fb8b45672f6",
+      "category": "송도 종합",
+      "title": "롯데지주, 송도 제1공장 준공…바이오로 기업가치 끌어올린다",
+      "summary": "롯데지주가 송도 바이오 캠퍼스에서 제1공장을 준공하며 바이오 사업을 본격적으로 확장한다.\n송도 제1공장에는 1만5000리터급 배양기 8기를 갖췄으며 롯데는 지금까지 총 8830억원을 투자했다.\n이 공장은 첫 대규모 위탁생산 물량을 확보해 내년부터 본격적인 상업 생산에 들어간다.",
+      "verification": "Gemini 기사 본문 요약 · 사실 미검증",
       "article_count": 1,
       "publisher_count": 1,
       "last_published_at": "2026-12-17T15:41:00+09:00",
@@ -1116,8 +1122,8 @@
           "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNZ2VJWG1tUGdsTGZwVUVtaWVYWGpPaFJKckhhNFJxNWFJc3c1LUhONGw2X3BEY1BfUFIzaklwRkVxUFBzcWt1Y1k5ekNKUVVUNWx0bFpHOHFRMlIxSGpVeHVpRGF4X041NzBlUzdWSXlKZWx6TEVsSl9qWlVYdlNhNXU1Y1MxSUhralh5dVotUjh4cEZqdkZpcm9WZ1pxN3JXZkc3eEJ1eVRJU1FQMGtyV1lNZDRpOUxfVjE0bUJxc0Rqb1RuYmhHcEZjcXpDOWxhUk1iUExiYkhzWFpfRmZtdlp0V214bGNNdGpiOWhkNHN4UGdGZkhFMWJjS05EdUMyVzZ0OS1uQXRiZk44S3BIeXhtam9BWDg?oc=5"
         }
       ],
-      "summary_method": "groq_article",
-      "summary_model": "openai/gpt-oss-120b",
+      "summary_method": "gemini_article",
+      "summary_model": "gemini-3.5-flash-lite",
       "summary_source_url": "https://www.dailian.co.kr/news/view/1728723/%EB%A1%AF%EB%8D%B0%EC%A7%80%EC%A3%BC-%EC%86%A1%EB%8F%84-%EC%A0%9C1%EA%B3%B5%EC%9E%A5-%EC%A4%80%EA%B3%B5%EB%B0%94%EC%9D%B4%EC%98%A4%EB%A1%9C-2026",
       "summary_version": 3
     },
@@ -1147,50 +1153,6 @@
       "summary_method": "gemini_article",
       "summary_model": "gemini-3.5-flash-lite",
       "summary_source_url": "https://www.newspim.com/news/view/20261217001026",
-      "summary_version": 3
-    },
-    {
-      "id": "1283ce5b0dc034",
-      "category": "세금·대출",
-      "title": "계약 전 권리분석부터 잔금 전 등기 감시까지…전세 세입자 겨냥한 ‘베스트라’",
-      "summary": "비엠아이씨앤에스는 등기부등본으로 전세 위험을 진단하고 감시하는 베스트라를 운영한다.\n베스트라는 공공기관 데이터 10종을 연동해 권리관계와 위험 항목 및 안전지수를 보여 준다.\n등기감시는 하루 두 번 등기 신청 현황을 점검해 새 신청이 들어오면 알려 준다.",
-      "verification": "기사 본문 기반 AI 요약 · 최종 확인은 원문",
-      "article_count": 1,
-      "publisher_count": 1,
-      "last_published_at": "2026-12-17T15:23:54+09:00",
-      "sources": [
-        {
-          "title": "계약 전 권리분석부터 잔금 전 등기 감시까지…전세 세입자 겨냥한 ‘베스트라’",
-          "publisher": "플래텀(Platum)",
-          "published_at": "2026-12-17T15:23:54+09:00",
-          "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1sZFdWenk3TjVYdmpFUUtjNnlhZVVvOUlVVGFxdTU2UGZUUlpMYnF0eXhSSWh2dUVscUptcDA5d05iaVU0blpvOA?oc=5"
-        }
-      ],
-      "summary_method": "gemini_article",
-      "summary_model": "gemini-3.5-flash-lite",
-      "summary_source_url": "https://platum.kr/archives/301510",
-      "summary_version": 3
-    },
-    {
-      "id": "e92ee92ef3b579",
-      "category": "세금·대출",
-      "title": "재건축 조합장들 재초환 맞서 삭발식… “전면 폐지 촉구”",
-      "summary": "전국 재건축 조합장과 조합원 약 300명이 청와대 앞에서 재건축초과이익환수제 폐지를 촉구했다.\n이달 30일 반포센트레빌아스테리움을 시작으로 약 179억원 규모의 재건축부담금 납부 고지가 본격화될 예정이다.\n전재연은 제도가 폐지될 때까지 대규모 집회와 법적 대응 등 다각도의 대응을 이어갈 계획이다.",
-      "verification": "기사 본문 기반 AI 요약 · 최종 확인은 원문",
-      "article_count": 1,
-      "publisher_count": 1,
-      "last_published_at": "2026-12-17T14:47:44+09:00",
-      "sources": [
-        {
-          "title": "재건축 조합장들 재초환 맞서 삭발식… “전면 폐지 촉구”",
-          "publisher": "한국주택경제신문",
-          "published_at": "2026-12-17T14:47:44+09:00",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9sazdWd2xQUTlHVzJ2V0hMQ2xsUkQyX2x6UTB3YkQyWUtvS24zUm5CT3BPQ2E2QW9fS1FxcXRLdXU0OUs4NDhZRTJ5NVNwanRkdlFzN0RSRjcyMEM5OE5SZ1RaN1hfQ0FD?oc=5"
-        }
-      ],
-      "summary_method": "gemini_article",
-      "summary_model": "gemini-3.5-flash-lite",
-      "summary_source_url": "https://www.arunews.com/news/articleView.html?idxno=70939",
       "summary_version": 3
     },
     {
@@ -1260,35 +1222,13 @@
       "summary_version": 3
     },
     {
-      "id": "91de99b279e018",
-      "category": "세금·대출",
-      "title": "시장이 올린 집값도 재건축 이익?…재초환에 뿔난 조합장들 청와대 앞에서 삭발",
-      "summary": "전국 재건축 조합장들이 청와대 앞에서 삭발 시위와 재초환법 폐지를 요구했다.\n인근 아파트값은 44.6% 올랐지만 정상 상승분은 18.1%만 인정돼 부담금이 과다하게 산정된다.\n조합은 30일 부과될 179억 부담금에 대해 이의신청·행정소송 등 법적 대응을 준비하고 있다.",
-      "verification": "기사 본문 기반 AI 요약 · 최종 확인은 원문",
-      "article_count": 1,
-      "publisher_count": 1,
-      "last_published_at": "2026-12-17T11:38:40+09:00",
-      "sources": [
-        {
-          "title": "시장이 올린 집값도 재건축 이익?…재초환에 뿔난 조합장들 청와대 앞에서 삭발",
-          "publisher": "땅집고",
-          "published_at": "2026-12-17T11:38:40+09:00",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBUWE55S0UzX2lDazVJa0UweFE4WlhnSHFMb1BYbWlIYmkta2pINENXUy1MNWdEMGJYVlltRnIzSkRCbXk1aWNHNDBlTlA4bkYyWjU3R01GYW5LQktpQXJkblBsWW1uRUhJZDc1NFI0VkROUmvSAXNBVV95cUxQVFhOeUtFM19pQ2s1SWtFMHhROFpYZ0hxTG9QWG1pSGJpLWtqSDRDV1MtTDVnRDBiWFZZbUZyM0pEQm15NWljRzQwZU5QOG5GMlo1N0dNRmFuS0JLaUFyZG5QbFltbkVISWQ3NTRSNFZETlJr?oc=5"
-        }
-      ],
-      "summary_method": "groq_article",
-      "summary_model": "openai/gpt-oss-120b",
-      "summary_source_url": "https://realty.chosun.com/m/article.amp.html?contid=2026121701247",
-      "summary_version": 3
-    },
-    {
       "id": "d91244038fb0c1",
       "category": "송도 종합",
       "title": "롯데바이오로직스 ‘듀얼 사이트’ 승부수… 美서 수주하고 송도서 대량생산",
       "summary": "롯데바이오로직스가 미국 시러큐스와 인천 송도를 연결하는 듀얼 사이트 전략을 발표했다.\n송도 바이오 캠퍼스 1공장은 1만5000리터 배양기 8대를 갖춰 연간 12만 리터 생산능력을 확보했다.\n양국 생산시설을 연계해 기술이전을 진행하며, 향후 수주와 매출 확대가 기대된다.",
-      "verification": "Groq 기사 본문 요약 · 사실 미검증",
-      "article_count": 2,
-      "publisher_count": 2,
+      "verification": "기사 본문 기반 AI 요약 · 최종 확인은 원문",
+      "article_count": 1,
+      "publisher_count": 1,
       "last_published_at": "2026-12-17T11:14:21+09:00",
       "sources": [
         {
@@ -1296,12 +1236,6 @@
           "publisher": "이코노미톡뉴스",
           "published_at": "2026-12-17T11:14:21+09:00",
           "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9QRWxkRVZ6TlpNOWdBdEZCeHExS29KdFlfR3lkbWdrWHRWRnBPdm5JVVY1aTZULVdLMkJCcUJVdk0wTlhSQzhUcWludXRjNHRYLTJrQ2ZIb3ZoNmhWV2VpLVF6VFJqZDJsZWltRC13?oc=5"
-        },
-        {
-          "title": "롯데바이오로직스, 송도에 ‘나눔’도 풀가동 |",
-          "publisher": "한스경제",
-          "published_at": "2026-12-14T15:42:12+09:00",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1rNTIxVmxsbEdOQmxkenFFUXh0LTBSWFhWaU4zcVA3eXBpMXhnWG5FLXJEYjVVRGRaVFBacjJ1Q1A5N1VSQThQenF4T2xVZXZYc3RpZWxub3JIeEFidVpObEIwV2JXUGxLSkJHQW85SQ?oc=5"
         }
       ],
       "summary_method": "groq_article",
@@ -1379,28 +1313,6 @@
       "summary_version": 3
     },
     {
-      "id": "8a690eccd1628f",
-      "category": "세금·대출",
-      "title": "수도권 집 팔고 지방 가면 양도세 50%·최대 5억 감면, 60세부터…내년 팔아야 2028년보다 유리",
-      "summary": "내년 1월부터 60세 이상 1세대 1주택자가 수도권 집을 팔고 비수도권으로 이주하면 양도세를 깎아준다.\n내년에 팔면 세액의 50%를 최대 5억원까지 감면하고 2028년에 팔면 30%를 최대 3억원까지 감면한다.\n해당 세법 개정안은 국회 기획재정위원회 심사를 거쳐 12월 2일 본회의를 통과했다.",
-      "verification": "기사 본문 기반 AI 요약 · 최종 확인은 원문",
-      "article_count": 1,
-      "publisher_count": 1,
-      "last_published_at": "2026-12-17T08:00:00+09:00",
-      "sources": [
-        {
-          "title": "수도권 집 팔고 지방 가면 양도세 50%·최대 5억 감면, 60세부터…내년 팔아야 2028년보다 유리",
-          "publisher": "경제시그널",
-          "published_at": "2026-12-17T08:00:00+09:00",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9NMEV4SG1iQ3RqRGpYZXJxM1JjX04zcmtrYTFUSkJudXRpU0F3eDZsQ09sMnN5WkhSQ2FrQW5BazhNN2d2aGVXaDhvTVZieFRrc1owRGU0QWNRUDN1SEJpejhvWlNnaVM4ZE9KRkhtUHRFWDQ?oc=5"
-        }
-      ],
-      "summary_method": "gemini_article",
-      "summary_model": "gemini-3.5-flash-lite",
-      "summary_source_url": "https://www.economicsignal.co.kr/news/articleView.html?idxno=2256",
-      "summary_version": 3
-    },
-    {
       "id": "add6c7b83c4561",
       "category": "정책·규제",
       "title": "진주시, 주거복지대상 국토교통부 장관 기관표창 수상",
@@ -1422,25 +1334,6 @@
       "summary_source_url": "https://koreatopnews.net/news/article.html?no=437123",
       "summary_version": 3,
       "groq_reviewed": true
-    },
-    {
-      "id": "58b1aa46bcc8c6",
-      "category": "송도 종합",
-      "title": "16년 기다린 송도세브란스병원…2028년 말 개원 약속 이행 촉구안 연수구의회서 부결",
-      "summary": "",
-      "verification": "기사 본문 요약 대기",
-      "article_count": 1,
-      "publisher_count": 1,
-      "last_published_at": "2026-12-16T18:55:37+09:00",
-      "sources": [
-        {
-          "title": "16년 기다린 송도세브란스병원…2028년 말 개원 약속 이행 촉구안 연수구의회서 부결",
-          "publisher": "자치의정브리핑",
-          "published_at": "2026-12-16T18:55:37+09:00",
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE51Ui16SUl5VjcwQnhpQVpNWHJGbDQ3RFBRVVJtN3B2U3NxNEtaYlU0YUM0WEx5MVVNcDlTeWY4blBabWxqRUJkandMcnZBYUl3V0JyZnM3MzIxRk1TOThn?oc=5"
-        }
-      ],
-      "summary_method": "headline_only"
     },
     {
       "id": "06788f786f481f",
@@ -1613,41 +1506,13 @@
       "summary_version": 3
     },
     {
-      "id": "de1cf2fdf72c37",
-      "category": "세금·대출",
-      "title": "\"비아파트 공급 확대하려면 특례 상시화 등 제도적 지원 필요\"",
-      "summary": "일반 주택 공급 확대를 위해 보유 특례 상시화와 금융지원 등 제도적 지원이 필요하다는 제언이 나왔다.\n중소형 일반주택과 주거용 오피스텔을 주택 수에서 제외하는 특례를 상시화하고 가액 기준을 상향해야 한다.\n관련 내용은 16일 국회의원회관에서 열린 정책세미나의 주제발표를 통해 제시됐다.",
-      "verification": "기사 본문 기반 AI 요약 · 최종 확인은 원문",
-      "article_count": 2,
-      "publisher_count": 2,
-      "last_published_at": "2026-12-16T15:52:16+09:00",
-      "sources": [
-        {
-          "title": "\"비아파트 공급 확대하려면 특례 상시화 등 제도적 지원 필요\"",
-          "publisher": "연합뉴스",
-          "published_at": "2026-12-16T15:52:16+09:00",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1sRFJFQk51a1FULVc5d09McnJJclQ2WTIzTzRybGZ1Y1dTUXNJZndnOWt0QWJqZktIcVUtMWRKSHItbl9rZnRGaFgyRFgyRndjSW1uRXlWSkhyZFXSAWBBVV95cUxNSlhHTWRjU0t4ZU50aEE1LWw1UllYR3ZFN1o2OU5RalR4Y3ZMaS05a1hUd3Zzd1FHMTRCM2JUQ2hOS1ZFREFxdzNONzVCaERyTFp2QW1rRDhrNGdaTVF4ZWQ?oc=5"
-        },
-        {
-          "title": "“비아파트 공급 정상화 위해 세제 특례 상시화·가액 상향 필요”",
-          "publisher": "Dosya Haber",
-          "published_at": "2026-12-15T23:22:00+09:00",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5Zck1CaE8zdExEWm81S0NKMGhtc0dBZHp6cDhyVG53elEtWXZ1ai1FeS1yc0liNFB3d3R1N2IyMTI0NkhzdnFHZjNRdTRLSjBIM3NsTTdxa3RWdlFmOGVid3JEb2I?oc=5"
-        }
-      ],
-      "summary_method": "gemini_article",
-      "summary_model": "gemini-3.5-flash-lite",
-      "summary_source_url": "https://www.yna.co.kr/view/AKR20261216143000003",
-      "summary_version": 3
-    },
-    {
       "id": "758b9c47242aac",
       "category": "개발·교통",
       "title": "GTX-B 평내호평역 인근 평내4지구 5000여 가구 개발 본격화",
       "summary": "남양주시 GTX-B 평내호평역 인근의 평내4지구 공동주택사업 개발이 본격화된다.\n대지 44만 6000㎡에 아파트 5000여 가구와 부대시설을 조성하는 미니 신도시급 사업이다.\n내년 7월께 주택건설사업 계획 승인을 목표로 인허가 절차를 밟고 있다.",
       "verification": "기사 본문 기반 AI 요약 · 최종 확인은 원문",
-      "article_count": 5,
-      "publisher_count": 5,
+      "article_count": 4,
+      "publisher_count": 4,
       "last_published_at": "2026-12-16T15:29:58+09:00",
       "sources": [
         {
@@ -1655,12 +1520,6 @@
           "publisher": "경기신문",
           "published_at": "2026-12-16T15:29:58+09:00",
           "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE00ZlgwNUVReThoUVFLZV9OUzdFMFpNYjZwWUpuT3hvUFZUcENTMk1BbVpKMDlrckctMGhFMXJIN0l5LXpoU0FLcDBTenI1M2lPV2Z2bi1JRDE3LVk2dFNfVWhn?oc=5"
-        },
-        {
-          "title": "GTX-B 평내호평역 인근 남양주 평내4지구, 5천가구 미니 신도시 개발 협력체계 구축",
-          "publisher": "데이터투자",
-          "published_at": "2026-12-16T13:20:37+09:00",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE54TEU2T0tVMm1SVGhObVpiWmE3OW1xOERScHJ1N0VDZFE2eFF6Z1EzaVd4cWdOSVhQQlBaR0VJN24tSnhKRXhLMDNDX3IxWHBwUWdQSFRuSTA5RHA5cnNCZm5Rc0ZXaVNQd0I0b2NpTVJLblk?oc=5"
         },
         {
           "title": "GTX-B 평내호평역에 5천가구 주거단지…평내4지구 개발 본격화",
@@ -1715,65 +1574,6 @@
       "summary_version": 3
     },
     {
-      "id": "87003b045cfd47",
-      "category": "세금·대출",
-      "title": "20억 아파트 10년뒤 37억에 팔면…서울 세금, 런던보다 많고 도쿄보다 적다",
-      "summary": "",
-      "verification": "기사 본문 요약 대기",
-      "article_count": 1,
-      "publisher_count": 1,
-      "last_published_at": "2026-12-16T14:20:00+09:00",
-      "sources": [
-        {
-          "title": "20억 아파트 10년뒤 37억에 팔면…서울 세금, 런던보다 많고 도쿄보다 적다",
-          "publisher": "동아일보",
-          "published_at": "2026-12-16T14:20:00+09:00",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5pZm1vX3dTSzhhdkxLRUlhNW9zY3M3MHdkeDZuaGl2YTlrakVlN1B6M19XcXo4WlpWMWZrX3VGV0gtMEJJcnVNNjA3WHVIWS1wUl9xTmJPdFNjYkNLUmJJdFBNYjNNRVZ1YnRz0gFmQVVfeXFMTzNOS2V6UXM5SmZ0OVJQRWQtTmRNZEZTaHFqaVBlTlV2czlPQ0t5TnhuZEVlNmM4Rk1kWEVWeUhFT0NwZmpTeHNwbE1hTy1BT19WZWZZUUtnV2dISEcyeUk5Y1B0N09n?oc=5"
-        }
-      ],
-      "summary_method": "headline_only"
-    },
-    {
-      "id": "a5e69439b812e7",
-      "category": "세금·대출",
-      "title": "서울 20억 주택 10년 보유·거주 후 매각하면 세금 2.1억…해외 평균의 45%",
-      "summary": "서울에서 20억원 주택을 10년 보유 및 거주 후 매각 시 세금이 해외 평균의 45% 수준이다.\n서울의 20억원 주택 총세금은 2억1120만원이며 런던과 파리에 이어 세 번째로 낮았다.\n한국토지주택공사 토지주택연구원이 발간한 보고서에 따르면 관련 분석 결과가 나타났다.",
-      "verification": "기사 본문 기반 AI 요약 · 최종 확인은 원문",
-      "article_count": 4,
-      "publisher_count": 4,
-      "last_published_at": "2026-12-16T14:05:00+09:00",
-      "sources": [
-        {
-          "title": "서울 20억 주택 10년 보유·거주 후 매각하면 세금 2.1억…해외 평균의 45%",
-          "publisher": "직썰",
-          "published_at": "2026-12-16T14:05:00+09:00",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE82dlE2NDhxVmZkREJIM0xzOWlwZUlSZFVLczhfUUFNV3MwMlU1WXQxOHdIalVLaTBEQ29JMmRvMXBiLW1NZTQ5ZEs0RDdHRDRLTGFZTXBnOHNhQ3ZrU2liQUpsZlRqMFkt0gFsQVVfeXFMTldkZlB1c0hhX0VyZzRZZEtKRE5DcjVFTHVIem05bFpBLUVZTHFwVXVLamRsZVpDSzNwUkFXODA1bGtQbzRqc0g0dTM4V2lUNUFValdqQkEwVy1KaUZCcm4tMmRyMkd2MDZFMTN4?oc=5"
-        },
-        {
-          "title": "20억 주택 10년 뒤 팔 때 서울 세금, 해외 평균의 45%",
-          "publisher": "재경일보",
-          "published_at": "2026-12-16T12:30:32+09:00",
-          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1kbC0zVHhZRDNranFrTjN4c1Nzc29kUmVmU3d0TGc1WEtSbUdzTmFnWlZuS1c1SkNnQVV3cXcyOHhyd3B6bnl3eTV1aw?oc=5"
-        },
-        {
-          "title": "서울 20억 아파트 세금, 해외 주요 도시 평균의 절반 이하",
-          "publisher": "아주경제",
-          "published_at": "2026-12-16T10:02:42+09:00",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE43QzV3RnpHM2twOUVHM3B1OUNOekJMNnpyWTZMcmFiWGdLVTlMemlaaXNsTTdvR2g5eW1IUHd4cFVyRVVfMnMzQ2hPYTR2NWM5Ti1JMEhGNkx2UdIBWEFVX3lxTFBqa2ZGaDBsaFRoY3MtXzhNQmJzRXlRTTlrUUR6YW9EQUIzQ3k0SDV1bS1xZTk5eEFRQU1XQjdGVVFVZmdteWZGcFAzbEV5VjJPQnZnLWt0MTI?oc=5"
-        },
-        {
-          "title": "서울 20억 아파트 세 부담 해외 평균 절반 밑돌아",
-          "publisher": "팩트인뉴스",
-          "published_at": "2026-12-16T09:31:28+09:00",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA0RWhOd2NhUXd0TnphQUVYUnBkQlRZYTJlc2VjcHkzRWRPMkxOVUFyU2MyakFnMmU2dFFYSzFfcmg3bTZSblEzV1JpOTF4ZmN1dXhDYmljQ1BJMk9WOXpCTjFIZGtrNkJMY1JSb29NTkzSAXRBVV95cUxNcUVDcGROb20zd3RVM0RPUGlyZ3pMX1Y2WWMxZHJ6WjZQclRzYzRUczRJWFlhVFBQUHoyR051a2o5QXpiellBSjluc2swUF9sSE5uSm9XWmVJUGF1TmY1WWxNU2hER0VfcDVnN0xaS1hzdEhJMg?oc=5"
-        }
-      ],
-      "summary_method": "gemini_article",
-      "summary_model": "gemini-3.5-flash-lite",
-      "summary_source_url": "https://www.ziksir.com/news/articleView.html?idxno=157212",
-      "summary_version": 3
-    },
-    {
       "id": "9afe650ab47b10",
       "category": "정책·규제",
       "title": "홍지선 국토교통부 장관, 지역 건설경기 활성화, 건설현장 안전 강화 등을 주요 정책 과제로 제시",
@@ -1818,72 +1618,6 @@
       "summary_version": 3
     },
     {
-      "id": "ab2b750c5f5729",
-      "category": "개발·교통",
-      "title": "연수구의회 최정희 의원, 정보취약계층·교육복지 예산 감액 지적…송도 11공구 입주 대비 선제 대응 요구",
-      "summary": "연수구의회 최정희 의원이 긴축재정에 따른 교육·문화·복지사업 축소와 신규 도시개발지역의 생활 인프라 부족 문제를 점검했다.\n정보취약계층 지원사업 예산이 약 70% 감액돼 264만 원만 편성된 상황에서 기존 사업 목적을 달성할 수 있는지 질의했다.\n송도스마트도시국은 아직 기반시설 공사가 진행 중이며 2026년 11월부터 경제청과 합동 사전점검을 실시하고 있다고 설명했다.",
-      "verification": "기사 본문 기반 AI 요약 · 최종 확인은 원문",
-      "article_count": 1,
-      "publisher_count": 1,
-      "last_published_at": "2026-12-16T12:34:15+09:00",
-      "sources": [
-        {
-          "title": "연수구의회 최정희 의원, 정보취약계층·교육복지 예산 감액 지적…송도 11공구 입주 대비 선제 대응 요구",
-          "publisher": "자치의정브리핑",
-          "published_at": "2026-12-16T12:34:15+09:00",
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1MU2lGQzlMMk8wbk80NVozSGVCSnlZSjlFNXg4RmdDMFdGbGl2d2JMb3RVYjZnQ1pFeXdkQ3A2Zm1IUlVxSVZ2TEZVbUEtY01Ub19LTDN5aHpFQVNMejN3?oc=5"
-        }
-      ],
-      "summary_method": "gemini_article",
-      "summary_model": "gemini-3.5-flash-lite",
-      "summary_source_url": "https://www.jachiuijeong.co.kr/ko-kr/articles/8635",
-      "summary_version": 3
-    },
-    {
-      "id": "78a07bd5193d99",
-      "category": "개발·교통",
-      "title": "연수구의회 예결특위, 2027년 예산안 수정가결…누리집 개편비 4억9491만 원 삭감·선학동 도로개설비 1억 원 증액",
-      "summary": "연수구의회 예산결산특별위원회는 15일 제285회 정례회 제3차 회의를 열고 2027년도 예산안을 수정가결했다.\n이번 심사로 일반회계 5개 사업에서 5억8608만4천 원이 삭감되고 선학동 도로개설공사 구비가 1억 원 증액됐다.\n이번 의결은 예산결산특별위원회 심사 결과이며 본회의 최종 의결과는 구분된다.",
-      "verification": "기사 본문 기반 AI 요약 · 최종 확인은 원문",
-      "article_count": 1,
-      "publisher_count": 1,
-      "last_published_at": "2026-12-16T12:33:19+09:00",
-      "sources": [
-        {
-          "title": "연수구의회 예결특위, 2027년 예산안 수정가결…누리집 개편비 4억9491만 원 삭감·선학동 도로개설비 1억 원 증액",
-          "publisher": "자치의정브리핑",
-          "published_at": "2026-12-16T12:33:19+09:00",
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5FSG95VTFIeE0xNk5jUG9nQ2k3anZZRUMxQjNCU2dlNmg3RjRuWi1hNHYyempsSDJqN3ZqSFNULVF3cGtqeFBsLURFd2psTDFKM0k1N0IyQ3JOUW9PaEZR?oc=5"
-        }
-      ],
-      "summary_method": "gemini_article",
-      "summary_model": "gemini-3.5-flash-lite",
-      "summary_source_url": "https://www.jachiuijeong.co.kr/ko-kr/articles/8629",
-      "summary_version": 3
-    },
-    {
-      "id": "4b902e7ff9e0e3",
-      "category": "세금·대출",
-      "title": "[될땅될집] 재개발 주택 매도 시점에 따른 양도소득세 차이… 관리처분인가가 중요한 이유",
-      "summary": "재개발 부동산 매도 시점에 관리처분계획인가 여부가 양도소득세에 큰 영향을 미친다.\n관리처분인가 전후로 장기보유특별공제액이 2억 1,600만원에서 6,900만원으로 감소해 예상 세액 차이가 약 6,791만원 발생한다.\n매도 전 계약일·잔금일·인가일을 모두 확인하고 세무 전문가와 검토해 최적 시점을 결정해야 한다.",
-      "verification": "기사 본문 기반 AI 요약 · 최종 확인은 원문",
-      "article_count": 1,
-      "publisher_count": 1,
-      "last_published_at": "2026-12-16T11:06:20+09:00",
-      "sources": [
-        {
-          "title": "[될땅될집] 재개발 주택 매도 시점에 따른 양도소득세 차이… 관리처분인가가 중요한 이유",
-          "publisher": "패트론타임스",
-          "published_at": "2026-12-16T11:06:20+09:00",
-          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4tSnlKaHgtQS1PLVhPeDFDRE1FX2JkY2NVYVBuSWs0M0Y5V2U3NGV4OVlkQXVTNFBKbHhfMkRWNTFQZmZoZlFsYjVsbDJZWkFKdnNj?oc=5"
-        }
-      ],
-      "summary_method": "groq_article",
-      "summary_model": "openai/gpt-oss-120b",
-      "summary_source_url": "https://www.patrontimes.co.kr/news/587128",
-      "summary_version": 3
-    },
-    {
       "id": "d8bb91083db35a",
       "category": "송도 종합",
       "title": "한국외대 송도캠퍼스 학생들, 인천글로벌캠퍼스 기숙사 함께 쓴다",
@@ -1912,51 +1646,11 @@
       "summary_version": 3
     },
     {
-      "id": "4c2358b00ebb3c",
-      "category": "세금·대출",
-      "title": "한국 재산관련 세수비중 OECD 1위…거래세·상속세 부담 높고 보유세는 12위",
-      "summary": "OECD 조사에 따르면 2024년 한국 재산세 비중이 11.7%로 1위이다.\n거래세 5.9%와 상속·증여세 2.4%가 평균을 크게 웃돌아 전체 세수의 큰 부분을 차지한다.\n정부는 보유세 비중을 높이고 거래세 부담을 낮추는 세제 개편을 추진 중이다.",
-      "verification": "기사 본문 기반 AI 요약 · 최종 확인은 원문",
-      "article_count": 4,
-      "publisher_count": 4,
-      "last_published_at": "2026-12-16T09:57:50+09:00",
-      "sources": [
-        {
-          "title": "한국 재산관련 세수비중 OECD 1위…거래세·상속세 부담 높고 보유세는 12위",
-          "publisher": "복지TV부울경방송",
-          "published_at": "2026-12-16T09:57:50+09:00",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1CQ2ZFWnczTVhfWWw0bDZ5SFVGSnVqdndDTGtXUTU4VUhJc2xha21OOHVWUTRhUDY5OXo1Y0JZbGxXV3FORHZpdE11SmdCVFZBckhGVVBhUi1rbW9UMkZLUTB0cTFkazJH?oc=5"
-        },
-        {
-          "title": "양도세, 한국 재산 관련 세수 비중 OECD 1위",
-          "publisher": "용인신문",
-          "published_at": "2026-12-15T09:52:43+09:00",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1xZFBGUHZWX3pySGlTcHpTVjFORUF5WVRiYUtWVDVjVGZNSllKS05tdE1lclE0R0xCYVRwb25RZjlRMFlBWm96aTlyUzBvWGpoYktXYk1kck5tWjJ0bEhqVkFxYVE?oc=5"
-        },
-        {
-          "title": "한국 재산 관련 세수 비중 OECD 1위…부동산 보유세는 12위",
-          "publisher": "아시아투데이",
-          "published_at": "2026-12-13T10:09:13+09:00",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5NbG5keHV6bkZJbmZ2bWl3dUZwVE5HV3dNandGNi1rdFRocDdnT0FyVmtrMm5jRjhrdl9zcmhQRktIZmpYakNlT1VHdVlRZXJHTlFmWFpZd0JpU3NZRDFEcU5ILUIzU3hwRW9rN3pB?oc=5"
-        },
-        {
-          "title": "한국 부동산 보유세 비중 OECD 12위⋯취득세 부담은 여전",
-          "publisher": "이투데이",
-          "published_at": "2026-12-13T08:36:00+09:00",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBZSmtGZVE1X2MxOXlWejBYcFE2N05kNWJOYWhZM1FxM3liaXdOLXI3RmNFRndxRVFJMlVaTm40aVp6MHJOUmt6QnlFVUJWNVdUeGg5TQ?oc=5"
-        }
-      ],
-      "summary_method": "groq_article",
-      "summary_model": "openai/gpt-oss-120b",
-      "summary_source_url": "https://www.wbcb.co.kr/news/articleView.html?idxno=108550",
-      "summary_version": 3
-    },
-    {
       "id": "49e35386378435",
       "category": "정책·규제",
       "title": "대통령이 '주택 닥공' 외치면 뭐하나..청와대 국토비서관의 5개월째 공석",
       "summary": "청와대 국토교통비서관 자리가 지난 7월 이후 현재까지 5개월째 공석으로 이어지고 있다.\n정부가 주택 공급과 부동산 시장 안정에 속도를 내는 상황에서 정책 조율 창구가 비어 있다.\n이성훈 전 비서관이 한국토지주택공사 사장으로 임명된 이후 후임 인선이 이뤄지지 않았다.",
-      "verification": "Gemini 기사 본문 요약 · 사실 미검증",
+      "verification": "기사 본문 기반 AI 요약 · 최종 확인은 원문",
       "article_count": 1,
       "publisher_count": 1,
       "last_published_at": "2026-12-16T09:24:44+09:00",
@@ -2080,56 +1774,6 @@
       "summary_version": 3
     },
     {
-      "id": "53da61d25dad09",
-      "category": "세금·대출",
-      "title": "“양도세 유예 끝났다”…2026년 현재, 공시가격 2억 이하 지방주택 투자의 생존 전략",
-      "summary": "2026년 현재 공시가격 2억 원 이하 지방주택은 취득세 1.1%와 주택 수 제외 혜택을 제공한다.\n그러나 2026년 5월 9일부로 다주택자 양도소득세 중과 유예가 종료되어 매도 시 세금 부담이 커졌다.\n전문가들은 단기 차익 대신 장기 임대수익 중심의 접근과 종합적인 세금 구조 파악을 조언한다.",
-      "verification": "기사 본문 기반 AI 요약 · 최종 확인은 원문",
-      "article_count": 1,
-      "publisher_count": 1,
-      "last_published_at": "2026-12-16T04:06:00+09:00",
-      "sources": [
-        {
-          "title": "“양도세 유예 끝났다”…2026년 현재, 공시가격 2억 이하 지방주택 투자의 생존 전략",
-          "publisher": "얼리어답터뉴스",
-          "published_at": "2026-12-16T04:06:00+09:00",
-          "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1zNG93TmcydWw1UGh0LXBvMU1LU2JTWExPSHpNdFJCbHc2SWlVb3ZuaTlSRHU0ZEw4SlJhMi1wd1BzY3JyQlN0Rg?oc=5"
-        }
-      ],
-      "summary_method": "gemini_article",
-      "summary_model": "gemini-3.5-flash-lite",
-      "summary_source_url": "https://www.eanews.kr/news/959662",
-      "summary_version": 3
-    },
-    {
-      "id": "486ca1378c6097",
-      "category": "세금·대출",
-      "title": "무주택자 내 집 마련 기회 온다?…전문가가 내년 상반기 매물 주목한 이유",
-      "summary": "두산 베어스가 프랜차이즈 스타 외야수 정수빈과 4년 총액 44억원에 계약했다.\n프로야구 LG는 FA로 이적한 홍창기의 보상선수로 KIA 내야수 박민을 지명했다.\n김종국은 62억원의 자택을 현금 매입한 뒤 9세 연하 아내에게 재산을 공개했다.",
-      "verification": "기사 본문 기반 AI 요약 · 최종 확인은 원문",
-      "article_count": 2,
-      "publisher_count": 2,
-      "last_published_at": "2026-12-16T03:08:18+09:00",
-      "sources": [
-        {
-          "title": "무주택자 내 집 마련 기회 온다?…전문가가 내년 상반기 매물 주목한 이유",
-          "publisher": "뉴스통",
-          "published_at": "2026-12-16T03:08:18+09:00",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMjZSbW9FZWlQMGJyMjBlWGh4dUhLYkdPOWV2M0tEcTRtalQxcDVjYlhtOHBfTlF1cDJGQkQzNFBRY0V5VzF1d2ozWEpCU1hEb2NSSzBlcXJCMS1yLTJyLVJ1aVBYZm5qVGh0YVFBcHUzU0d2RUJNeXd0bUFGWFBTbFFHdk5JTFVMUVFfVDVlZlBUYndWVkN1cGYyYVZQNVlLTkJ0TzFpM21BMXFpcktwWU5pZWpTUXp2UC1JT3Fn?oc=5"
-        },
-        {
-          "title": "무주택자 '내 집 마련' 기회 온다?…전문가가 내년 상반기 매물 주목한 이유",
-          "publisher": "뉴시스",
-          "published_at": "2026-12-16T00:00:00+09:00",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5Ba294UEJzSGxMRmF5QmN3WERDUm16QlgtbS1mczlzaEZUZ2dlVnNzaDZEQkQtS3ZVTzBDZ1RacVphUnJjVkJyMl9KamxrM3RicGdlM0dldjhUeU83R2x3ZtIBeEFVX3lxTE9DdThrcmRQc1c4cHlRcTFiNy1uQ0VpejJkb0p2VlVDQW5xc1hvUk53U0xzZkFPSG9VYmNFQWFhb1BZQkJGTExCbjlKQnlNR3Bpb21fS0YwcnBQWHB5THJfRGhSdW1mSnN1czNESkVJM2M1Nmp3V1hHTA?oc=5"
-        }
-      ],
-      "summary_method": "gemini_article",
-      "summary_model": "gemini-3.5-flash-lite",
-      "summary_source_url": "https://www.newsis.com/view/NISX20261215_0003908951",
-      "summary_version": 3
-    },
-    {
       "id": "bbd8928aded722",
       "category": "송도 종합",
       "title": "김찬진 제물포구청장, 송도중 남녀공학 전환 유예에 원도심 교육 종합대책 촉구",
@@ -2193,8 +1837,8 @@
       "title": "인천시의회, 글로벌 AI 허브 송도 유치 촉구 결의안 채택…조민경 의원 대표발의",
       "summary": "인천시의회가 15일 제314회 정례회에서 글로벌 AI 허브 송도 유치 결의안을 채택했다.\n결의안은 정부가 송도를 최종 입지로 선정하고 인천시가 유치 준비를 철저히 할 것을 촉구한다.\n시의회는 향후 인천시 및 관계기관과 협력해 정책·제도적 지원을 지속할 계획이다.",
       "verification": "기사 본문 기반 AI 요약 · 최종 확인은 원문",
-      "article_count": 4,
-      "publisher_count": 4,
+      "article_count": 3,
+      "publisher_count": 3,
       "last_published_at": "2026-12-16T00:46:41+09:00",
       "sources": [
         {
@@ -2214,12 +1858,6 @@
           "publisher": "중도일보",
           "published_at": "2026-12-15T16:51:53+09:00",
           "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBkZG4wWlZXOXlBcnFpSG50VWFNbHo4eEZFMzBkS3RBY290dE5WOWY5dnJIeHdvdnplNk5zVWpuZmRUSnVfREwwakl2Y2U0emtuRG9NQkRQSVYyYkIxbzE1ZzktUnU?oc=5"
-        },
-        {
-          "title": "인천시의회, 글로벌 AI 허브 송도 유치 결의안 채택",
-          "publisher": "디스커버리뉴스(DISCOVERYNEWS)",
-          "published_at": "2026-12-15T15:38:25+09:00",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE14ZnBIbXd4ZGhWZURVUWdEdEppaWdrWHlaUUN2X3YxcHhIY2NoX0xXM1hxbmlCV1Q3bEs3YXNWSWMySjlsSVBYRzZCNzVJYTJzcERoX1dmN05FZUlUeGJiaFN1Q0pIdUVrWS1aSzljZU1lUQ?oc=5"
         }
       ],
       "summary_method": "groq_article",
@@ -2269,28 +1907,6 @@
       "summary_method": "groq_article",
       "summary_model": "openai/gpt-oss-120b",
       "summary_source_url": "https://www.kyeonggi.com/article/20261215580418",
-      "summary_version": 3
-    },
-    {
-      "id": "146495e269aee0",
-      "category": "세금·대출",
-      "title": "집은 팔지 않고 세금만 피했다…국세청, 부동산 탈세 731억원 적발",
-      "summary": "국세청은 초고가주택 등 부동산 탈세 혐의자 104명을 조사해 총 731억원의 탈루 규모를 확인했다.\n이번 조사로 318억원의 세금을 추징했으며, 가장매매 40여건과 자금출처 조사 60여건 등을 적발했다.\n국세청은 7일 브리핑을 열고 검찰 고발 6명과 통고처분 4명 등의 엄정 조치 결과를 발표했다.",
-      "verification": "기사 본문 기반 AI 요약 · 최종 확인은 원문",
-      "article_count": 1,
-      "publisher_count": 1,
-      "last_published_at": "2026-12-15T17:00:00+09:00",
-      "sources": [
-        {
-          "title": "집은 팔지 않고 세금만 피했다…국세청, 부동산 탈세 731억원 적발",
-          "publisher": ":: 위즈경제 ::",
-          "published_at": "2026-12-15T17:00:00+09:00",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE53ZmxVYy1LWmtyUHBXRkFhQTRlR2ktOFd3am5MRUdYU2dTbVhPal9vTjRQUHZqdHhORGFkbmw3aDQyMnJadkJ6NTNTb2RhTFZUT0xTRA?oc=5"
-        }
-      ],
-      "summary_method": "gemini_article",
-      "summary_model": "gemini-3.5-flash-lite",
-      "summary_source_url": "https://wikyung.com/news/article?news=6057",
       "summary_version": 3
     },
     {
@@ -2385,28 +2001,6 @@
       "summary_method": "gemini_article",
       "summary_model": "gemini-3.5-flash-lite",
       "summary_source_url": "https://www.safemoney.co.kr/news/articleView.html?idxno=31787",
-      "summary_version": 3
-    },
-    {
-      "id": "36cc5b04e4eb2c",
-      "category": "정책·규제",
-      "title": "서울 전셋값 96주째 상승...정부, 내년 임대주택 공급 확대",
-      "summary": "서울 전셋값이 96주째 상승해 올해 9.78% 올랐습니다.\n정부는 내년 공공임대주택 17만2000가구와 매입·전세임대 10만5000가구를 공급할 계획입니다.\n공급 확대 방안은 현재 점검 중이며, 구체적 시행 일정은 추후 발표됩니다.",
-      "verification": "기사 본문 기반 AI 요약 · 최종 확인은 원문",
-      "article_count": 1,
-      "publisher_count": 1,
-      "last_published_at": "2026-12-15T14:44:34+09:00",
-      "sources": [
-        {
-          "title": "서울 전셋값 96주째 상승...정부, 내년 임대주택 공급 확대",
-          "publisher": "파이낸셜포스트",
-          "published_at": "2026-12-15T14:44:34+09:00",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5SSXU2QnhMUlFJMldHRU9YaWE4eUZHLVFuSlJ0aXlzZUZ2YVZPV24xNkJOQ3lQTy01dHdNSFpyVnZDMXEtLVotc2h1Szg4MkNxenZTdERkVi1jTUdVRF91NkxVYXNibGUtV1N6alR2REhSdnZI?oc=5"
-        }
-      ],
-      "summary_method": "groq_article",
-      "summary_model": "openai/gpt-oss-120b",
-      "summary_source_url": "https://www.financialpost.co.kr/news/articleView.html?idxno=306906",
       "summary_version": 3
     },
     {
@@ -2674,8 +2268,8 @@
       "title": "인천경제청, 송도 건설폐기물 재활용해 12억 절감",
       "summary": "인천경제자유구역청은 송도 워터프런트 건설 과정에서 발생하는 폐기물을 재활용해 예산을 절감했다.\n건설오니를 수변 산책로 성토재로 재활용하는 방안을 마련해 약 12억 원의 예산을 절감했다.\n이번 조치는 행정절차 개선과 관계기관 간 협업을 통해 사업비를 줄인 사례로 확인됐다.",
       "verification": "기사 본문 기반 AI 요약 · 최종 확인은 원문",
-      "article_count": 4,
-      "publisher_count": 4,
+      "article_count": 3,
+      "publisher_count": 3,
       "last_published_at": "2026-12-14T18:31:49+09:00",
       "sources": [
         {
@@ -2683,12 +2277,6 @@
           "publisher": "일간경기",
           "published_at": "2026-12-14T18:31:49+09:00",
           "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBfbEVlUFpHMUpKLUNJd2NyWHRtbm5sUXgwRW1qcElTeGpaSkFaSzlILTdsemkxOUJLMzg0a2VaNmRzZWRCV3o3NWRzd2x5X2xHVHFMRWZRX2ZKZVFFQ3RKTjhHeFE0SUFX?oc=5"
-        },
-        {
-          "title": "인천경제청 \"송도 워터프런트 건설폐기물 재활용해 예산 절감\"",
-          "publisher": "SBS 뉴스",
-          "published_at": "2026-12-14T10:56:25+09:00",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1lRXRWRFlxSjhyZloyVTRqRnJ0LXNwNVlCVG9uczRuclZrWnN1SkNKR0ROVWRiWHYzTE42TGRCeTRvWXNXZU5WbGp0RkxVV2xnOFFSemtkbWE4VVhWTW9md3V4S0tuSzBHR0E?oc=5"
         },
         {
           "title": "인천경제청 \"송도 워터프런트 건설폐기물 재활용해 예산 절감\"",
@@ -2796,6 +2384,69 @@
       "summary_model": "gemini-3.5-flash-lite",
       "summary_source_url": "https://www.ablenews.co.kr/news/articleView.html?idxno=91998",
       "summary_version": 3
+    },
+    {
+      "id": "1afcbbd5a2e01a",
+      "category": "개발·교통",
+      "title": "인천 송도글로벌타운 3단계 시공사 재선정 지연...내년 초 재개 전망",
+      "summary": "인천글로벌시티는 송도 글로벌타운 3단계 사업의 시공사 재선정 공모를 내년 1월에 재개할 전망이다.\n이번 사업은 송도 11-1공구에 1,700가구 규모의 아파트 단지를 조성하는 후속 사업이다.\n인천글로벌시티는 향후 적절한 평가 기준 검토를 거쳐 내년 6월 착공을 목표로 하고 있다.",
+      "verification": "Gemini 기사 본문 요약 · 사실 미검증",
+      "article_count": 1,
+      "publisher_count": 1,
+      "last_published_at": "2026-12-14T16:52:00+09:00",
+      "sources": [
+        {
+          "title": "인천 송도글로벌타운 3단계 시공사 재선정 지연...내년 초 재개 전망",
+          "publisher": "중부일보",
+          "published_at": "2026-12-14T16:52:00+09:00",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5ELVdRb0lNWVp4Yjg3dnRXMzBiTGE5cHNGLTFQM3FXanEtdEtHdFRnR1g3bzRsalBmWWVMRHJEUmRGcXV3VEFyYkd4Ml9JdVAwbld1MjFfYmJzM0ZSdHk2SzhtcmM5VWpmTlhFZkNtVQ?oc=5"
+        }
+      ],
+      "summary_method": "gemini_article",
+      "summary_model": "gemini-3.5-flash-lite",
+      "summary_source_url": "https://www.joongboo.com/news/articleView.html?idxno=363745283",
+      "summary_version": 3
+    },
+    {
+      "id": "7654829a0a3bfb",
+      "category": "개발·교통",
+      "title": "송도유원지·내항 이어 강화남단 경자구역 지정 불발… ‘평화 이니셔티브’ 구상도 변수",
+      "summary": "인천 강화도 남단의 경제자유구역 지정이 부처 간 협의 지연과 반대로 무산됐다.\n강화남단 사업은 길상와 화도면 6.32㎢ 면적에 3조 1천억 원 규모로 추진된다.\n인천경제청은 접경지역 낙후 지표 등을 근거로 내년 3월 재상정을 추진할 계획이다.",
+      "verification": "Gemini 기사 본문 요약 · 사실 미검증",
+      "article_count": 1,
+      "publisher_count": 1,
+      "last_published_at": "2026-12-14T16:46:00+09:00",
+      "sources": [
+        {
+          "title": "송도유원지·내항 이어 강화남단 경자구역 지정 불발… ‘평화 이니셔티브’ 구상도 변수",
+          "publisher": "중부일보",
+          "published_at": "2026-12-14T16:46:00+09:00",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5HbWRXTWxYNWhmZEpvVmNjV3NrTTVDb0otNUY0NnpUcDhPODdTOFplbmRqV3BhMjJneGpMcFpDX29JdVZiX215M2JHQVpMQ090cmpFallVRzJEUjR3R085V1dXQjlwSHZxOFpzYXZHWQ?oc=5"
+        }
+      ],
+      "summary_method": "gemini_article",
+      "summary_model": "gemini-3.5-flash-lite",
+      "summary_source_url": "https://www.joongboo.com/news/articleView.html?idxno=363745279",
+      "summary_version": 3
+    },
+    {
+      "id": "fa24e32044798f",
+      "category": "송도 종합",
+      "title": "롯데바이오로직스, 송도에 ‘나눔’도 풀가동 |",
+      "summary": "",
+      "verification": "기사 본문 요약 대기",
+      "article_count": 1,
+      "publisher_count": 1,
+      "last_published_at": "2026-12-14T15:42:12+09:00",
+      "sources": [
+        {
+          "title": "롯데바이오로직스, 송도에 ‘나눔’도 풀가동 |",
+          "publisher": "한스경제",
+          "published_at": "2026-12-14T15:42:12+09:00",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1rNTIxVmxsbEdOQmxkenFFUXh0LTBSWFhWaU4zcVA3eXBpMXhnWG5FLXJEYjVVRGRaVFBacjJ1Q1A5N1VSQThQenF4T2xVZXZYc3RpZWxub3JIeEFidVpObEIwV2JXUGxLSkJHQW85SQ?oc=5"
+        }
+      ],
+      "summary_method": "headline_only"
     },
     {
       "id": "4605d772481430",
@@ -2908,13 +2559,35 @@
       "summary_version": 3
     },
     {
+      "id": "a7e6d68f71f8f2",
+      "category": "송도 종합",
+      "title": "인천경제청 \"송도 워터프런트 건설폐기물 재활용해 예산 절감\"",
+      "summary": "인천경제자유구역청은 송도 워터프런트 1-2단계 사업의 건설폐기물을 재활용하는 방안을 마련했다고 밝혔다.\n지반보강 공사에서 나오는 5만t 규모의 오니를 수변 산책로 성토재로 재활용해 12억 원의 예산을 절감했다.\n인천경제청은 새로운 활용 방안을 통해 예산 절감과 함께 환경오염도 최소화하는 효과를 거두었다고 설명했다.",
+      "verification": "Gemini 기사 본문 요약 · 사실 미검증",
+      "article_count": 1,
+      "publisher_count": 1,
+      "last_published_at": "2026-12-14T10:56:25+09:00",
+      "sources": [
+        {
+          "title": "인천경제청 \"송도 워터프런트 건설폐기물 재활용해 예산 절감\"",
+          "publisher": "SBS 뉴스",
+          "published_at": "2026-12-14T10:56:25+09:00",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1lRXRWRFlxSjhyZloyVTRqRnJ0LXNwNVlCVG9uczRuclZrWnN1SkNKR0ROVWRiWHYzTE42TGRCeTRvWXNXZU5WbGp0RkxVV2xnOFFSemtkbWE4VVhWTW9md3V4S0tuSzBHR0E?oc=5"
+        }
+      ],
+      "summary_method": "gemini_article",
+      "summary_model": "gemini-3.5-flash-lite",
+      "summary_source_url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008891557",
+      "summary_version": 3
+    },
+    {
       "id": "dfded02c146392",
       "category": "세금·대출",
       "title": "[e키워드] 주담대 위험가중치 최대 4배···11월 가계대출 5.8兆↑",
       "summary": "금융위원회는 11월 전 금융권 가계대출이 5조8000억원 늘었다고 발표했다.\n주택담보대출은 4조1000억원 증가했으며 고위험 주담대 위험가중치를 높이는 자본규제 개편안이 나왔다.\n금융당국은 2027년 1분기 업무보고서부터 개편 기준으로 자본비율을 산출할 계획이다.",
       "verification": "기사 본문 기반 AI 요약 · 최종 확인은 원문",
-      "article_count": 2,
-      "publisher_count": 2,
+      "article_count": 1,
+      "publisher_count": 1,
       "last_published_at": "2026-12-14T10:52:50+09:00",
       "sources": [
         {
@@ -2922,12 +2595,6 @@
           "publisher": "시사저널e",
           "published_at": "2026-12-14T10:52:50+09:00",
           "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBBWEw5UE8tM3BRUE1YUWFjRjJqcV82MmJRSDRDTkxuUEx4QU1neG5pQzFSaXNWY3ZaTHN3aV9DdUYzWFZJMXN3MDRjdG9zUkxwNVczOHF5b0ZTQnp5MnRJMlJ2ekJHWW42LXRxU0ZsNk85dw?oc=5"
-        },
-        {
-          "title": "금융당국, 고위험 주담대 위험가중치 2~4배 상향",
-          "publisher": "글로벌경제신문",
-          "published_at": "2026-12-12T14:45:04+09:00",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9DNFF3cHZGem5MTG9DcENzclBwdjQ1aHZCc1ZITldaMmVYNXJONDhIeGh5X3J4ZkFIdDFsZmFKUzhJTTJjXzNZbXFSNzZFU2hPWlVKS2xYWjBzbll4THJlSDZmcmpCRWUzUWY4MtIBcEFVX3lxTE9OV3E0MmQ0M3lnSlY3a3UtUTlHc2d3Wnp3YlEzc1FYRjVPYURDMDN3RUJjXzkydnR3cFc5bnY1Wi1KajJsX1I1a1JZa25Sa25Ud2lBdGtkdjVKT0MxQVFzY01BcHJ3bENadU1QNDhzRDQ?oc=5"
         }
       ],
       "summary_method": "gemini_article",
@@ -3062,28 +2729,6 @@
       "summary_version": 3
     },
     {
-      "id": "e502d10b11d0e6",
-      "category": "세금·대출",
-      "title": "1주택 양도세 장특공제 2028년부터 거주 중심…10년 보유·2년 거주면 공제 48%→16%",
-      "summary": "1세대 1주택자의 양도세 장기보유특별공제가 거주 기간 중심으로 바뀐다.\n10년 보유하고 2년만 살았다면 공제율이 내년 48%에서 2029년 16%로 줄어든다.\n이 소득세법 개정안은 이달 2일 국회 본회의를 통과해 2028년부터 시행된다.",
-      "verification": "기사 본문 기반 AI 요약 · 최종 확인은 원문",
-      "article_count": 1,
-      "publisher_count": 1,
-      "last_published_at": "2026-12-13T18:00:00+09:00",
-      "sources": [
-        {
-          "title": "1주택 양도세 장특공제 2028년부터 거주 중심…10년 보유·2년 거주면 공제 48%→16%",
-          "publisher": "경제시그널",
-          "published_at": "2026-12-13T18:00:00+09:00",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1mc0FLU3BvVVNEZUw4eGdhTTFEYXM4TGhrY29CcG9VeDdyWHpjSWRvMGFhYTMyZkRLT29fVzUxb1cydHlIVEdPc1h5YVZnZVd5aXlqdk5XTmhQSHB2c0NDRWVyX1UwZjhJQ0I5Q013NTRUckU?oc=5"
-        }
-      ],
-      "summary_method": "gemini_article",
-      "summary_model": "gemini-3.5-flash-lite",
-      "summary_source_url": "https://www.economicsignal.co.kr/news/articleView.html?idxno=2231",
-      "summary_version": 3
-    },
-    {
       "id": "20c5bb9c2d62fd",
       "category": "송도 종합",
       "title": "연내 공모도 무산… 기약없는 인천 송도 R2 부지 개발사업 잔혹사",
@@ -3195,28 +2840,6 @@
       "summary_version": 3
     },
     {
-      "id": "5e571c43d09818",
-      "category": "세금·대출",
-      "title": "NSW 주택취득세 격감에 폐지론 ‘재부상’",
-      "summary": "NSW 주정부는 부동산 침체 대응으로 주택취득세 개혁을 검토하고 있다.\n예산 발표에서 향후 4년간 주택취득세 수입을 약 54억 달러 축소하겠다고 했으며, 실제 감액 규모는 110억 달러로 두 배가 될 것으로 예고했다.\n세수 감소가 지속될 전망이며, 개혁 논의는 아직 진행 중이다.",
-      "verification": "기사 본문 기반 AI 요약 · 최종 확인은 원문",
-      "article_count": 1,
-      "publisher_count": 1,
-      "last_published_at": "2026-12-13T11:20:00+09:00",
-      "sources": [
-        {
-          "title": "NSW 주택취득세 격감에 폐지론 ‘재부상’",
-          "publisher": "호주 톱뉴스",
-          "published_at": "2026-12-13T11:20:00+09:00",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB1X3hFeHZpWVZZUG91V1JtQ2NZdmNzZlB3dEpxZjJVLVZqZHNrdjRiMHI2U3cxLUNEWTY1OThwcjhfU2hHZWI1OWN2ZEFjZHhLY3FVTzcyRllsM05wZ1ZXWVp5akQzVzVCVjkzbGxHN3M?oc=5"
-        }
-      ],
-      "summary_method": "groq_article",
-      "summary_model": "openai/gpt-oss-120b",
-      "summary_source_url": "https://www.topdigital.com.au/news/articleView.html?idxno=32392",
-      "summary_version": 3
-    },
-    {
       "id": "eb6d84fe6e6b77",
       "category": "세금·대출",
       "title": "은행권에 정착하는 생활안정대출…중·저신용자 돌파구",
@@ -3283,25 +2906,25 @@
       "summary_version": 3
     },
     {
-      "id": "2e03a8f8a8e42b",
+      "id": "24b79c6ca427da",
       "category": "세금·대출",
-      "title": "집 한 채씩 가진 남녀, 결혼해도 ‘무주택’ 인정한다…정부, 결혼 페널티 없앤다",
-      "summary": "정부는 소형주택을 각각 보유한 부부도 청약 시 무주택 세대로 인정하겠다고 발표했습니다.\n회의에서 2차 개선과제 11건 중 무주택 인정 방안이 포함되었습니다.\n해당 방안은 추후 시행 일정이 정해져 차례대로 적용될 예정입니다.",
-      "verification": "기사 본문 기반 AI 요약 · 최종 확인은 원문",
+      "title": "금융당국, 고위험 주담대 위험가중치 2~4배 상향",
+      "summary": "금융당국은 고액·고가 주택담보대출과 3주택 이상 보유자의 주담대 위험가중치를 현행보다 2~4배 상향한다.\n이번 개편된 자본규제는 내부등급법 은행에 적용되며 은행권 보통주 자본비율은 평균 3bp 하락할 것으로 추정된다.\n금융위원회와 금융감독원은 시행세칙 개정을 거쳐 은행들의 2027년 1분기 업무보고서부터 새 기준을 적용할 계획이다.",
+      "verification": "Gemini 기사 본문 요약 · 사실 미검증",
       "article_count": 1,
       "publisher_count": 1,
-      "last_published_at": "2026-12-12T14:23:16+09:00",
+      "last_published_at": "2026-12-12T14:45:04+09:00",
       "sources": [
         {
-          "title": "집 한 채씩 가진 남녀, 결혼해도 ‘무주택’ 인정한다…정부, 결혼 페널티 없앤다",
-          "publisher": "용인신문",
-          "published_at": "2026-12-12T14:23:16+09:00",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE83SzRmNi1rZEhnemxkdnBuRm1QcnhQeU9Oa0VUcnpkQ3p6Nk5teHMtVU1Ca2RrakRZdnpjNTBGUS1QVF9mSVVqY0pkZW1JSVZWaUFhd3FmQVROOFhKeGxuYmVVa2c?oc=5"
+          "title": "금융당국, 고위험 주담대 위험가중치 2~4배 상향",
+          "publisher": "글로벌경제신문",
+          "published_at": "2026-12-12T14:45:04+09:00",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9DNFF3cHZGem5MTG9DcENzclBwdjQ1aHZCc1ZITldaMmVYNXJONDhIeGh5X3J4ZkFIdDFsZmFKUzhJTTJjXzNZbXFSNzZFU2hPWlVKS2xYWjBzbll4THJlSDZmcmpCRWUzUWY4MtIBcEFVX3lxTE9OV3E0MmQ0M3lnSlY3a3UtUTlHc2d3Wnp3YlEzc1FYRjVPYURDMDN3RUJjXzkydnR3cFc5bnY1Wi1KajJsX1I1a1JZa25Sa25Ud2lBdGtkdjVKT0MxQVFzY01BcHJ3bENadU1QNDhzRDQ?oc=5"
         }
       ],
-      "summary_method": "groq_article",
-      "summary_model": "openai/gpt-oss-120b",
-      "summary_source_url": "https://www.yonginilbo.com/news/article.html?no=112153",
+      "summary_method": "gemini_article",
+      "summary_model": "gemini-3.5-flash-lite",
+      "summary_source_url": "https://www.getnews.co.kr/news/articleView.html?idxno=890493",
       "summary_version": 3
     },
     {
@@ -3329,31 +2952,40 @@
   ],
   "articles": [
     {
+      "title": "착공 목표 미달 전망에 재건축 조합은 소송 예고…정부 주택 공급정책 시험대",
+      "publisher": "더퍼블릭",
+      "published_at": "2026-12-19T09:05:08+09:00",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5UZVNhUWJpWWVBX2EtdHhrdExaNGplRWJXUmpLQlR3ekVoRjFGLTVBZk9rOHZKZUw2U0dfZmM1Znl1MkYzUDBiSDhqemhYVEV6bDlmSnVJSk84Mk9CblhtZ2E5UjdfV3REOFF30gFvQVVfeXFMTUVYeGlXLXM5dWtPTnhQUFFVWFV4ZVFOMEFDYjJuVjRmdEUxbGhFaXhISHc5RjZCRzlBWTFhVEtSUEwteS1SOFRpa0hBbkJWR3VIR0Zua0dKUU9JRWlMTThfamFPRE1uTGlQclVYbTBV?oc=5",
+      "category": "정책·규제",
+      "query": "국토교통부 주택 정책",
+      "id": "f1d90216184929463d"
+    },
+    {
+      "title": "[2026결산/부동산] 집값은 꺾이고 전셋값은 뛰고…엇갈린 주택시장, 깊어진 양극화",
+      "publisher": "디지털데일리",
+      "published_at": "2026-12-19T09:00:00+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBHRkFKUkh1NFhvankxT0k5Q3NBVk82ZG1kQTUyVVkxMnE2SnNlMlRyUjYtUHZKSmQyM0JXQTJNQ1c0ZEoxbmVSSkExd1ozREVQZ1FVRWlLWDVwQ2xPanRNb193?oc=5",
+      "category": "세금·대출",
+      "query": "주택담보대출 DSR 정책",
+      "id": "a7797858c8dfebd2cd"
+    },
+    {
       "title": "인천 송도에 앰코테크놀로지코리아 반도체 테스트동 준공",
       "publisher": "웹이코노미",
-      "published_at": "2026-12-19T03:49:51+09:00",
+      "published_at": "2026-12-19T08:01:23+09:00",
       "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE04NzdKOUltWnJrLXRlY3VTTGdQSUlGN25pVHRxWGtNVjNnaUF1RGNpcU9jb2Z0dGZfWWRCOW5EUm9hN1Z5UkNySDRCSGJ3N0FsT05WYmswUzdxbUUyRGQ1VlpLRGdaRlVSOUJ6U0Q3bkw1Zw?oc=5",
       "category": "송도 종합",
       "query": "인천 송도",
-      "id": "9b15a97f75c158dc3d"
+      "id": "d94da465140bcaebfe"
     },
     {
-      "title": "인천경제청, 송도에 앰코테크놀로지 테스트동 준공… 2,661억 투입",
-      "publisher": "한국정경신문",
-      "published_at": "2026-12-19T02:10:17+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBuMVg3cUFuNmdtSGdXemE5TVdieDZLdjdmYVBuS2o1MFRndEJSVkNzX1ZMU2JUUGw2akZ5TE52ZGZqMTFlUnY5Q1phVzZSZEg5Ymc?oc=5",
-      "category": "송도 종합",
-      "query": "인천 송도",
-      "id": "d8dd8ae05cc7f93aeb"
-    },
-    {
-      "title": "규제가 바꾼 수도권 아파트 거래 지형도…동탄·구리 '반토막'-병점·남양주 '급증'",
-      "publisher": "더구루",
-      "published_at": "2026-12-19T00:00:34+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBZMkItZFo3SWZwSEpTMUdaREdtSHNEcVhvdTRtYnhpcGlIZjh4OWZRbXVSZUlhV0VGdG4tcFpnV0xFbmZUVmdobmRsREJ4cEd4VVQyYUVCVGpvNmFjVDdoeWpRUQ?oc=5",
-      "category": "세금·대출",
-      "query": "부동산 취득세 양도소득세",
-      "id": "b42a9cf28ee66d60ff"
+      "title": "앰코코리아, 송도공장 테스트동 준공... 'AI 반도체 후공정 허브’ 도약",
+      "publisher": "투어코리아",
+      "published_at": "2026-12-19T07:48:58+09:00",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1CQ1pYdkFTbjFMLVZNTno2c3BoYTZnSnpMYUVITGp5ZDNhNFcycmlKZWNKSnZwa21JbnB6NW1BYy14V0JNeXUxT1ZpSnB2cFJlOWpMSFdoQ1VYSjJBMTVjcThfWDRzT0FSVFJmZzNR?oc=5",
+      "category": "개발·교통",
+      "query": "인천 경제자유구역 개발",
+      "id": "819be3421fb668dd14"
     },
     {
       "title": "15년째 제자리 송도 국제학교 유치…노광주 연수구의원 “이제는 실행력 보여야”",
@@ -3374,6 +3006,15 @@
       "id": "e27f84f30dc2eb5c7c"
     },
     {
+      "title": "글로벌 2위 앰코코리아, 송도 테스트동 준공…광주 연계 AI 반도체 후공정 구축",
+      "publisher": "뉴시안",
+      "published_at": "2026-12-18T23:00:00+09:00",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB3NU44MnBiREdsai1JZEU5MVRoMDRrNzBYUVFPUDZPQnhIMDV2NmdGZlJ2TnljY0FXclZoMUYyS3BhV1Q5dDAyeEZuU3lab24wb3dDOHQycW1GTlBIYzJ2Nkl6WkhzaXJsQnV1Wg?oc=5",
+      "category": "송도 종합",
+      "query": "인천 송도",
+      "id": "5fc885a7a5cc8c1453"
+    },
+    {
       "title": "서울 전역·경기 12곳 토지거래허가구역 지정 6개월 연장",
       "publisher": "대한민국 정책브리핑",
       "published_at": "2026-12-18T22:59:43+09:00",
@@ -3381,6 +3022,15 @@
       "category": "정책·규제",
       "query": "국토교통부 주택 정책",
       "id": "c67f96295a149033ec"
+    },
+    {
+      "title": "인천경제청, 송도에 앰코테크놀로지 테스트동 준공… 2,661억 투입",
+      "publisher": "한국정경신문",
+      "published_at": "2026-12-18T22:51:36+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBuMVg3cUFuNmdtSGdXemE5TVdieDZLdjdmYVBuS2o1MFRndEJSVkNzX1ZMU2JUUGw2akZ5TE52ZGZqMTFlUnY5Q1phVzZSZEg5Ymc?oc=5",
+      "category": "송도 종합",
+      "query": "인천 송도",
+      "id": "bb8c1412b51fbd7b97"
     },
     {
       "title": "앰코테크놀로지코리아, 송도 반도체 테스트동 준공…AI 반도체 후공정 경쟁력 강화",
@@ -3468,8 +3118,8 @@
       "publisher": "뉴스티앤티",
       "published_at": "2026-12-18T16:40:40+09:00",
       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5KVTlsWXJxR0lQSnVGcUs1NEtqdnAyRjBmeEtqZm56NGRjZFkwalBsUll4dHNsNnMxZzZJVm5DcXFmeWNZR2dxZzAyVzVmWk82NV9paDA4REVDNXpwRl9rUktscC1ZRllQN2c?oc=5",
-      "category": "송도 종합",
-      "query": "\"송도국제도시\"",
+      "category": "개발·교통",
+      "query": "인천 경제자유구역 개발",
       "id": "ecc4b1714dfbcef5ef"
     },
     {
@@ -3491,12 +3141,21 @@
       "id": "49a7637279831c9947"
     },
     {
+      "title": "수도권 규제지역 유지, 토지거래허가구역 6개월 연장…12월 17일 의결",
+      "publisher": "피디언뉴스",
+      "published_at": "2026-12-18T16:14:17+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA2Y0dwaG1LYWJWekZZSktLWDN4a0sxQk9wRG5ZODhXS1U1RVhIQ01uNGFVSHhNQl9GdWUwTXRnMmVycEY1NXNKTmFObWdRWm5ZeE5qTm51Zy1ueXIw?oc=5",
+      "category": "정책·규제",
+      "query": "국토교통부 주택 정책",
+      "id": "1714c3036279d7e520"
+    },
+    {
       "title": "세계 2위 앰코, 송도에 2억달러 투자…반도체 후공정 거점 확충",
       "publisher": "한국일보",
       "published_at": "2026-12-18T16:11:00+09:00",
       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0wMll5Vmc0eUYxZDZPWnd3d01BdTZobHBDWEpzeUJHNkswQUM2NkVzWURvalhSZmEtNTFNNUJZMFhTZmpYNFc4R3U3ZDVXTFhrdDJGMTB1V0gwXzl0LWVfX2Z0Y2pmOFBnaWJNdHd30gFzQVVfeXFMTklIMDUwTW9qbmVTM3I3T3RPc25FODN3bnhNV0FJNFYtVWhVZEFiY19RT3dwRW9pVGNKVUpBLVVib0JpYmVxQkhOdnZLd3lBV1ZacnhQN0pPaDlrU0pfQjM4NDNuYk5teGlKRzFYdUh6ZDhTaw?oc=5",
       "category": "송도 종합",
-      "query": "인천 연수구 송도",
+      "query": "인천 송도",
       "id": "c546547b6d39bf414c"
     },
     {
@@ -3653,6 +3312,15 @@
       "id": "4438c0267376bc1a80"
     },
     {
+      "title": "앰코테크놀로지코리아, 송도에 반도체 '테스트동' 준공",
+      "publisher": "미디어인천신문",
+      "published_at": "2026-12-18T12:44:58+09:00",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBpYUJtaHVwbFpYUkt2TF9YNFhUYXhvWUozZVI2UlBSQlJ5UlZ3WEVTcVg2ZUlYbUswQ3hJYWFhVGtmamhVYmM5ODRLV2ZvSFlyV2M2cWdWTGlzaG9vVjB6YzcyYzQ4enNfc0Jr?oc=5",
+      "category": "송도 종합",
+      "query": "인천 송도",
+      "id": "7903a90ad003611d4b"
+    },
+    {
       "title": "송도건강생활지원센터, 2027년 건강생활실천사업 1기 참여자 모집",
       "publisher": "웹이코노미",
       "published_at": "2026-12-18T12:39:54+09:00",
@@ -3660,15 +3328,6 @@
       "category": "송도 종합",
       "query": "인천 송도 주민 생활",
       "id": "4af6ff99211856554b"
-    },
-    {
-      "title": "버티자니 보유세, 늦게 팔자니 양도세…압구정 집주인의 딜레마",
-      "publisher": "에너지경제신문",
-      "published_at": "2026-12-18T12:21:00+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1QVkpaTldqTVByOU95X2dMOTdYNVR2cUtNUzZMM3BwUWQ2MndSbk45VEx6NUVuRXpjRllMbWYya016OWhxZ3k4ek9JNml4M3h5NEc2QlRVZERSN1k?oc=5",
-      "category": "세금·대출",
-      "query": "부동산 취득세 양도소득세",
-      "id": "21a08b35487984d3e8"
     },
     {
       "title": "앰코 송도 테스트동 준공…2,661억 원 투자로 반도체 후공정 역량 강화",
@@ -3752,6 +3411,15 @@
       "id": "2e7e739702013c8cde"
     },
     {
+      "title": "엠코테크놀로지코리아, 송도사업장 반도체 테스트동 준공",
+      "publisher": "인천in 시민의 손으로 만드는 인터넷신문",
+      "published_at": "2026-12-18T10:40:07+09:00",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9EOG92dlhDbW1DNWVRQ25RNHY3WFJCWS1IN1RWaVd3cVJBVlhqZTFMb01iMDZPRHFXMFdSTUJFWjRPbTFIMEw3X2ZObTBDdHEyeUZJcVV6LVlTUEdoM2k5Z3NEYlgyUVEweFNscg?oc=5",
+      "category": "송도 종합",
+      "query": "인천 송도",
+      "id": "94667a93f65dc38add"
+    },
+    {
       "title": "인천 송도 앰코테크놀로지 반도체 테스트동 준공…외국인직접투자 2661억 원",
       "publisher": "여성종합뉴스",
       "published_at": "2026-12-18T10:15:28+09:00",
@@ -3788,6 +3456,15 @@
       "id": "c221a28b5db0255932"
     },
     {
+      "title": "반도체 후공정 앰코코리아 송도 테스트동 준공",
+      "publisher": "연합뉴스 한민족센터",
+      "published_at": "2026-12-18T09:34:26+09:00",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE81QjlJLU56M3lLWHVGRkN5NWZUWFk1YWZRalZtX09rZlNhdW5sSlp3Z3Y1LU0ta0dpU3FySFZOT3pXZVRFcmM3Ym1pU29iMTdVdi15aEJ0OGRZNTcwb2taNV9DQzJmQmdnQi1kbWFuQjZSLVBY?oc=5",
+      "category": "송도 종합",
+      "query": "인천 송도동",
+      "id": "bb7a7894e9f423d7b2"
+    },
+    {
       "title": "송도 국제학교 추가 유치 15년째 제자리… 노광주 연수구의원 “이젠 실행으로 답해야”",
       "publisher": "브릿지경제",
       "published_at": "2026-12-18T09:33:00+09:00",
@@ -3800,7 +3477,7 @@
       "title": "AI 반도체 후공정 키운다…광주·송도 생산거점 연계",
       "publisher": "에너지신문",
       "published_at": "2026-12-18T09:23:12+09:00",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9nMzliMXJuM2dVZXNMU3hMdVlxZ1ZGQ3U3QUxJOXlqX3E1bk1ra3FTejA3bmJ0cjJ1NXh3MHhOSEoxQnRBMkxVWUxpYlhxOGtFTHd0U3QyQWJWSk1TWnpFQmZIMUFUdDRGRnYtUUpGVjI?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBpN2ZNTUpUS0hCYXB5SElrVW54MWNoRGtreVIzdEpOaUF1SUJoMlZSVV9IVGZQdFhqMi05dWpxN3NsLXdraXFFRGF6VW9sLTZIYU9QVExNZnRScmphVURhTTNNX1p5bHM0bnFoMDZEZGtQZw?oc=5",
       "category": "송도 종합",
       "query": "인천 송도",
       "id": "ecc9e3d98664459881"
@@ -3840,15 +3517,6 @@
       "category": "개발·교통",
       "query": "인천 경제자유구역 개발",
       "id": "a2733ee59209ca8dfb"
-    },
-    {
-      "title": "앰코테크놀로지코리아, 송도에 반도체 테스트동 준공",
-      "publisher": "서프라이즈뉴스",
-      "published_at": "2026-12-18T09:07:20+09:00",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1YdEFNWmUzUHhRdzlzWFl2ZEVlOVhYb1Naa2padFBEUnRsdU1nSXV3S1BFVk96cEZJZVg3ZjhUUzd2WnZLZmtULW5SZnpRMnNkczFWSWlOREpMeUt5Ums1VldtT1k3ZHR3RkxidUNn?oc=5",
-      "category": "송도 종합",
-      "query": "인천 송도",
-      "id": "f9845d0fe17d724369"
     },
     {
       "title": "【정인상의 지역현안 노트②】 20년 멈춰 선 송도 부영부지, 이제 인천의 미래를 설계하자",
@@ -3905,15 +3573,6 @@
       "id": "bdaafef9e6e086e045"
     },
     {
-      "title": "수도권 집 임대하고 비수도권 이주해도 주택연금 계속 받는다",
-      "publisher": "대한민국 정책브리핑",
-      "published_at": "2026-12-17T21:53:52+09:00",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAzRXh0TkxCQWE5a1l3aFR2S0UyMXZnMUhpNm1Ec3FaN3l4dEZ3MzgtYnNnLS1zTmw5NG9FRGRHTHBwbWw4YUFoM1JNdGFNc1BOdlY5SWhuNzJFcFk5T2JLOG96dDYyZnZ5MDZvTw?oc=5",
-      "category": "정책·규제",
-      "query": "국토교통부 주택 정책",
-      "id": "5e6ff05aa4d5122604"
-    },
-    {
       "title": "iH, 인천 노후 임대주택 리모델링 사업 성공적 준공",
       "publisher": "포커스인천",
       "published_at": "2026-12-17T19:10:41+09:00",
@@ -3941,15 +3600,6 @@
       "id": "f9303ef4c024227948"
     },
     {
-      "title": "일반주택 착공 10년 새 85.6% 급감…'주택 수 제외 특례 상시화·오피스텔 85㎡로' 제안 나왔다",
-      "publisher": "ISSUE ON (이슈온)",
-      "published_at": "2026-12-17T18:01:33+09:00",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE12aXRLZHR6TDAyVWNaWW1yOGdXZHk4Tk5PcmFoVkd3TFM5Z2JpaGluQUt6eHdhNXVVcVdQRVdwV2VFZTQ3ZThPZGJTS3B3UUtqRmNmTDFYc2ZYSHhGZ1lUTy1fcFZ1SmVFX0dF?oc=5",
-      "category": "세금·대출",
-      "query": "부동산 취득세 양도소득세",
-      "id": "74bdbfcd6d25d29ffa"
-    },
-    {
       "title": "소각장 확충, 송도 '본궤도' 나머진 '제자리'",
       "publisher": "인천일보",
       "published_at": "2026-12-17T17:37:00+09:00",
@@ -3968,6 +3618,15 @@
       "id": "d738f411179f088bb3"
     },
     {
+      "title": "수도권 집 임대하고 비수도권 이주해도 주택연금 계속 받는다",
+      "publisher": "대한민국 정책브리핑",
+      "published_at": "2026-12-17T15:55:21+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUUdPdnhrNXk1VFZ5ZnYtZ2Q5NThmTTVuZGd4VllrajQ3MnVOOVBDQ2J4Z05LWVMxX1FOYWVndDhhaC1WT1Z1c1E3a014cThjTGJhT2lROGtfLVNFUFdrVWltWUpzRnRtQ2ZmYVFfR1NtM291LWZIOHRzR2FRd2J1bHNTeDAtbncw?oc=5",
+      "category": "정책·규제",
+      "query": "국토교통부 주택 정책",
+      "id": "6d4561255fdc548b7e"
+    },
+    {
       "title": "수도권 집 임대하고 지방 가도 주택연금 받는다",
       "publisher": "국토경제",
       "published_at": "2026-12-17T15:50:05+09:00",
@@ -3981,8 +3640,8 @@
       "publisher": "데일리안",
       "published_at": "2026-12-17T15:41:00+09:00",
       "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNZ2VJWG1tUGdsTGZwVUVtaWVYWGpPaFJKckhhNFJxNWFJc3c1LUhONGw2X3BEY1BfUFIzaklwRkVxUFBzcWt1Y1k5ekNKUVVUNWx0bFpHOHFRMlIxSGpVeHVpRGF4X041NzBlUzdWSXlKZWx6TEVsSl9qWlVYdlNhNXU1Y1MxSUhralh5dVotUjh4cEZqdkZpcm9WZ1pxN3JXZkc3eEJ1eVRJU1FQMGtyV1lNZDRpOUxfVjE0bUJxc0Rqb1RuYmhHcEZjcXpDOWxhUk1iUExiYkhzWFpfRmZtdlp0V214bGNNdGpiOWhkNHN4UGdGZkhFMWJjS05EdUMyVzZ0OS1uQXRiZk44S3BIeXhtam9BWDg?oc=5",
-      "category": "개발·교통",
-      "query": "송도 롯데몰",
+      "category": "송도 종합",
+      "query": "인천 송도 기업 바이오",
       "id": "b659372fb21a52a21a"
     },
     {
@@ -3993,24 +3652,6 @@
       "category": "송도 종합",
       "query": "인천 송도",
       "id": "17d061f83fedd1c65f"
-    },
-    {
-      "title": "계약 전 권리분석부터 잔금 전 등기 감시까지…전세 세입자 겨냥한 ‘베스트라’",
-      "publisher": "플래텀(Platum)",
-      "published_at": "2026-12-17T15:23:54+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1sZFdWenk3TjVYdmpFUUtjNnlhZVVvOUlVVGFxdTU2UGZUUlpMYnF0eXhSSWh2dUVscUptcDA5d05iaVU0blpvOA?oc=5",
-      "category": "세금·대출",
-      "query": "부동산 취득세 양도소득세",
-      "id": "6ca705362aae66df3a"
-    },
-    {
-      "title": "재건축 조합장들 재초환 맞서 삭발식… “전면 폐지 촉구”",
-      "publisher": "한국주택경제신문",
-      "published_at": "2026-12-17T14:47:44+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9sazdWd2xQUTlHVzJ2V0hMQ2xsUkQyX2x6UTB3YkQyWUtvS24zUm5CT3BPQ2E2QW9fS1FxcXRLdXU0OUs4NDhZRTJ5NVNwanRkdlFzN0RSRjcyMEM5OE5SZ1RaN1hfQ0FD?oc=5",
-      "category": "세금·대출",
-      "query": "부동산 취득세 양도소득세",
-      "id": "65b917074a89ae1047"
     },
     {
       "title": "서울 아파트값, 3년 8개월 만에 최대 낙폭…강남 3구 약세 뚜렷(종합)",
@@ -4047,15 +3688,6 @@
       "category": "세금·대출",
       "query": "주택담보대출 DSR 정책",
       "id": "b87eda8aa22dad71b2"
-    },
-    {
-      "title": "시장이 올린 집값도 재건축 이익?…재초환에 뿔난 조합장들 청와대 앞에서 삭발",
-      "publisher": "땅집고",
-      "published_at": "2026-12-17T11:38:40+09:00",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBUWE55S0UzX2lDazVJa0UweFE4WlhnSHFMb1BYbWlIYmkta2pINENXUy1MNWdEMGJYVlltRnIzSkRCbXk1aWNHNDBlTlA4bkYyWjU3R01GYW5LQktpQXJkblBsWW1uRUhJZDc1NFI0VkROUmvSAXNBVV95cUxQVFhOeUtFM19pQ2s1SWtFMHhROFpYZ0hxTG9QWG1pSGJpLWtqSDRDV1MtTDVnRDBiWFZZbUZyM0pEQm15NWljRzQwZU5QOG5GMlo1N0dNRmFuS0JLaUFyZG5QbFltbkVISWQ3NTRSNFZETlJr?oc=5",
-      "category": "세금·대출",
-      "query": "부동산 취득세 양도소득세",
-      "id": "b30bf870cc6acdc246"
     },
     {
       "title": "롯데바이오로직스 ‘듀얼 사이트’ 승부수… 美서 수주하고 송도서 대량생산",
@@ -4130,15 +3762,6 @@
       "id": "46737f26e0fd3d07ec"
     },
     {
-      "title": "수도권 집 팔고 지방 가면 양도세 50%·최대 5억 감면, 60세부터…내년 팔아야 2028년보다 유리",
-      "publisher": "경제시그널",
-      "published_at": "2026-12-17T08:00:00+09:00",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9NMEV4SG1iQ3RqRGpYZXJxM1JjX04zcmtrYTFUSkJudXRpU0F3eDZsQ09sMnN5WkhSQ2FrQW5BazhNN2d2aGVXaDhvTVZieFRrc1owRGU0QWNRUDN1SEJpejhvWlNnaVM4ZE9KRkhtUHRFWDQ?oc=5",
-      "category": "세금·대출",
-      "query": "부동산 취득세 양도소득세",
-      "id": "d196bf311e578eb870"
-    },
-    {
       "title": "진주시, 주거복지대상 국토교통부 장관 기관표창 수상",
       "publisher": "㈜한국탑뉴스",
       "published_at": "2026-12-16T23:54:24+09:00",
@@ -4146,15 +3769,6 @@
       "category": "정책·규제",
       "query": "국토교통부 주택 정책",
       "id": "abd34694d361631fdd"
-    },
-    {
-      "title": "16년 기다린 송도세브란스병원…2028년 말 개원 약속 이행 촉구안 연수구의회서 부결",
-      "publisher": "자치의정브리핑",
-      "published_at": "2026-12-16T18:55:37+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE51Ui16SUl5VjcwQnhpQVpNWHJGbDQ3RFBRVVJtN3B2U3NxNEtaYlU0YUM0WEx5MVVNcDlTeWY4blBabWxqRUJkandMcnZBYUl3V0JyZnM3MzIxRk1TOThn?oc=5",
-      "category": "송도 종합",
-      "query": "인천 연수구 송도",
-      "id": "4a0b1a280a85f9479a"
     },
     {
       "title": "15년 넘게 제자리인 송도 국제학교 추가 유치…2029년 개교 목표에 연수구의회 실행계획 촉구",
@@ -4229,15 +3843,6 @@
       "id": "af38e09518f9ec8ca5"
     },
     {
-      "title": "\"비아파트 공급 확대하려면 특례 상시화 등 제도적 지원 필요\"",
-      "publisher": "연합뉴스",
-      "published_at": "2026-12-16T15:52:16+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1sRFJFQk51a1FULVc5d09McnJJclQ2WTIzTzRybGZ1Y1dTUXNJZndnOWt0QWJqZktIcVUtMWRKSHItbl9rZnRGaFgyRFgyRndjSW1uRXlWSkhyZFXSAWBBVV95cUxNSlhHTWRjU0t4ZU50aEE1LWw1UllYR3ZFN1o2OU5RalR4Y3ZMaS05a1hUd3Zzd1FHMTRCM2JUQ2hOS1ZFREFxdzNONzVCaERyTFp2QW1rRDhrNGdaTVF4ZWQ?oc=5",
-      "category": "세금·대출",
-      "query": "부동산 취득세 양도소득세",
-      "id": "efdc5358701a2b81ef"
-    },
-    {
       "title": "GTX-B 평내호평역 인근 평내4지구 5000여 가구 개발 본격화",
       "publisher": "경기신문",
       "published_at": "2026-12-16T15:29:58+09:00",
@@ -4256,24 +3861,6 @@
       "id": "4ab748b4d7141b42b9"
     },
     {
-      "title": "20억 아파트 10년뒤 37억에 팔면…서울 세금, 런던보다 많고 도쿄보다 적다",
-      "publisher": "동아일보",
-      "published_at": "2026-12-16T14:20:00+09:00",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5pZm1vX3dTSzhhdkxLRUlhNW9zY3M3MHdkeDZuaGl2YTlrakVlN1B6M19XcXo4WlpWMWZrX3VGV0gtMEJJcnVNNjA3WHVIWS1wUl9xTmJPdFNjYkNLUmJJdFBNYjNNRVZ1YnRz0gFmQVVfeXFMTzNOS2V6UXM5SmZ0OVJQRWQtTmRNZEZTaHFqaVBlTlV2czlPQ0t5TnhuZEVlNmM4Rk1kWEVWeUhFT0NwZmpTeHNwbE1hTy1BT19WZWZZUUtnV2dISEcyeUk5Y1B0N09n?oc=5",
-      "category": "세금·대출",
-      "query": "부동산 취득세 양도소득세",
-      "id": "cd86d9863fd6b9cec9"
-    },
-    {
-      "title": "서울 20억 주택 10년 보유·거주 후 매각하면 세금 2.1억…해외 평균의 45%",
-      "publisher": "직썰",
-      "published_at": "2026-12-16T14:05:00+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE82dlE2NDhxVmZkREJIM0xzOWlwZUlSZFVLczhfUUFNV3MwMlU1WXQxOHdIalVLaTBEQ29JMmRvMXBiLW1NZTQ5ZEs0RDdHRDRLTGFZTXBnOHNhQ3ZrU2liQUpsZlRqMFkt0gFsQVVfeXFMTldkZlB1c0hhX0VyZzRZZEtKRE5DcjVFTHVIem05bFpBLUVZTHFwVXVLamRsZVpDSzNwUkFXODA1bGtQbzRqc0g0dTM4V2lUNUFValdqQkEwVy1KaUZCcm4tMmRyMkd2MDZFMTN4?oc=5",
-      "category": "세금·대출",
-      "query": "부동산 취득세 양도소득세",
-      "id": "d6a15915373a686625"
-    },
-    {
       "title": "홍지선 국토교통부 장관, 지역 건설경기 활성화, 건설현장 안전 강화 등을 주요 정책 과제로 제시",
       "publisher": "정경시사 FOCUS",
       "published_at": "2026-12-16T13:36:59+09:00",
@@ -4281,15 +3868,6 @@
       "category": "정책·규제",
       "query": "국토교통부 주택 정책",
       "id": "116f3dc71a47423976"
-    },
-    {
-      "title": "GTX-B 평내호평역 인근 남양주 평내4지구, 5천가구 미니 신도시 개발 협력체계 구축",
-      "publisher": "데이터투자",
-      "published_at": "2026-12-16T13:20:37+09:00",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE54TEU2T0tVMm1SVGhObVpiWmE3OW1xOERScHJ1N0VDZFE2eFF6Z1EzaVd4cWdOSVhQQlBaR0VJN24tSnhKRXhLMDNDX3IxWHBwUWdQSFRuSTA5RHA5cnNCZm5Rc0ZXaVNQd0I0b2NpTVJLblk?oc=5",
-      "category": "개발·교통",
-      "query": "송도 GTX-B",
-      "id": "525451518cd5567164"
     },
     {
       "title": "새해 주담대 문 다시 여는 은행권…대출 문턱 낮아질까",
@@ -4301,33 +3879,6 @@
       "id": "a912eeb6af5c11d38e"
     },
     {
-      "title": "연수구의회 최정희 의원, 정보취약계층·교육복지 예산 감액 지적…송도 11공구 입주 대비 선제 대응 요구",
-      "publisher": "자치의정브리핑",
-      "published_at": "2026-12-16T12:34:15+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1MU2lGQzlMMk8wbk80NVozSGVCSnlZSjlFNXg4RmdDMFdGbGl2d2JMb3RVYjZnQ1pFeXdkQ3A2Zm1IUlVxSVZ2TEZVbUEtY01Ub19LTDN5aHpFQVNMejN3?oc=5",
-      "category": "개발·교통",
-      "query": "송도 11공구",
-      "id": "55ef0e935fbcd7dc38"
-    },
-    {
-      "title": "연수구의회 예결특위, 2027년 예산안 수정가결…누리집 개편비 4억9491만 원 삭감·선학동 도로개설비 1억 원 증액",
-      "publisher": "자치의정브리핑",
-      "published_at": "2026-12-16T12:33:19+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5FSG95VTFIeE0xNk5jUG9nQ2k3anZZRUMxQjNCU2dlNmg3RjRuWi1hNHYyempsSDJqN3ZqSFNULVF3cGtqeFBsLURFd2psTDFKM0k1N0IyQ3JOUW9PaEZR?oc=5",
-      "category": "개발·교통",
-      "query": "송도 11공구",
-      "id": "d0928bdfe08808018c"
-    },
-    {
-      "title": "20억 주택 10년 뒤 팔 때 서울 세금, 해외 평균의 45%",
-      "publisher": "재경일보",
-      "published_at": "2026-12-16T12:30:32+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1kbC0zVHhZRDNranFrTjN4c1Nzc29kUmVmU3d0TGc1WEtSbUdzTmFnWlZuS1c1SkNnQVV3cXcyOHhyd3B6bnl3eTV1aw?oc=5",
-      "category": "세금·대출",
-      "query": "부동산 취득세 양도소득세",
-      "id": "f71cb9684838a3444f"
-    },
-    {
       "title": "GTX-B 평내호평역에 5천가구 주거단지…평내4지구 개발 본격화",
       "publisher": "www.ebn.co.kr",
       "published_at": "2026-12-16T12:15:52+09:00",
@@ -4337,15 +3888,6 @@
       "id": "9223a78d7b9d9c3281"
     },
     {
-      "title": "[될땅될집] 재개발 주택 매도 시점에 따른 양도소득세 차이… 관리처분인가가 중요한 이유",
-      "publisher": "패트론타임스",
-      "published_at": "2026-12-16T11:06:20+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4tSnlKaHgtQS1PLVhPeDFDRE1FX2JkY2NVYVBuSWs0M0Y5V2U3NGV4OVlkQXVTNFBKbHhfMkRWNTFQZmZoZlFsYjVsbDJZWkFKdnNj?oc=5",
-      "category": "세금·대출",
-      "query": "부동산 취득세 양도소득세",
-      "id": "b80de427eadd73a332"
-    },
-    {
       "title": "한국외대 송도캠퍼스 학생들, 인천글로벌캠퍼스 기숙사 함께 쓴다",
       "publisher": "인천투데이",
       "published_at": "2026-12-16T10:55:18+09:00",
@@ -4353,33 +3895,6 @@
       "category": "송도 종합",
       "query": "인천 송도",
       "id": "5271de9179430b78e1"
-    },
-    {
-      "title": "서울 20억 아파트 세금, 해외 주요 도시 평균의 절반 이하",
-      "publisher": "아주경제",
-      "published_at": "2026-12-16T10:02:42+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE43QzV3RnpHM2twOUVHM3B1OUNOekJMNnpyWTZMcmFiWGdLVTlMemlaaXNsTTdvR2g5eW1IUHd4cFVyRVVfMnMzQ2hPYTR2NWM5Ti1JMEhGNkx2UdIBWEFVX3lxTFBqa2ZGaDBsaFRoY3MtXzhNQmJzRXlRTTlrUUR6YW9EQUIzQ3k0SDV1bS1xZTk5eEFRQU1XQjdGVVFVZmdteWZGcFAzbEV5VjJPQnZnLWt0MTI?oc=5",
-      "category": "세금·대출",
-      "query": "부동산 취득세 양도소득세",
-      "id": "e12c6be34fce862ef6"
-    },
-    {
-      "title": "한국 재산관련 세수비중 OECD 1위…거래세·상속세 부담 높고 보유세는 12위",
-      "publisher": "복지TV부울경방송",
-      "published_at": "2026-12-16T09:57:50+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1CQ2ZFWnczTVhfWWw0bDZ5SFVGSnVqdndDTGtXUTU4VUhJc2xha21OOHVWUTRhUDY5OXo1Y0JZbGxXV3FORHZpdE11SmdCVFZBckhGVVBhUi1rbW9UMkZLUTB0cTFkazJH?oc=5",
-      "category": "세금·대출",
-      "query": "부동산 취득세 양도소득세",
-      "id": "523ab633aeea792d84"
-    },
-    {
-      "title": "서울 20억 아파트 세 부담 해외 평균 절반 밑돌아",
-      "publisher": "팩트인뉴스",
-      "published_at": "2026-12-16T09:31:28+09:00",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA0RWhOd2NhUXd0TnphQUVYUnBkQlRZYTJlc2VjcHkzRWRPMkxOVUFyU2MyakFnMmU2dFFYSzFfcmg3bTZSblEzV1JpOTF4ZmN1dXhDYmljQ1BJMk9WOXpCTjFIZGtrNkJMY1JSb29NTkzSAXRBVV95cUxNcUVDcGROb20zd3RVM0RPUGlyZ3pMX1Y2WWMxZHJ6WjZQclRzYzRUczRJWFlhVFBQUHoyR051a2o5QXpiellBSjluc2swUF9sSE5uSm9XWmVJUGF1TmY1WWxNU2hER0VfcDVnN0xaS1hzdEhJMg?oc=5",
-      "category": "세금·대출",
-      "query": "부동산 취득세 양도소득세",
-      "id": "5b2dca30316d082288"
     },
     {
       "title": "대통령이 '주택 닥공' 외치면 뭐하나..청와대 국토비서관의 5개월째 공석",
@@ -4427,24 +3942,6 @@
       "id": "37edf67cb13f8ca84d"
     },
     {
-      "title": "“양도세 유예 끝났다”…2026년 현재, 공시가격 2억 이하 지방주택 투자의 생존 전략",
-      "publisher": "얼리어답터뉴스",
-      "published_at": "2026-12-16T04:06:00+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1zNG93TmcydWw1UGh0LXBvMU1LU2JTWExPSHpNdFJCbHc2SWlVb3ZuaTlSRHU0ZEw4SlJhMi1wd1BzY3JyQlN0Rg?oc=5",
-      "category": "세금·대출",
-      "query": "부동산 취득세 양도소득세",
-      "id": "ef1a88bfcb790bb9d6"
-    },
-    {
-      "title": "무주택자 내 집 마련 기회 온다?…전문가가 내년 상반기 매물 주목한 이유",
-      "publisher": "뉴스통",
-      "published_at": "2026-12-16T03:08:18+09:00",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMjZSbW9FZWlQMGJyMjBlWGh4dUhLYkdPOWV2M0tEcTRtalQxcDVjYlhtOHBfTlF1cDJGQkQzNFBRY0V5VzF1d2ozWEpCU1hEb2NSSzBlcXJCMS1yLTJyLVJ1aVBYZm5qVGh0YVFBcHUzU0d2RUJNeXd0bUFGWFBTbFFHdk5JTFVMUVFfVDVlZlBUYndWVkN1cGYyYVZQNVlLTkJ0TzFpM21BMXFpcktwWU5pZWpTUXp2UC1JT3Fn?oc=5",
-      "category": "세금·대출",
-      "query": "부동산 취득세 양도소득세",
-      "id": "342c6c2c42d635a561"
-    },
-    {
       "title": "김찬진 제물포구청장, 송도중 남녀공학 전환 유예에 원도심 교육 종합대책 촉구",
       "publisher": "에너지경제신문",
       "published_at": "2026-12-16T02:06:21+09:00",
@@ -4461,24 +3958,6 @@
       "category": "송도 종합",
       "query": "인천 송도",
       "id": "e98f7f0951d90bf082"
-    },
-    {
-      "title": "무주택자 '내 집 마련' 기회 온다?…전문가가 내년 상반기 매물 주목한 이유",
-      "publisher": "뉴시스",
-      "published_at": "2026-12-16T00:00:00+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5Ba294UEJzSGxMRmF5QmN3WERDUm16QlgtbS1mczlzaEZUZ2dlVnNzaDZEQkQtS3ZVTzBDZ1RacVphUnJjVkJyMl9KamxrM3RicGdlM0dldjhUeU83R2x3ZtIBeEFVX3lxTE9DdThrcmRQc1c4cHlRcTFiNy1uQ0VpejJkb0p2VlVDQW5xc1hvUk53U0xzZkFPSG9VYmNFQWFhb1BZQkJGTExCbjlKQnlNR3Bpb21fS0YwcnBQWHB5THJfRGhSdW1mSnN1czNESkVJM2M1Nmp3V1hHTA?oc=5",
-      "category": "세금·대출",
-      "query": "부동산 취득세 양도소득세",
-      "id": "38f2f8c4636e6954e4"
-    },
-    {
-      "title": "“비아파트 공급 정상화 위해 세제 특례 상시화·가액 상향 필요”",
-      "publisher": "Dosya Haber",
-      "published_at": "2026-12-15T23:22:00+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5Zck1CaE8zdExEWm81S0NKMGhtc0dBZHp6cDhyVG53elEtWXZ1ai1FeS1yc0liNFB3d3R1N2IyMTI0NkhzdnFHZjNRdTRLSjBIM3NsTTdxa3RWdlFmOGVid3JEb2I?oc=5",
-      "category": "세금·대출",
-      "query": "부동산 취득세 양도소득세",
-      "id": "ae4656b35d7759e0c4"
     },
     {
       "title": "김찬진 제물포구청장 '송도중 공학 전환 유예 아쉬워…원도심 교육 대책 시급'",
@@ -4515,15 +3994,6 @@
       "category": "송도 종합",
       "query": "인천 송도",
       "id": "80d5cccc5e70361824"
-    },
-    {
-      "title": "집은 팔지 않고 세금만 피했다…국세청, 부동산 탈세 731억원 적발",
-      "publisher": ":: 위즈경제 ::",
-      "published_at": "2026-12-15T17:00:00+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE53ZmxVYy1LWmtyUHBXRkFhQTRlR2ktOFd3am5MRUdYU2dTbVhPal9vTjRQUHZqdHhORGFkbmw3aDQyMnJadkJ6NTNTb2RhTFZUT0xTRA?oc=5",
-      "category": "세금·대출",
-      "query": "부동산 취득세 양도소득세",
-      "id": "b7dc30b95b3a9ca642"
     },
     {
       "title": "땅 사고 집 사고 미분양까지…공공 주도 주택정책 시험대",
@@ -4598,15 +4068,6 @@
       "id": "21c4be3dd349a8d572"
     },
     {
-      "title": "인천시의회, 글로벌 AI 허브 송도 유치 결의안 채택",
-      "publisher": "디스커버리뉴스(DISCOVERYNEWS)",
-      "published_at": "2026-12-15T15:38:25+09:00",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE14ZnBIbXd4ZGhWZURVUWdEdEppaWdrWHlaUUN2X3YxcHhIY2NoX0xXM1hxbmlCV1Q3bEs3YXNWSWMySjlsSVBYRzZCNzVJYTJzcERoX1dmN05FZUlUeGJiaFN1Q0pIdUVrWS1aSzljZU1lUQ?oc=5",
-      "category": "송도 종합",
-      "query": "인천 송도",
-      "id": "807ac78a8d2fa2ebd1"
-    },
-    {
       "title": "소형주택 많이 지으면 공원·녹지 기준 완화",
       "publisher": "국토경제",
       "published_at": "2026-12-15T15:35:48+09:00",
@@ -4614,15 +4075,6 @@
       "category": "정책·규제",
       "query": "국토교통부 주택 정책",
       "id": "5f11fe8fdd00c0a956"
-    },
-    {
-      "title": "서울 전셋값 96주째 상승...정부, 내년 임대주택 공급 확대",
-      "publisher": "파이낸셜포스트",
-      "published_at": "2026-12-15T14:44:34+09:00",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5SSXU2QnhMUlFJMldHRU9YaWE4eUZHLVFuSlJ0aXlzZUZ2YVZPV24xNkJOQ3lQTy01dHdNSFpyVnZDMXEtLVotc2h1Szg4MkNxenZTdERkVi1jTUdVRF91NkxVYXNibGUtV1N6alR2REhSdnZI?oc=5",
-      "category": "정책·규제",
-      "query": "국토교통부 주택 정책",
-      "id": "014d0325b6362b360f"
     },
     {
       "title": "재건축·재개발 규제 완화 추진…국토부, 소형주택 공원·녹지 기준 완화·세입자 주거지원 확대",
@@ -4639,7 +4091,7 @@
       "published_at": "2026-12-15T14:20:54+09:00",
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5rZDhRN0g4ZzhkQmhLMFY0Y0drdEJwQzU2MnpkSXNWQXd5eEFYZXFlbG1uUDlPVFRtc21LQ0EtQmxja2JoVFlLT0xvM0JFaEpvbnBSVTRfVGxISVNCalZrbDVjTjZuRU5ZUUNpZHgwM2d1VVVVcnfSAXhBVV95cUxORVdmRTFoR2xtMXdyTnhaUUZJZ21RcHNacm9YQmVmVDN2VGxnMmlJRGExOG91Y3p0Q29JNm9DaF94aDlnZGktZUhzN0JaQURZY0VDTl9vWmF5QkFteHJybWVtaVJVMUFBaWRVODE2elZ1eXlHMC1YSGw?oc=5",
       "category": "송도 종합",
-      "query": "인천 송도동",
+      "query": "인천 송도 관광 행사",
       "id": "0ee3c1353000d705fc"
     },
     {
@@ -4731,15 +4183,6 @@
       "category": "세금·대출",
       "query": "주택담보대출 DSR 정책",
       "id": "d65803c3103791adee"
-    },
-    {
-      "title": "양도세, 한국 재산 관련 세수 비중 OECD 1위",
-      "publisher": "용인신문",
-      "published_at": "2026-12-15T09:52:43+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1xZFBGUHZWX3pySGlTcHpTVjFORUF5WVRiYUtWVDVjVGZNSllKS05tdE1lclE0R0xCYVRwb25RZjlRMFlBWm96aTlyUzBvWGpoYktXYk1kck5tWjJ0bEhqVkFxYVE?oc=5",
-      "category": "세금·대출",
-      "query": "부동산 취득세 양도소득세",
-      "id": "b4ec00aa21e8b63bfc"
     },
     {
       "title": "송도 넘어 남동·부평·주안까지…바이오산업 전략 제시",
@@ -4868,6 +4311,24 @@
       "id": "a3ec483e7a0c4334da"
     },
     {
+      "title": "인천 송도글로벌타운 3단계 시공사 재선정 지연...내년 초 재개 전망",
+      "publisher": "중부일보",
+      "published_at": "2026-12-14T16:52:00+09:00",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5ELVdRb0lNWVp4Yjg3dnRXMzBiTGE5cHNGLTFQM3FXanEtdEtHdFRnR1g3bzRsalBmWWVMRHJEUmRGcXV3VEFyYkd4Ml9JdVAwbld1MjFfYmJzM0ZSdHk2SzhtcmM5VWpmTlhFZkNtVQ?oc=5",
+      "category": "개발·교통",
+      "query": "송도 11공구",
+      "id": "03a16cded38192b14b"
+    },
+    {
+      "title": "송도유원지·내항 이어 강화남단 경자구역 지정 불발… ‘평화 이니셔티브’ 구상도 변수",
+      "publisher": "중부일보",
+      "published_at": "2026-12-14T16:46:00+09:00",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5HbWRXTWxYNWhmZEpvVmNjV3NrTTVDb0otNUY0NnpUcDhPODdTOFplbmRqV3BhMjJneGpMcFpDX29JdVZiX215M2JHQVpMQ090cmpFallVRzJEUjR3R085V1dXQjlwSHZxOFpzYXZHWQ?oc=5",
+      "category": "개발·교통",
+      "query": "인천 경제자유구역 개발",
+      "id": "568e42617d0412a0a9"
+    },
+    {
       "title": "남양주 GTX-B 평내호평역세권 ‘평내4지구’ 개발사업 본격화",
       "publisher": "기호일보",
       "published_at": "2026-12-14T16:12:00+09:00",
@@ -4971,8 +4432,8 @@
       "publisher": "SBS 뉴스",
       "published_at": "2026-12-14T10:56:25+09:00",
       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1lRXRWRFlxSjhyZloyVTRqRnJ0LXNwNVlCVG9uczRuclZrWnN1SkNKR0ROVWRiWHYzTE42TGRCeTRvWXNXZU5WbGp0RkxVV2xnOFFSemtkbWE4VVhWTW9md3V4S0tuSzBHR0E?oc=5",
-      "category": "개발·교통",
-      "query": "송도 워터프런트",
+      "category": "송도 종합",
+      "query": "인천 송도",
       "id": "b0f39eaa2ca66cb678"
     },
     {
@@ -5057,15 +4518,6 @@
       "id": "ceede8e66e20b6cdc3"
     },
     {
-      "title": "1주택 양도세 장특공제 2028년부터 거주 중심…10년 보유·2년 거주면 공제 48%→16%",
-      "publisher": "경제시그널",
-      "published_at": "2026-12-13T18:00:00+09:00",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1mc0FLU3BvVVNEZUw4eGdhTTFEYXM4TGhrY29CcG9VeDdyWHpjSWRvMGFhYTMyZkRLT29fVzUxb1cydHlIVEdPc1h5YVZnZVd5aXlqdk5XTmhQSHB2c0NDRWVyX1UwZjhJQ0I5Q013NTRUckU?oc=5",
-      "category": "세금·대출",
-      "query": "부동산 취득세 양도소득세",
-      "id": "eb56583f6b29ec8779"
-    },
-    {
       "title": "연내 공모도 무산… 기약없는 인천 송도 R2 부지 개발사업 잔혹사",
       "publisher": "중부일보",
       "published_at": "2026-12-13T14:06:00+09:00",
@@ -5111,24 +4563,6 @@
       "id": "a70fbfc5080fb02db9"
     },
     {
-      "title": "NSW 주택취득세 격감에 폐지론 ‘재부상’",
-      "publisher": "호주 톱뉴스",
-      "published_at": "2026-12-13T11:20:00+09:00",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB1X3hFeHZpWVZZUG91V1JtQ2NZdmNzZlB3dEpxZjJVLVZqZHNrdjRiMHI2U3cxLUNEWTY1OThwcjhfU2hHZWI1OWN2ZEFjZHhLY3FVTzcyRllsM05wZ1ZXWVp5akQzVzVCVjkzbGxHN3M?oc=5",
-      "category": "세금·대출",
-      "query": "부동산 취득세 양도소득세",
-      "id": "259d8d6e8cc63aff5b"
-    },
-    {
-      "title": "한국 재산 관련 세수 비중 OECD 1위…부동산 보유세는 12위",
-      "publisher": "아시아투데이",
-      "published_at": "2026-12-13T10:09:13+09:00",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5NbG5keHV6bkZJbmZ2bWl3dUZwVE5HV3dNandGNi1rdFRocDdnT0FyVmtrMm5jRjhrdl9zcmhQRktIZmpYakNlT1VHdVlRZXJHTlFmWFpZd0JpU3NZRDFEcU5ILUIzU3hwRW9rN3pB?oc=5",
-      "category": "세금·대출",
-      "query": "부동산 취득세 양도소득세",
-      "id": "ab9fc1d5ffb1826836"
-    },
-    {
       "title": "은행권에 정착하는 생활안정대출…중·저신용자 돌파구",
       "publisher": "매일일보",
       "published_at": "2026-12-13T10:00:00+09:00",
@@ -5136,15 +4570,6 @@
       "category": "세금·대출",
       "query": "주택담보대출 DSR 정책",
       "id": "221a303952bcca346b"
-    },
-    {
-      "title": "한국 부동산 보유세 비중 OECD 12위⋯취득세 부담은 여전",
-      "publisher": "이투데이",
-      "published_at": "2026-12-13T08:36:00+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBZSmtGZVE1X2MxOXlWejBYcFE2N05kNWJOYWhZM1FxM3liaXdOLXI3RmNFRndxRVFJMlVaTm40aVp6MHJOUmt6QnlFVUJWNVdUeGg5TQ?oc=5",
-      "category": "세금·대출",
-      "query": "부동산 취득세 양도소득세",
-      "id": "1259615d8f00f47828"
     },
     {
       "title": "국토장관 \"내년 예산 44%가 공적주택…정책은 결국 예산\"",
@@ -5174,15 +4599,6 @@
       "id": "ff6aed26dbb029f032"
     },
     {
-      "title": "집 한 채씩 가진 남녀, 결혼해도 ‘무주택’ 인정한다…정부, 결혼 페널티 없앤다",
-      "publisher": "용인신문",
-      "published_at": "2026-12-12T14:23:16+09:00",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE83SzRmNi1rZEhnemxkdnBuRm1QcnhQeU9Oa0VUcnpkQ3p6Nk5teHMtVU1Ca2RrakRZdnpjNTBGUS1QVF9mSVVqY0pkZW1JSVZWaUFhd3FmQVROOFhKeGxuYmVVa2c?oc=5",
-      "category": "세금·대출",
-      "query": "부동산 취득세 양도소득세",
-      "id": "51c49242fea34920cb"
-    },
-    {
       "title": "현금 10억 있어도 15억 집 안 산다?…\"상급지 갈아타기 대안은 '이주비 대출'\"",
       "publisher": "뉴시스",
       "published_at": "2026-12-12T10:22:00+09:00",
@@ -5193,25 +4609,25 @@
     }
   ],
   "counts": {
-    "briefs": 134,
-    "articles": 207
+    "briefs": 119,
+    "articles": 184
   },
   "ai_summary_stats": {
-    "created": 9,
-    "reused": 106,
-    "article_fetches": 35,
-    "source_links_resolved": 35,
-    "body_readable": 23,
-    "gemini_requests": 12,
-    "retry_requests": 8,
+    "created": 11,
+    "reused": 94,
+    "article_fetches": 26,
+    "source_links_resolved": 26,
+    "body_readable": 16,
+    "gemini_requests": 9,
+    "retry_requests": 6,
     "retry_strategy": "two_article_batch",
     "gemini_circuit": "open",
-    "candidate_articles": 16,
-    "groq_created": 3,
-    "groq_requests": 5,
+    "candidate_articles": 14,
+    "groq_created": 1,
+    "groq_requests": 3,
     "groq_reviewed": 1,
-    "awaiting_body": 16,
-    "gemini_http_requests_total": 15
+    "awaiting_body": 13,
+    "gemini_http_requests_total": 12
   },
   "ai_office_digest_stats": {
     "state": "created",
@@ -5221,28 +4637,29 @@
   "ai_office_digest": {
     "schema_version": 1,
     "prompt_version": 2,
-    "fingerprint": "78392ae5648371969275fe24d09d69d2",
-    "generated_at": "2026-12-18T19:47:16.651643+00:00",
+    "fingerprint": "c3482c5c7e2a9207236f4e7bb84d5e83",
+    "generated_at": "2026-12-19T00:27:03.286534+00:00",
     "model": "gemini-3.5-flash-lite",
     "method": "gemini",
     "items": [
       {
-        "id": "c1efcb164b36f7",
-        "point": "앰코테크놀로지코리아가 외국인직접투자 2,661억 원을 투입해 송도공장 테스트동을 준공했다.",
-        "evidence": "앰코테크놀로지코리아가 외국인직접투자 2,661억 원을 투입해 송도공장 테스트동을 준공했다.",
-        "check": "송도 첨단산업클러스터 내 앰코테크놀로지코리아 반도체 테스트동 준공에 따른 인근 지역의 고용 및 주거 수요 변화를 확인해 주시기 바랍니다.",
+        "id": "e7a7e4ac095eca",
+        "point": "신설 테스트동은 외국인직접투자 2661억 원을 투입해 지상 4층과 연면적 4만 6200㎡ 규모로 건립됐다.",
+        "evidence": "신설 테스트동은 외국인직접투자 2661억 원을 투입해 지상 4층과 연면적 4만 6200㎡ 규모로 건립됐다.",
+        "check": "송도 첨단산업클러스터 내 앰코코리아 테스트동 준공에 따른 인근 지역 고용 창출 및 주거 수요 변화를 확인해야 합니다.",
         "audiences": [
           "매수",
-          "임대"
+          "임차"
         ],
         "questions": []
       },
       {
-        "id": "4188b1c9bedddc",
-        "point": "인천경제자유구역청은 2026년 4월 영국 럭비스쿨을 포함한 11개 학교로부터 사업계획서 등을 접수했다.",
-        "evidence": "인천경제자유구역청은 2026년 4월 영국 럭비스쿨을 포함한 11개 학교로부터 사업계획서 등을 접수했다.",
-        "check": "송도국제도시 국제학교 추가 유치 사업과 관련하여 인천경제자유구역청의 향후 추진 일정과 학교 선정 절차 진행 상황을 문의해 주시기 바랍니다.",
+        "id": "9abac61ade865a",
+        "point": "비수도권·비규제 지역에는 스트레스 금리의 50%만 반영하고, 수도권·규제 지역 주담대에는 최소 3.0%포인트의 스트레스 금리를 유지한다.",
+        "evidence": "비수도권·비규제 지역에는 스트레스 금리의 50%만 반영하고, 수도권·규제 지역 주담대에는 최소 3.0%포인트의 스트레스 금리를 유지한다.",
+        "check": "수도권 지역 주택담보대출 이용 시 적용되는 최소 3.0%포인트의 스트레스 금리 유지 방침에 따른 대출 한도를 문의해야 합니다.",
         "audiences": [
+          "매수",
           "공통"
         ],
         "questions": []
